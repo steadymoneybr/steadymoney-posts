@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Poupança é o investimento<br>mais seguro?",
+   "sub": "Ela é segura, mas não é a única.<br>E segurança não é tudo.",
+   "category": "mito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Poupança",
+   "big": "FGC",
+   "sub": "A proteção da poupança",
+   "bullets": [
+    "Garantida pelo FGC até R$ 250 mil",
+    "Limite por CPF em cada instituição",
+    "CDB, LCI e LCA têm a mesma garantia",
+    "Ou seja: não é mais segura que eles"
+   ],
+   "quote": "Mesmo seguro,<br>outro rendimento."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Poupança",
+   "big": "Tesouro",
+   "sub": "O risco mais baixo do país",
+   "bullets": [
+    "Tesouro Selic é garantido pelo governo",
+    "Não tem teto de R$ 250 mil",
+    "É a referência de menor risco no Brasil",
+    "E pode ser resgatado em qualquer dia útil"
+   ],
+   "quote": "O mais seguro<br>não é a poupança."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Poupança",
+   "big": "0,5%",
+   "sub": "Quanto ela rende",
+   "bullets": [
+    "Com a Selic acima de 8,5% ao ano",
+    "Rende 0,5% ao mês + TR",
+    "A Selic hoje está em 13,75% ao ano",
+    "A poupança fica bem abaixo disso"
+   ],
+   "quote": "Segura, sim.<br>Rentável, nem tanto."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Poupança",
+   "big": "Aniversário",
+   "sub": "A pegadinha do resgate",
+   "bullets": [
+    "Rende só na data de aniversário",
+    "O aniversário é mensal, no dia do depósito",
+    "Tirou antes? Perde o rendimento do mês",
+    "Vantagem: não tem IR nem taxa"
+   ],
+   "quote": "O dia do saque<br>faz diferença."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Poupança",
+   "big": "Compare",
+   "sub": "Segurança não é tudo",
+   "bullets": [
+    "Olhe garantia, rendimento e liquidez",
+    "Pense em quando vai precisar do dinheiro",
+    "Compare com opções de risco parecido",
+    "O hábito de guardar vale mais que o lugar"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>você tem dinheiro na poupança?<br>Sim ou não?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "FGC cobre até R$ 250 mil",
+   "Tesouro Selic tem risco menor",
+   "Rende 0,5% ao mês + TR"
+  ]
+ }
+}

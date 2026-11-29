@@ -1,0 +1,154 @@
+{
+ "titulo": "Poupança é o investimento mais seguro?",
+ "destaques": [
+  "poupança",
+  "FGC",
+  "Tesouro",
+  "Selic",
+  "TR",
+  "aniversário",
+  "SIM",
+  "NÃO",
+  "Curte",
+  "manda",
+  "Steady",
+  "Money",
+  "seguro",
+  "compara",
+  "Não",
+  "segura",
+  "Segurança"
+ ],
+ "cenas": [
+  {
+   "dur": 3.5,
+   "pill": "MITO OU VERDADE?",
+   "legenda": [
+    "Poupança é a",
+    "mais segura?",
+    "Não é."
+   ],
+   "personagem": {
+    "img": "P04.png"
+   },
+   "efeitos": [
+    {
+     "tipo": "interrogacao",
+     "x": 860,
+     "y": 600
+    }
+   ],
+   "narracao": "Poupança é o investimento mais seguro do país? Não é."
+  },
+  {
+   "dur": 3.8,
+   "pill": "A GARANTIA",
+   "legenda": [
+    "FGC até",
+    "R$ 250 mil.",
+    "Igual CDB,",
+    "LCI e LCA."
+   ],
+   "personagem": {
+    "img": "P12.png"
+   },
+   "narracao": "FGC até duzentos e cinquenta mil por CPF em cada instituição, igual CDB, LCI e LCA."
+  },
+  {
+   "dur": 3.8,
+   "pill": "MENOR RISCO",
+   "legenda": [
+    "Tesouro Selic:",
+    "garantido pelo",
+    "governo, sem o",
+    "teto do FGC."
+   ],
+   "personagem": {
+    "img": "P09.png"
+   },
+   "narracao": "O menor risco do país é o Tesouro Selic, garantido pelo governo."
+  },
+  {
+   "dur": 4.0,
+   "pill": "QUANTO RENDE",
+   "legenda": [
+    "0,5% ao mês + TR,",
+    "abaixo da Selic.",
+    "Tem poupança?",
+    "Comenta SIM ou NÃO."
+   ],
+   "personagem": {
+    "img": "P11.png"
+   },
+   "narracao": "Rende meio por cento ao mês mais TR. Tem poupança? Comenta SIM ou NÃO."
+  },
+  {
+   "dur": 2.4,
+   "legenda": [
+    "Curte",
+    "e manda pra quem",
+    "só usa poupança."
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "efeitos": [
+    {
+     "tipo": "coracoes"
+    }
+   ],
+   "narracao": "Curte e manda pra quem só usa poupança."
+  },
+  {
+   "dur": 3.8,
+   "pill": "PEGADINHA",
+   "legenda": [
+    "Só rende no",
+    "aniversário.",
+    "Tirou antes?",
+    "Perde o mês."
+   ],
+   "personagem": {
+    "img": "P04.png",
+    "x": 280,
+    "h": 880
+   },
+   "objetos": [
+    {
+     "img": "O12.png",
+     "x": 780,
+     "w": 360
+    }
+   ],
+   "narracao": "Só rende no aniversário. Tirou antes, perde o rendimento do mês."
+  },
+  {
+   "dur": 4.0,
+   "pill": "A REGRA",
+   "legenda": [
+    "Segurança",
+    "não é tudo.",
+    "Compara garantia,",
+    "rendimento e prazo."
+   ],
+   "personagem": {
+    "img": "P08.png"
+   },
+   "narracao": "Segurança não é tudo. Compara garantia, rendimento e prazo."
+  },
+  {
+   "dur": 2.5,
+   "legenda": [
+    "Segue a",
+    "Steady Money",
+    "pra aprender",
+    "mais."
+   ],
+   "personagem": {
+    "img": "P10.png"
+   },
+   "narracao": "Segue a Steady Money pra aprender mais."
+  }
+ ]
+}
