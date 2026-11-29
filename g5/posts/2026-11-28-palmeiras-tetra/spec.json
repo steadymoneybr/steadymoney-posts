@@ -1,0 +1,107 @@
+{
+ "comp": "Libertadores · Final",
+ "date": "28.11.2026",
+ "source": "ESPN / 365Scores / CONMEBOL",
+ "home": "Palmeiras",
+ "away": "Estudiantes",
+ "hs": 1,
+ "as": 0,
+ "scorers": {
+  "home": [
+   "Ramón Sosa 51'"
+  ],
+  "away": []
+ },
+ "kicker": "Palmeiras tetra",
+ "hook": "Vingança de 1968.<br>No mesmo estádio.",
+ "lead": "No Centenário, onde perdeu o jogo extra da final de 1968 pro Estudiantes, o Palmeiras venceu por 1 x 0 e ganhou a 4ª Libertadores.",
+ "slides": [
+  {
+   "type": "bars",
+   "tag": "1 de 4 · O 1º tempo",
+   "title": "O Palmeiras teve a bola,<br>mas faltou o gol",
+   "rows": [
+    [
+     "Posse",
+     69,
+     31,
+     "%"
+    ],
+    [
+     "No alvo",
+     3,
+     0
+    ]
+   ],
+   "note": "No 1º tempo, o Estudiantes não acertou nenhum chute no gol. Mesmo com quase 70% da bola, o Palmeiras foi pro intervalo no 0 x 0."
+  },
+  {
+   "type": "big",
+   "tag": "2 de 4 · O gol",
+   "kicker": "Arthur entrou no intervalo",
+   "a": "6'",
+   "la": "Do 2º tempo",
+   "b": "1 x 0",
+   "lb": "Gol de Sosa",
+   "winner": "a",
+   "note": "Arthur entrou no lugar de Piquerez e, aos 6 do 2º tempo, cruzou da esquerda; Jhon Arias escorou e Ramón Sosa fez o gol do título."
+  },
+  {
+   "type": "big",
+   "tag": "3 de 4 · Os títulos",
+   "kicker": "1999, 2020, 2021 e 2026",
+   "a": "4",
+   "la": "Libertadores",
+   "b": "3",
+   "lb": "Com Abel",
+   "winner": "a",
+   "note": "Foi a 8ª final do Palmeiras na Libertadores e o 1º título depois de 5 anos. Três das quatro taças vieram com Abel Ferreira."
+  },
+  {
+   "type": "big",
+   "tag": "4 de 4 · O ranking",
+   "kicker": "Libertadores por país",
+   "a": "26",
+   "la": "Brasil",
+   "b": "25",
+   "lb": "Argentina",
+   "winner": "a",
+   "note": "Com o tetra, o Brasil passou a Argentina e ficou sozinho como o país com mais títulos da Libertadores."
+  }
+ ],
+ "cta": "O maior Palmeiras da história?",
+ "hook_static": true,
+ "vtag": "Libertadores",
+ "vfoot": "Análise",
+ "beats": [
+  {
+   "big": "TETRA<br>NO URUGUAI",
+   "small": "Palmeiras 1 x 0 Estudiantes"
+  },
+  {
+   "big": "1968",
+   "small": "ali o Estudiantes ganhou o jogo extra"
+  },
+  {
+   "big": "69% DE<br>POSSE",
+   "small": "no 1º tempo, e 0 x 0 no intervalo"
+  },
+  {
+   "big": "6' DO 2º",
+   "small": "Arthur cruza, Sosa marca o gol do título"
+  },
+  {
+   "big": "3 COM<br>ABEL",
+   "small": "das 4 Libertadores do Palmeiras"
+  },
+  {
+   "big": "26 x 25",
+   "small": "o Brasil passou a Argentina em títulos"
+  },
+  {
+   "big": "E AÍ?",
+   "small": "Esse é o maior Palmeiras da história?"
+  }
+ ],
+ "theme": "claro"
+}
