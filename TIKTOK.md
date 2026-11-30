@@ -26,13 +26,15 @@ Você **não substitui** as regras do `CLAUDE.md`. Regras da marca, categorias d
 6. **Uma chamada só**, antes do fim: pergunta fácil de responder com 1 palavra ou número ("Bola de neve ou avalanche?"), ou "manda pra quem precisa ver isso" quando o tema é golpe.
 7. **Séries** criam hábito: "Mito ou verdade #3", "Golpe da semana", "Qual a diferença #5". Use o mesmo kicker no gancho.
 
-## O que os números já provaram (análise de 23/11/2026, detalhes no TIKTOK-APRENDIZADOS.md)
-- **Golpe → Steady narrado com pergunta-choque** ("Te pediram suas 12 palavras?", "5% ao mês, garantido?"): 594 e 479 views, os 2 melhores da página. É o formato de maior alcance.
+## O que os números já provaram (análises de 23/11 e 30/11/2026, detalhes no TIKTOK-APRENDIZADOS.md)
+- **Laço aberto em reais (30/11):** o gancho faz uma pergunta e **não entrega a resposta** na 1ª cena. "Viver de R$ 4 mil por mês? / Precisa de quanto?" fez 629 views; ganchos que já respondem ("O banco ligou pedindo sua senha? / É golpe.", 78; "Poupança é a mais segura? / Não é.", 192) ficaram na média ou abaixo. O `l2` cria a dúvida ("Precisa de quanto?", "Só 1 site é oficial."), não fecha.
+- **Reais, não porcentagem (30/11):** "446% ou 194,7%?" fez 87; "R$ 2.200 ou R$ 3.300?" 315 e "R$ 4 mil por mês" 629. Quando o tema tem taxa, transforme em valor ("R$ 1.000 viram quanto?").
+- **Golpe → Steady narrado com pergunta-choque** ("Te pediram suas 12 palavras?", "5% ao mês, garantido?"): 681 e 479 views. Só funciona com golpe pouco conhecido ou promessa com número; golpe batido com resposta no gancho (falsa central, "É golpe.", 78) afunda. Não escreva "É golpe." na 1ª cena.
 - **Mito → gancho de afirmação falsa + desmentido curto** (`l1` "ETF é isento até R$ 20 mil por mês." / `l2` "Não é. E sai caro."): 373 e 326. Escolha a crença que custa dinheiro ao leitor; mito técnico sem dor (DY, 144) fica na média.
 - **Confronto → número concreto no gancho** ("R$ 2.200 ou R$ 3.300?", 183). Gancho de confronto só com pergunta genérica ("Sua cripto tá na corretora?", 91) não segura.
-- **Conceito** é a categoria mais fraca: sempre transforme em dor ou erro ("Precisou do dinheiro e ele não saiu na hora?") e nunca abra com o nome do conceito.
+- **Conceito** só funciona como meta ou desejo em reais ("Viver de R$ 4 mil por mês? Precisa de quanto?", 629). Como custo ou definição fica fraco (taxa de adm. 146, Liquidez 173). Nunca abra com o nome do conceito.
 - **Repost puro (sem gancho e narração novos) está proibido**: 4 reposts puros fizeram 77–116 views. Repost só refeito com gancho + narração, de tema que já passou de 300 views.
-- **Comentário:** 0 comentários em 10 vídeos com a pergunta só no fim. Peça também um comentário de 1 palavra no meio do vídeo (fala da cena 3 ou 4, ex.: "Se já te pediram isso, comenta SIM."), sem prometer nada em troca.
+- **Comentário:** o pedido de 1 palavra no meio do vídeo foi testado de 24 a 29/11 e deu 0 comentários em 6 vídeos. Volte a **um pedido só, no fim** (pergunta de 1 palavra ligada ao gancho); use a cena 3 ou 4 para entregar a informação mais valiosa, não para pedir comentário.
 
 ## O que você controla no `spec.json` (vídeo de slides, `tools/video.py`)
 Bloco opcional `"tiktok"` no `spec.json` do dia:

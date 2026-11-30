@@ -61,9 +61,28 @@ Atualizado pela análise semanal (toda segunda). Uma linha por aprendizado, com 
 - 2026-11-23: 4 reposts puros (sem gancho nem narração) ficaram em 77–116 views (média 103), 0 comentários; o repost de Ordem a mercado com gancho + narração fez 142. Repost puro não vale o espaço.
 - 2026-11-23: 0 comentários em 10 vídeos (e só 1 compartilhamento, no ETF). A pergunta no fim do vídeo não está gerando conversa; o Metricool segue sem taxa de conclusão e tempo médio.
 
+## Semana 23 a 29/11/2026 (Metricool em 30/11; o vídeo de 30/11 sai hoje às 19h e entra na próxima)
+| Vídeo | Formato | Categoria | Duração | Views | Curtidas | Coment. | Compart. |
+|---|---|---|---|---|---|---|---|
+| Viver de R$ 4 mil por mês? (25/11) | Steady narrado | conceito | 32 s | 629 | 47 | 0 | 0 |
+| Poupança é a mais segura? (29/11, 1 dia no ar) | Steady narrado | mito | 31 s | 192 | 15 | 0 | 0 |
+| 2% ao ano pode te custar R$ 20 mil (24/11) | slides + gancho + narração | conceito | 29 s | 146 | 11 | 0 | 0 |
+| Fundo só cobra IR quando resgata (26/11) | slides + gancho + narração | mito | 31 s | 105 | 9 | 0 | 0 |
+| Rotativo ou parcelado: 446% ou 194,7%? (28/11, 2 dias) | slides + gancho + narração | confronto | 29 s | 87 | 3 | 0 | 0 |
+| O banco ligou pedindo sua senha? (27/11) | Steady narrado | golpe | 31 s | 78 | 1 | 0 | 0 |
+| Regressiva x progressiva (23/11) | Steady narrado | confronto | — | não saiu (ficou em rascunho, sem aprovação) | | | |
+
+- 2026-11-30: semana com 1.237 views em 6 vídeos (média 206, -18% contra os 251 dos originais da semana anterior); sem a Regra dos 4%, média de 122. Seguidores 61 → 86 (+25, contra +20): o crescimento continuou, puxado por 1 vídeo só.
+- 2026-11-30: "Viver de R$ 4 mil por mês? Precisa de quanto?" (Steady, conceito) fez 629 views e 7,5% de curtidas, 2º melhor da página: desejo concreto em R$ + pergunta sem resposta no gancho. Conceito funciona quando vira meta de vida, não quando é custo ou definição (taxa de adm. 146).
+- 2026-11-30: a série "Golpe da semana" falhou no 1º teste: falsa central fez 78 views (pior original da semana, meta era 450+). O gancho já entregava a resposta ("É golpe.") e o tema é batido; os golpes que bombaram (12 palavras 681, 5% ao mês 479) eram perguntas sem resposta sobre golpe pouco conhecido.
+- 2026-11-30: Steady narrado venceu os slides pela 2ª semana seguida: média de 300 x 113 nesta semana e 362 x 230 na anterior (pelos números atuais).
+- 2026-11-30: gancho com porcentagem abstrata (Rotativo "446% ou 194,7%?", 87) perdeu para gancho em reais (R$ 4 mil 629; R$ 2.200 ou R$ 3.300, hoje 315). E o pedido de comentário no meio do vídeo não funcionou: 0 comentários em 6 vídeos.
+
 ## Testes em andamento
-- VALIDADO em 23/11/2026: narração (Lucas) + vídeo de 27–32 s. Originais narrados da semana: média 251 views, contra 103 dos reposts sem narração e 113–123 dos Steady de 39 s sem narração. Virou regra no TIKTOK.md.
-- VALIDADO em 23/11/2026: gancho de texto + `ritmo` 0,85 nos slides (FGC 326, ETF 373, DY 144, Liquidez 121 em 1 dia; média 241 contra 108–131 dos slides sem gancho da semana 10–16/11). Continua padrão.
-- A partir de 24/11/2026: pedido de comentário de 1 palavra no MEIO do vídeo (fala da cena 3 ou 4: "comenta SIM se você já...") além da pergunta final. Meta: sair de 0 comentário. Medir na análise de 30/11.
-- A partir de 24/11/2026: fim dos reposts puros. Repost só refeito com gancho + narração, e só de temas que já passaram de 300 views (Renda fixa, LCI/LCA x CDB, FII). Medir contra o Ordem a mercado (142).
-- A partir de 24/11/2026: pelo menos 2 vídeos de golpe por semana (série "Golpe da semana", mesmo kicker). Medir se mantêm 450+ views.
+- VALIDADO em 23/11/2026: narração (Lucas) + vídeo de 27–32 s. Continua padrão (todos os vídeos de 23–29/11 tinham 29–32 s).
+- VALIDADO em 23/11/2026: gancho de texto + `ritmo` 0,85 nos slides. Continua padrão, mas os slides ficaram em 87–146 nesta semana: o problema agora é o conteúdo do gancho, não o formato.
+- REPROVADO em 30/11/2026: pedido de comentário de 1 palavra no meio do vídeo (0 comentários em 6 vídeos). Fica 1 pedido só, no fim. Pedir ao Vini o número de comentários do TikTok Studio para descartar falha do Metricool.
+- REPROVADO em 30/11/2026: "2 golpes por semana, mesmo kicker" (falsa central 78). Golpe continua, mas só com pergunta sem resposta sobre golpe pouco conhecido ou com número; nada de "É golpe." no gancho.
+- MANTIDO: fim dos reposts puros (nenhum nesta semana). Repost refeito com gancho + narração ainda não foi testado.
+- A partir de 01/12/2026: gancho em laço aberto com valor em reais (pergunta cuja resposta só vem no fim, ex.: "Viver de R$ 4 mil por mês? Precisa de quanto?"); trocar porcentagem por reais quando der. Meta: originais com média de 250+ sem depender de 1 vídeo. Medir em 07/12.
+- A partir de 01/12/2026: conceito sempre enquadrado como meta ou desejo em reais (viver de renda, juntar 1 milhão), não como custo ou definição. Medir contra os 629 da Regra dos 4%.
