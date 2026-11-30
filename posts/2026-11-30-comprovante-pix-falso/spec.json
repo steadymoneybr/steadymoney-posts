@@ -1,0 +1,100 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Recebeu o<br>comprovante do Pix?",
+   "sub": "Ele pode ser falso.<br>Veja como o golpe funciona.",
+   "category": "golpe"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Golpes",
+   "big": "O print",
+   "sub": "Como o golpe começa",
+   "bullets": [
+    "Alguém compra algo seu ou contrata você",
+    "Manda o print do Pix e pede pressa",
+    "O comprovante parece de verdade",
+    "Mas o dinheiro nunca entrou na sua conta"
+   ],
+   "quote": "Print não é<br>dinheiro na conta."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Golpes",
+   "big": "Agendado",
+   "sub": "O truque da data futura",
+   "bullets": [
+    "O golpista agenda o Pix pra outro dia",
+    "Manda o comprovante do agendamento",
+    "Depois cancela antes da data",
+    "O dinheiro nunca chega até você"
+   ],
+   "quote": "Pix agendado<br>não é Pix pago."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Golpes",
+   "big": "Paguei a mais",
+   "sub": "O golpe da diferença",
+   "bullets": [
+    "Ele diz que mandou um valor maior",
+    "Mostra um comprovante falso ou editado",
+    "E pede pra você devolver a diferença",
+    "Você devolve um dinheiro que não recebeu"
+   ],
+   "quote": "Pediu devolução?<br>Confira antes."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Golpes",
+   "big": "Extrato",
+   "sub": "Como conferir de verdade",
+   "bullets": [
+    "Abra o app do seu banco, não o print",
+    "Veja se o valor caiu no extrato",
+    "Confira o valor e o nome de quem pagou",
+    "Só entregue depois de ver o dinheiro lá"
+   ],
+   "quote": "Quem confirma o Pix<br>é o seu banco."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Golpes",
+   "big": "Caiu?",
+   "sub": "Se já aconteceu",
+   "bullets": [
+    "Guarde os prints da conversa e do perfil",
+    "Denuncie o perfil no site ou app da venda",
+    "Registre um boletim de ocorrência",
+    "Mandou Pix pro golpista? Peça o MED"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>já te mandaram um<br>comprovante falso?<br>Sim ou não?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Print não é dinheiro na conta",
+   "Pix agendado não é Pix pago",
+   "Confira no extrato do seu banco"
+  ]
+ },
+ "tiktok": {
+  "gancho": {
+   "kicker": "Alerta de golpe",
+   "l1": "Te mandaram o print do Pix?",
+   "l2": "Pode ser falso."
+  },
+  "ritmo": 0.85,
+  "narracao": [
+   "Te mandaram o print do Pix com pressa? Cuidado: esse comprovante pode ser falso.",
+   "O print parece de verdade, mas o dinheiro nunca entrou na sua conta.",
+   "Outro truque: ele agenda o Pix, manda o comprovante e cancela antes da data.",
+   "Ou diz que pagou a mais e pede a diferença. Já te mandaram print assim? Comenta SIM.",
+   "Quem confirma o Pix é o seu banco. Confira o extrato antes de entregar.",
+   "Mandou Pix pro golpista? Peça o MED ao banco. Já te mandaram comprovante falso? Sim ou não?",
+   "Segue a Steady Money pra aprender mais."
+  ]
+ }
+}
