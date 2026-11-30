@@ -14,10 +14,11 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 | 2026-11-24 | Urubu do Flamengo: apelido pejorativo dos rivais (anos 1960) virou mascote; 1º/06/1969, Flamengo 2x1 Botafogo no Maracanã, fim de 4 anos sem vencer o rival no Carioca; torcedores soltaram urubu com bandeira presa nas patas; Henfil levou às charges; substituiu o Popeye (anos 1940) | Lance, A Bola, Jornal de Brasília, flamengo.com.br, Goal |
 | 2026-11-26 | Regra do recuo: Copa de 1990 com 2,21 gols/jogo (menor média das Copas); Irlanda 0x0 Egito, Packie Bonner ~6 min no total com a bola nas mãos; IFAB proibiu em 1992 o goleiro de pegar com a mão o recuo intencional com o pé; Euro 92 a última com recuo liberado, Olimpíada de Barcelona 1992 a 1ª com a regra; punição tiro livre indireto | Wikipedia, Irish Times, Goal, 99% Invisible, Sportskeeda, ESPN, Guinness |
 | 2026-11-27 | Gol de ouro: FIFA criou em 1993; Camarões 2x1 Brasil nas quartas de Sydney 2000 (Camarões com 9, Ronaldinho empatou nos acréscimos, M'Bami gol de ouro aos 113'; Camarões campeão nos pênaltis x Espanha); Blanc 1º gol de ouro das Copas (França 1x0 Paraguai, 1998); Trezeguet na final da Euro 2000 (2x1 Itália); abolido depois da Euro 2004 | Olympics.com, Olympedia, Trivela, ESPN, DFB, Wikipedia, Sky Sport, These Football Times |
+| 2026-11-29 | Hungria 10x1 El Salvador (15/06/1982, Elche, Copa da Espanha): único time com 10 gols num jogo de Copa (vale após 2026, maior de 2026 foi 7x1); intervalo 3x0; László Kiss saiu do banco e fez 69', 72', 76' (hat-trick mais rápido, 7 min, e único de reserva); Ramírez 64', único gol de El Salvador em Copas; Hungria eliminada em 3º no grupo (4x1 Argentina, 1x1 Bélgica) | Wikipedia, Guinness, FIFA, Trivela, Flashscore |
 
 ## Banco de ideias (confirmar os números antes de usar)
 - A Copa de 1950 não teve final (quadrangular) e o Maracanazo (já pronta em g5/exemplo-curiosidade/)
-- Maior goleada da história das Copas
+- Maior goleada da história das Copas (Hungria 10x1 já usado em 29/11/2026)
 - Gol mais rápido da história das Copas (já usado em 21/11/2026)
 - O recorde de gols numa única Copa (checar se a Copa de 2026 mudou algo)
 - Origem dos apelidos de clubes brasileiros (Urubu já usado em 24/11/2026; sobram Porco, Peixe, Timão…)

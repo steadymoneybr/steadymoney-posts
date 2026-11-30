@@ -1,0 +1,68 @@
+{
+ "formato": "curiosidade",
+ "tag": "Curiosidade · Copas",
+ "vtag": "Copa do Mundo",
+ "kicker": "Recorde de gols nas Copas",
+ "hook": "10 gols num jogo de Copa. Só uma vez.",
+ "lead": "Em 1982, a Hungria fez 10x1 em El Salvador. Até hoje, nenhuma outra seleção chegou a 10 gols numa partida de Copa do Mundo.",
+ "date": "29.11.2026",
+ "source": "Wikipedia / FIFA / Guinness / Trivela / Flashscore",
+ "slides": [
+  {
+   "tag": "1 de 4 · O jogo",
+   "big": "10x1",
+   "title": "Hungria x El Salvador",
+   "text": "Em 15 de junho de 1982, em Elche, na Copa da Espanha. No intervalo estava só 3x0. No 2º tempo, saíram mais 8 gols."
+  },
+  {
+   "tag": "2 de 4 · O reserva",
+   "big": "7 min",
+   "title": "o hat-trick de László Kiss",
+   "text": "Kiss entrou no 2º tempo e marcou aos 69', 72' e 76'. É o hat-trick mais rápido das Copas e o único feito por um reserva."
+  },
+  {
+   "tag": "3 de 4 · O outro lado",
+   "big": "1",
+   "title": "o único gol de El Salvador em Copas",
+   "text": "Luis Ramírez descontou aos 64'. Em duas Copas (1970 e 1982), foi o único gol da história de El Salvador no torneio."
+  },
+  {
+   "tag": "4 de 4 · A ironia",
+   "big": "Eliminada",
+   "title": "a Hungria caiu na 1ª fase",
+   "text": "Depois dos 10 gols, perdeu de 4x1 para a Argentina e empatou com a Bélgica. Terminou em 3º no grupo e voltou pra casa."
+  }
+ ],
+ "cta": "Qual foi a goleada mais absurda que você já viu?",
+ "beats": [
+  {
+   "big": "10 GOLS",
+   "small": "num jogo de Copa. Só uma vez."
+  },
+  {
+   "big": "HUNGRIA<br>10x1",
+   "small": "El Salvador, Copa de 1982"
+  },
+  {
+   "big": "3x0",
+   "small": "era só o placar do intervalo"
+  },
+  {
+   "big": "7 MIN",
+   "small": "Kiss saiu do banco e fez 3 gols"
+  },
+  {
+   "big": "1 GOL",
+   "small": "o único de El Salvador em Copas"
+  },
+  {
+   "big": "ELIMINADA",
+   "small": "a Hungria caiu na 1ª fase"
+  },
+  {
+   "big": "E AÍ?",
+   "small": "Segue a G5 pra mais histórias assim"
+  }
+ ],
+ "theme": "laranja"
+}
