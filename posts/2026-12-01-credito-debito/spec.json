@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Crédito<br>x<br>Débito",
+   "sub": "Qual dos dois pesa mais<br>no seu orçamento?",
+   "category": "confronto"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Crédito x Débito",
+   "big": "Débito",
+   "sub": "O dinheiro sai na hora",
+   "bullets": [
+    "Desconta direto do saldo da conta",
+    "Só gasta o que já tem",
+    "Sem fatura e sem juros",
+    "O saldo mostra o mês real"
+   ],
+   "quote": "Gastou,<br>viu na hora."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Crédito x Débito",
+   "big": "Crédito",
+   "sub": "Você paga depois",
+   "bullets": [
+    "A compra vai pra fatura do mês",
+    "Dá até uns 40 dias pra pagar",
+    "O limite não é dinheiro seu",
+    "Fica fácil perder a conta"
+   ],
+   "quote": "Limite<br>não é salário."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Crédito x Débito",
+   "big": "R$ 600",
+   "sub": "O peso das parcelas",
+   "bullets": [
+    "Cada parcela parece pequena",
+    "4 compras com parcela de R$ 150",
+    "= R$ 600 do salário já comprometidos",
+    "Todo mês, até a última parcela"
+   ],
+   "quote": "Parcela pequena,<br>conta grande."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Crédito x Débito",
+   "big": "Rotativo",
+   "sub": "Quando o crédito fica caro",
+   "bullets": [
+    "Pagou só parte da fatura? Rotativo",
+    "Um dos juros mais caros do país",
+    "Juros podem dobrar a dívida (teto 100%)",
+    "No débito, esse risco não existe"
+   ],
+   "quote": "O atraso<br>é que pesa."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Crédito x Débito",
+   "big": "Controle",
+   "sub": "Qual pesa mais?",
+   "bullets": [
+    "Crédito pesa quando vira dívida",
+    "Fatura paga inteira: sem juros",
+    "Perde o controle? Débito ajuda",
+    "O gasto tem que caber no salário"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>você usa mais qual?<br>Crédito ou débito?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Débito sai na hora do saldo",
+   "Crédito é dinheiro do banco",
+   "Parcelas somam todo mês"
+  ]
+ }
+}

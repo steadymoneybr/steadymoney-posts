@@ -1,0 +1,160 @@
+{
+ "titulo": "Crédito x Débito",
+ "destaques": [
+  "crédito",
+  "débito",
+  "Crédito",
+  "Débito",
+  "R$",
+  "1.000",
+  "2.000",
+  "600",
+  "150",
+  "quanto",
+  "rotativo",
+  "Rotativo",
+  "fatura",
+  "limite",
+  "salário",
+  "dívida",
+  "Curte",
+  "manda",
+  "Steady",
+  "Money",
+  "juros"
+ ],
+ "cenas": [
+  {
+   "dur": 4.2,
+   "pill": "QUAL A DIFERENÇA?",
+   "legenda": [
+    "Compra de R$ 1.000.",
+    "No débito: R$ 1.000.",
+    "No crédito,",
+    "pode virar quanto?"
+   ],
+   "personagem": {
+    "img": "P04.png",
+    "x": 280,
+    "h": 880
+   },
+   "objetos": [
+    {
+     "img": "O13.png",
+     "x": 780,
+     "w": 360
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "interrogacao",
+     "x": 860,
+     "y": 520
+    }
+   ],
+   "narracao": "Compra de mil reais. No débito, custa mil. No crédito, pode virar quanto?"
+  },
+  {
+   "dur": 4.0,
+   "pill": "DÉBITO",
+   "legenda": [
+    "Sai na hora",
+    "do seu saldo.",
+    "Sem fatura,",
+    "sem juros."
+   ],
+   "personagem": {
+    "img": "P12.png"
+   },
+   "narracao": "No débito, sai na hora do seu saldo. Sem fatura e sem juros."
+  },
+  {
+   "dur": 3.8,
+   "pill": "CRÉDITO",
+   "legenda": [
+    "Paga depois,",
+    "na fatura.",
+    "Limite não",
+    "é salário."
+   ],
+   "personagem": {
+    "img": "P11.png"
+   },
+   "narracao": "No crédito, você paga depois, na fatura. Mas limite não é salário."
+  },
+  {
+   "dur": 2.6,
+   "legenda": [
+    "Curte",
+    "e manda pra quem",
+    "vive no cartão."
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "efeitos": [
+    {
+     "tipo": "coracoes"
+    }
+   ],
+   "narracao": "Curte e manda pra quem vive no cartão."
+  },
+  {
+   "dur": 4.6,
+   "pill": "AS PARCELAS",
+   "legenda": [
+    "4 parcelas",
+    "de R$ 150",
+    "= R$ 600 do salário",
+    "todo mês."
+   ],
+   "personagem": {
+    "img": "P19.png"
+   },
+   "narracao": "Quatro parcelas de cento e cinquenta? São seiscentos reais do salário, todo mês."
+  },
+  {
+   "dur": 4.6,
+   "pill": "ROTATIVO",
+   "legenda": [
+    "Ficou devendo",
+    "os R$ 1.000?",
+    "No rotativo, vira",
+    "até R$ 2.000."
+   ],
+   "personagem": {
+    "img": "P13.png",
+    "anim": "shake"
+   },
+   "narracao": "Ficou devendo os mil reais na fatura? No rotativo, a dívida pode chegar a dois mil."
+  },
+  {
+   "dur": 4.4,
+   "pill": "A RESPOSTA",
+   "legenda": [
+    "Crédito pesa",
+    "quando vira dívida.",
+    "Você usa mais qual?",
+    "Crédito ou débito?"
+   ],
+   "personagem": {
+    "img": "P09.png"
+   },
+   "narracao": "O crédito só pesa quando vira dívida. E você, usa mais crédito ou débito?"
+  },
+  {
+   "dur": 2.6,
+   "legenda": [
+    "Segue a",
+    "Steady Money",
+    "pra aprender",
+    "mais."
+   ],
+   "personagem": {
+    "img": "P10.png"
+   },
+   "narracao": "Segue a Steady Money pra aprender mais."
+  }
+ ]
+}
