@@ -15,6 +15,7 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 | 2026-11-26 | Regra do recuo: Copa de 1990 com 2,21 gols/jogo (menor média das Copas); Irlanda 0x0 Egito, Packie Bonner ~6 min no total com a bola nas mãos; IFAB proibiu em 1992 o goleiro de pegar com a mão o recuo intencional com o pé; Euro 92 a última com recuo liberado, Olimpíada de Barcelona 1992 a 1ª com a regra; punição tiro livre indireto | Wikipedia, Irish Times, Goal, 99% Invisible, Sportskeeda, ESPN, Guinness |
 | 2026-11-27 | Gol de ouro: FIFA criou em 1993; Camarões 2x1 Brasil nas quartas de Sydney 2000 (Camarões com 9, Ronaldinho empatou nos acréscimos, M'Bami gol de ouro aos 113'; Camarões campeão nos pênaltis x Espanha); Blanc 1º gol de ouro das Copas (França 1x0 Paraguai, 1998); Trezeguet na final da Euro 2000 (2x1 Itália); abolido depois da Euro 2004 | Olympics.com, Olympedia, Trivela, ESPN, DFB, Wikipedia, Sky Sport, These Football Times |
 | 2026-11-29 | Hungria 10x1 El Salvador (15/06/1982, Elche, Copa da Espanha): único time com 10 gols num jogo de Copa (vale após 2026, maior de 2026 foi 7x1); intervalo 3x0; László Kiss saiu do banco e fez 69', 72', 76' (hat-trick mais rápido, 7 min, e único de reserva); Ramírez 64', único gol de El Salvador em Copas; Hungria eliminada em 3º no grupo (4x1 Argentina, 1x1 Bélgica) | Wikipedia, Guinness, FIFA, Trivela, Flashscore |
+| 2026-11-30 | Saga do gol 1000 de Pelé: 999º de pênalti x Botafogo-PB em João Pessoa (14/11/1969), goleiro Jair do Santos simulou lesão e Pelé foi pro gol; 16/11 Bahia 1x1 Santos na Fonte Nova, Nildo tirou em cima da linha e foi vaiado; 19/11/1969 Maracanã, Vasco 1x2 Santos, pênalti de Fernando aos 33' do 2º tempo, Andrada tocou na bola; volta com camisa do Vasco com o 1000, dedicou às criancinhas | FIFA, Brasil de Fato, A Tarde, O Povo, NetVasco, Trivela, Folha PE |
 
 ## Banco de ideias (confirmar os números antes de usar)
 - A Copa de 1950 não teve final (quadrangular) e o Maracanazo (já pronta em g5/exemplo-curiosidade/)
@@ -27,4 +28,5 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 - Regras que já existiram e sumiram (recuo já usado em 26/11/2026; gol de ouro em 27/11/2026)
 - Maior público da história de um jogo de futebol no Brasil (Fla-Flu de 1963 já usado em 18/11/2026; sobra Brasil x Paraguai 1969 / final de 1950)
 - A maior sequência invicta da história de um clube brasileiro
+- Gol 1000 de Pelé já usado em 30/11/2026 (sobra o gol 1000 do Romário)
 - Goleiros artilheiros (Rogério Ceni já usado em 17/11/2026; dá pra fazer Chilavert/outros goleiros)

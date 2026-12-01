@@ -1,0 +1,68 @@
+{
+ "formato": "curiosidade",
+ "tag": "Curiosidade · Pelé",
+ "vtag": "Gol 1000 de Pelé",
+ "kicker": "A saga do gol 1000",
+ "hook": "Pelé virou goleiro pro gol 1000 não sair.",
+ "lead": "Em 1969, preso no 999, Pelé virou goleiro do Santos na Paraíba. O plano era o gol 1000 sair num palco maior.",
+ "date": "30.11.2026",
+ "source": "FIFA / Brasil de Fato / A Tarde / O Povo / NetVasco",
+ "slides": [
+  {
+   "tag": "1 de 4 · O plano",
+   "big": "999",
+   "title": "e Pelé virou goleiro",
+   "text": "14/11/1969, em João Pessoa, contra o Botafogo-PB. Pelé fez o 999º de pênalti. Aí o goleiro Jair \"se machucou\", não tinha reserva, e Pelé foi pro gol."
+  },
+  {
+   "tag": "2 de 4 · A vaia",
+   "big": "Na linha",
+   "title": "o zagueiro salvou e foi vaiado",
+   "text": "16/11, Fonte Nova, Bahia 1x1 Santos. Pelé driblou o goleiro, mas o zagueiro Nildo tirou em cima da linha. O estádio inteiro vaiou."
+  },
+  {
+   "tag": "3 de 4 · O pênalti",
+   "big": "33'",
+   "title": "do 2º tempo no Maracanã",
+   "text": "19/11/1969, Vasco x Santos. Fernando derrubou Pelé na área. O goleiro argentino Andrada ainda tocou na bola, mas não segurou: gol 1000."
+  },
+  {
+   "tag": "4 de 4 · A festa",
+   "big": "1000",
+   "title": "nas costas da camisa do Vasco",
+   "text": "Pelé deu a volta no Maracanã com uma camisa do Vasco com o número 1000 e dedicou o gol às criancinhas. O Santos venceu por 2x1."
+  }
+ ],
+ "cta": "O gol 1000 do Romário vale tanto quanto o do Pelé?",
+ "beats": [
+  {
+   "big": "PELÉ<br>GOLEIRO",
+   "small": "pro gol 1000 não sair ali"
+  },
+  {
+   "big": "999",
+   "small": "de pênalti, na Paraíba, 1969"
+  },
+  {
+   "big": "GOLEIRO<br>\"LESIONADO\"",
+   "small": "e Pelé foi pra baixo da trave"
+  },
+  {
+   "big": "NA LINHA",
+   "small": "em Salvador, zagueiro salvou"
+  },
+  {
+   "big": "VAIADO",
+   "small": "pelo próprio estádio"
+  },
+  {
+   "big": "1000",
+   "small": "de pênalti no Maracanã"
+  },
+  {
+   "big": "E AÍ?",
+   "small": "O do Romário vale igual?"
+  }
+ ],
+ "theme": "azul"
+}
