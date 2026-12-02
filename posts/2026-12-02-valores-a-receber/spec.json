@@ -1,0 +1,100 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Dinheiro esquecido<br>no seu CPF?",
+   "sub": "Cuidado com o golpe dos<br>valores a receber.",
+   "category": "golpe"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Golpes",
+   "big": "A isca",
+   "sub": "Como o golpe começa",
+   "bullets": [
+    "Chega SMS, e-mail ou WhatsApp com um link",
+    "Diz que tem dinheiro esquecido no seu CPF",
+    "Às vezes vem até vídeo falso de famoso",
+    "O link leva pra um site ou app falso"
+   ],
+   "quote": "O Banco Central<br>não manda link."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Golpes",
+   "big": "A taxa",
+   "sub": "O pedido que entrega o golpe",
+   "bullets": [
+    "O site falso mostra um valor alto pra você",
+    "Depois cobra uma taxa pra liberar o saque",
+    "Ou pede sua senha e seus dados do banco",
+    "Você paga e o dinheiro nunca aparece"
+   ],
+   "quote": "Pra receber,<br>você não paga nada."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Golpes",
+   "big": "1 site só",
+   "sub": "Onde consultar de verdade",
+   "bullets": [
+    "O único site oficial é do Banco Central",
+    "valoresareceber.bcb.gov.br",
+    "Digite o endereço direto no navegador",
+    "Não clique em link que chega por mensagem"
+   ],
+   "quote": "Só vale este:<br>valoresareceber.bcb.gov.br"
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Golpes",
+   "big": "De graça",
+   "sub": "Como funciona o resgate de verdade",
+   "bullets": [
+    "Consultar e pedir o dinheiro não custa nada",
+    "Pra pedir: gov.br prata ou ouro e verificação em 2 etapas",
+    "Você escolhe uma chave Pix sua pra receber",
+    "Pedindo por Pix, cai em até 12 dias úteis"
+   ],
+   "quote": "O dinheiro vem<br>direto pra sua conta."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Golpes",
+   "big": "Nunca",
+   "sub": "O que o Banco Central não faz",
+   "bullets": [
+    "Mandar link por SMS, e-mail ou WhatsApp",
+    "Ligar pra falar de valores a receber",
+    "Pedir sua senha ou cobrar qualquer taxa",
+    "Caiu? Avise seu banco e registre um B.O."
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>já te mandaram link de<br>dinheiro esquecido?<br>Sim ou não?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "O BC não manda link nem liga",
+   "Pra receber, não se paga taxa",
+   "Consulte só no site do BC"
+  ]
+ },
+ "tiktok": {
+  "gancho": {
+   "kicker": "Alerta de golpe",
+   "l1": "Um site mostrou<br>R$ 3 mil esquecidos<br>no seu CPF?",
+   "l2": "Só 1 site é oficial."
+  },
+  "ritmo": 0.85,
+  "narracao": [
+   "Um site mostrou três mil reais esquecidos no seu CPF? Cuidado: só um site é oficial.",
+   "Chega SMS, e-mail ou WhatsApp com um link. Mas o Banco Central não manda link.",
+   "O site falso mostra um valor alto e cobra taxa pra liberar. Você paga e nada chega.",
+   "Só vale valores a receber ponto bê cê bê ponto gov ponto br. Digite direto no navegador.",
+   "Consultar e pedir é de graça. Pedindo por Pix no site, cai em até doze dias úteis.",
+   "O Banco Central nunca liga nem cobra taxa. Já te mandaram esse link? Sim ou não?",
+   "Segue a Steady Money pra aprender mais."
+  ]
+ }
+}
