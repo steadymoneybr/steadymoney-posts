@@ -1,0 +1,113 @@
+{
+ "comp": "Premier League · 13ª rodada",
+ "date": "01.12.2026",
+ "source": "ESPN / Sports Mole / Sky Sports",
+ "home": "Coventry",
+ "away": "Ipswich",
+ "hs": 2,
+ "as": 0,
+ "scorers": {
+  "home": [
+   "Thomas-Asante 42'",
+   "Thomas-Asante 88'"
+  ],
+  "away": []
+ },
+ "kicker": "Coventry vence",
+ "hook": "21 chutes<br>com menos bola.",
+ "lead": "Com 46% de posse, o Coventry finalizou 21 vezes, acertou 8 no gol e venceu com 2 gols de Thomas-Asante, os primeiros dele na Premier.",
+ "slides": [
+  {
+   "type": "bars",
+   "tag": "1 de 4 · O jogo",
+   "title": "Menos bola,<br>muito mais chute",
+   "rows": [
+    [
+     "Posse",
+     46,
+     54,
+     "%"
+    ],
+    [
+     "Finalizações",
+     21,
+     13
+    ],
+    [
+     "No alvo",
+     8,
+     2
+    ]
+   ],
+   "note": "O Ipswich ficou mais com a bola, mas acertou só 2 chutes no gol. Só no 1º tempo, o Coventry finalizou 12 vezes."
+  },
+  {
+   "type": "big",
+   "tag": "2 de 4 · O herói",
+   "kicker": "Os 2 primeiros gols dele na Premier",
+   "a": "42'",
+   "la": "1º gol",
+   "b": "88'",
+   "lb": "2º gol",
+   "winner": "a",
+   "note": "O 1º foi validado pelo VAR depois da checagem de impedimento. No 2º, Rudoni ajeitou de cabeça e Thomas-Asante fechou de perto."
+  },
+  {
+   "type": "big",
+   "tag": "3 de 4 · A fase",
+   "kicker": "Momentos opostos",
+   "a": "3",
+   "la": "Vitórias seguidas do Coventry em casa",
+   "b": "7",
+   "lb": "Jogos do Ipswich sem vencer",
+   "winner": "a",
+   "note": "Os dois subiram nesta temporada. O Coventry, de volta à elite depois de 25 anos, foi a 15 pontos; o Ipswich parou nos 12."
+  },
+  {
+   "type": "big",
+   "tag": "4 de 4 · A tabela",
+   "kicker": "Próximo rival do Coventry: Man United",
+   "a": "15",
+   "la": "Coventry (14º)",
+   "b": "8",
+   "lb": "Man United (19º)",
+   "winner": "a",
+   "note": "O Coventry abriu 6 pontos da zona de rebaixamento e encara no sábado o Manchester United, 7 pontos atrás, em 19º."
+  }
+ ],
+ "cta": "O Man United corre risco de cair?",
+ "hook_static": true,
+ "vtag": "Premier League",
+ "vfoot": "Análise",
+ "beats": [
+  {
+   "big": "21 CHUTES",
+   "small": "com 46% da bola: Coventry 2 x 0 Ipswich"
+  },
+  {
+   "big": "8 x 2",
+   "small": "chutes no alvo"
+  },
+  {
+   "big": "42'",
+   "small": "1º gol de Thomas-Asante na Premier"
+  },
+  {
+   "big": "88'",
+   "small": "ele de novo, pra fechar a conta"
+  },
+  {
+   "big": "3 SEGUIDAS",
+   "small": "vitórias do Coventry em casa"
+  },
+  {
+   "big": "MAN UTD<br>EM 19º",
+   "small": "o próximo rival, 7 pontos atrás"
+  },
+  {
+   "big": "E AÍ?",
+   "small": "O Man United corre risco de cair?"
+  }
+ ],
+ "theme": "escuro"
+}
