@@ -44,7 +44,7 @@ Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `m
 | 36 | Pagar o mínimo da fatura resolve? | Finanças Básico | mito | pendente |
 | 37 | Golpe dos "valores a receber" falsos | Finanças Básico | golpe | publicado 2026-12-02 |
 | 38 | Tesouro Selic x Tesouro Prefixado | Renda Fixa | confronto | pendente |
-| 39 | Consórcio é investimento? | Finanças Intermediário | mito | pendente |
+| 39 | Consórcio é investimento? | Finanças Intermediário | mito | publicado 2026-12-03 |
 | 40 | Golpe do robô de trader que "rende sozinho" | Multiplicar Dinheiro com Risco Baixo | golpe | pendente |
 | 41 | Empréstimo pessoal x consignado: o custo real | Finanças Compacto | confronto | pendente |
 | 42 | Ganhar mais resolve as dívidas? | Finanças Compacto | mito | pendente |

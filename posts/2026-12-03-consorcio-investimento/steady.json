@@ -1,0 +1,165 @@
+{
+ "titulo": "Consórcio é investimento?",
+ "destaques": [
+  "consórcio",
+  "Consórcio",
+  "investimento",
+  "R$",
+  "100",
+  "115",
+  "0",
+  "mil",
+  "15%",
+  "taxa",
+  "juros",
+  "rendimento",
+  "1º",
+  "último",
+  "compra",
+  "Mito",
+  "verdade",
+  "Curte",
+  "manda",
+  "Steady",
+  "Money"
+ ],
+ "cenas": [
+  {
+   "dur": 3.6,
+   "pill": "MITO OU VERDADE?",
+   "legenda": [
+    "Carta de R$ 100 mil,",
+    "sem juros.",
+    "Quanto você paga",
+    "no fim?"
+   ],
+   "personagem": {
+    "img": "P04.png",
+    "x": 280,
+    "h": 880
+   },
+   "objetos": [
+    {
+     "img": "O02.png",
+     "x": 780,
+     "w": 360
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "interrogacao",
+     "x": 860,
+     "y": 520
+    }
+   ],
+   "narracao": "Consórcio de cem mil reais, sem juros. Mas quanto você paga no fim?"
+  },
+  {
+   "dur": 3.6,
+   "pill": "O QUE É",
+   "legenda": [
+    "Um grupo paga",
+    "parcelas todo mês.",
+    "Sorteio ou lance",
+    "decide quem leva."
+   ],
+   "personagem": {
+    "img": "P12.png"
+   },
+   "narracao": "Um grupo paga parcelas todo mês. Sorteio ou lance decide quem leva."
+  },
+  {
+   "dur": 3.6,
+   "pill": "RENDIMENTO",
+   "legenda": [
+    "R$ 0 de rendimento.",
+    "A carta só",
+    "é corrigida."
+   ],
+   "personagem": {
+    "img": "P13.png",
+    "anim": "shake"
+   },
+   "narracao": "Seu dinheiro não rende juros pra você. A carta só é corrigida pelo preço do bem."
+  },
+  {
+   "dur": 3.0,
+   "legenda": [
+    "Curte e manda",
+    "pra quem acha",
+    "que consórcio rende."
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "efeitos": [
+    {
+     "tipo": "coracoes"
+    }
+   ],
+   "narracao": "Curte e manda pra quem acha que consórcio rende."
+  },
+  {
+   "dur": 3.6,
+   "pill": "O TEMPO",
+   "legenda": [
+    "Pode sair no 1º mês",
+    "ou só no último."
+   ],
+   "personagem": {
+    "img": "P11.png",
+    "x": 280,
+    "h": 880
+   },
+   "objetos": [
+    {
+     "img": "O12.png",
+     "x": 780,
+     "w": 340
+    }
+   ],
+   "narracao": "A carta pode sair no primeiro mês ou só no último."
+  },
+  {
+   "dur": 3.6,
+   "pill": "A CONTA",
+   "legenda": [
+    "Sem juros,",
+    "mas com taxa.",
+    "Taxa de 15%:",
+    "No mínimo R$ 115 mil."
+   ],
+   "personagem": {
+    "img": "P19.png"
+   },
+   "narracao": "Sem juros, mas com taxa. Com quinze por cento, você paga pelo menos cento e quinze mil."
+  },
+  {
+   "dur": 3.6,
+   "pill": "A RESPOSTA",
+   "legenda": [
+    "Consórcio é compra,",
+    "não investimento.",
+    "Mito ou verdade?"
+   ],
+   "personagem": {
+    "img": "P09.png"
+   },
+   "narracao": "Consórcio é compra parcelada, não investimento. Mito ou verdade?"
+  },
+  {
+   "dur": 2.6,
+   "legenda": [
+    "Segue a",
+    "Steady Money",
+    "pra aprender",
+    "mais."
+   ],
+   "personagem": {
+    "img": "P10.png"
+   },
+   "narracao": "Segue a Steady Money pra aprender mais."
+  }
+ ]
+}

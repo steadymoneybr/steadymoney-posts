@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Consórcio é<br>investimento?",
+   "sub": "Parece poupança forçada.<br>Mas a conta é outra.",
+   "category": "mito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Consórcio",
+   "big": "Compra",
+   "sub": "O que é consórcio",
+   "bullets": [
+    "Um grupo paga parcelas todo mês",
+    "Todo mês, alguém é contemplado",
+    "Quem leva: sorteio ou lance",
+    "É compra programada, não aplicação"
+   ],
+   "quote": "Junta pra comprar,<br>não pra render."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Consórcio",
+   "big": "15%",
+   "sub": "A taxa de administração",
+   "bullets": [
+    "Não tem juros, mas tem taxa",
+    "Costuma ficar entre 10% e 25%",
+    "Carta de R$ 100 mil com taxa de 15%",
+    "= R$ 115 mil pagos, no mínimo"
+   ],
+   "quote": "Sem juros<br>não é de graça."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Consórcio",
+   "big": "R$ 0",
+   "sub": "De rendimento",
+   "bullets": [
+    "A carta é corrigida por um índice",
+    "Isso só acompanha o preço do bem",
+    "Ninguém te paga juros pelo que pagou",
+    "Investimento rende; consórcio custa"
+   ],
+   "quote": "Correção<br>não é lucro."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Consórcio",
+   "big": "Tempo",
+   "sub": "Quando você recebe?",
+   "bullets": [
+    "Pode ser no 1º mês ou no último",
+    "Lance pode antecipar, se ganhar",
+    "Desistiu? O dinheiro volta devagar",
+    "Só no sorteio ou no fim do grupo"
+   ],
+   "quote": "Sem pressa,<br>sem garantia de data."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Consórcio",
+   "big": "Mito",
+   "sub": "A resposta",
+   "bullets": [
+    "Consórcio não é investimento",
+    "É um jeito de comprar parcelado",
+    "Compare o custo total antes",
+    "Leia taxa, prazo e regras do contrato"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>consórcio é investimento?<br>Mito ou verdade?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "É compra, não aplicação",
+   "Taxa de adm. de 10% a 25%",
+   "Seu dinheiro não rende juros"
+  ]
+ }
+}
