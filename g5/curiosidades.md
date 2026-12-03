@@ -16,12 +16,13 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 | 2026-11-27 | Gol de ouro: FIFA criou em 1993; Camarões 2x1 Brasil nas quartas de Sydney 2000 (Camarões com 9, Ronaldinho empatou nos acréscimos, M'Bami gol de ouro aos 113'; Camarões campeão nos pênaltis x Espanha); Blanc 1º gol de ouro das Copas (França 1x0 Paraguai, 1998); Trezeguet na final da Euro 2000 (2x1 Itália); abolido depois da Euro 2004 | Olympics.com, Olympedia, Trivela, ESPN, DFB, Wikipedia, Sky Sport, These Football Times |
 | 2026-11-29 | Hungria 10x1 El Salvador (15/06/1982, Elche, Copa da Espanha): único time com 10 gols num jogo de Copa (vale após 2026, maior de 2026 foi 7x1); intervalo 3x0; László Kiss saiu do banco e fez 69', 72', 76' (hat-trick mais rápido, 7 min, e único de reserva); Ramírez 64', único gol de El Salvador em Copas; Hungria eliminada em 3º no grupo (4x1 Argentina, 1x1 Bélgica) | Wikipedia, Guinness, FIFA, Trivela, Flashscore |
 | 2026-11-30 | Saga do gol 1000 de Pelé: 999º de pênalti x Botafogo-PB em João Pessoa (14/11/1969), goleiro Jair do Santos simulou lesão e Pelé foi pro gol; 16/11 Bahia 1x1 Santos na Fonte Nova, Nildo tirou em cima da linha e foi vaiado; 19/11/1969 Maracanã, Vasco 1x2 Santos, pênalti de Fernando aos 33' do 2º tempo, Andrada tocou na bola; volta com camisa do Vasco com o 1000, dedicou às criancinhas | FIFA, Brasil de Fato, A Tarde, O Povo, NetVasco, Trivela, Folha PE |
+| 2026-12-02 | Just Fontaine, 13 gols na Copa de 1958 (recorde de uma edição, segue após 2026: Mbappé artilheiro com 10); chuteiras emprestadas pelo reserva Stéphane Bruey; gol nos 6 jogos (3 Paraguai 7x3, 2 Iugoslávia, 1 Escócia, 2 Irlanda do Norte, 1 Brasil na semi 5x2, 4 Alemanha Ocidental no 3º lugar 6x3); Kocsis 11 (1954), Müller 10 (1970); parou em 1962 aos 28 por lesão | FIFA, UEFA, Lance, Olympics.com, Wikipedia, Exame, O Povo, Récord |
 
 ## Banco de ideias (confirmar os números antes de usar)
 - A Copa de 1950 não teve final (quadrangular) e o Maracanazo (já pronta em g5/exemplo-curiosidade/)
 - Maior goleada da história das Copas (Hungria 10x1 já usado em 29/11/2026)
 - Gol mais rápido da história das Copas (já usado em 21/11/2026)
-- O recorde de gols numa única Copa (checar se a Copa de 2026 mudou algo)
+- O recorde de gols numa única Copa (Fontaine já usado em 02/12/2026)
 - Origem dos apelidos de clubes brasileiros (Urubu já usado em 24/11/2026; sobram Porco, Peixe, Timão…)
 - Jogador com mais jogos pela Seleção Brasileira
 - Clube com mais títulos brasileiros e a história das unificações de 2010
