@@ -1,0 +1,72 @@
+{
+ "formato": "curiosidade",
+ "tag": "Curiosidade · Copa de 1962",
+ "vtag": "Copa de 1962",
+ "kicker": "O cão da Copa de 1962",
+ "hook": "Fez xixi num inglês. E virou cachorro do Garrincha.",
+ "lead": "Um vira-lata invadiu Brasil x Inglaterra na Copa de 1962, molhou a camisa de Jimmy Greaves e terminou morando com o Mané em Pau Grande.",
+ "date": "03.12.2026",
+ "source": "FIFA / DFB / Lance / the18",
+ "slides": [
+  {
+   "tag": "1 de 4 · A invasão",
+   "big": "1962",
+   "title": "Brasil x Inglaterra, quartas",
+   "text": "Em Viña del Mar, um vira-lata preto invadiu o campo. Nem o goleiro Springett nem o Garrincha conseguiram pegar, e o juiz parou o jogo."
+  },
+  {
+   "tag": "2 de 4 · O xixi",
+   "big": "De 4",
+   "title": "Greaves pegou o cachorro",
+   "text": "O atacante inglês Jimmy Greaves ficou de quatro e chamou o bicho. Pegou no colo e levou xixi na camisa. Sem camisa reserva, jogou assim até o fim."
+  },
+  {
+   "tag": "3 de 4 · O jogo",
+   "big": "3x1",
+   "title": "Brasil na semifinal",
+   "text": "Garrincha fez 2 (31' e 59') e Vavá fez o outro (53'). Hitchens descontou pros ingleses (38')."
+  },
+  {
+   "tag": "4 de 4 · O Bi",
+   "big": "Bi",
+   "title": "o nome do cachorro",
+   "text": "A revista O Cruzeiro levou o cão pro Brasil e sorteou entre os jogadores. Garrincha ganhou, levou pra Pau Grande e batizou de Bi, pelo bicampeonato."
+  }
+ ],
+ "cta": "Qual a invasão de campo mais bizarra que você já viu?",
+ "beats": [
+  {
+   "big": "XIXI NO<br>INGLÊS",
+   "small": "e o cachorro virou do Garrincha"
+  },
+  {
+   "big": "COPA DE 1962",
+   "small": "Brasil x Inglaterra, quartas"
+  },
+  {
+   "big": "VIRA-LATA<br>EM CAMPO",
+   "small": "e ninguém conseguia pegar"
+  },
+  {
+   "big": "GREAVES<br>DE 4",
+   "small": "pegou no colo e levou xixi"
+  },
+  {
+   "big": "3x1",
+   "small": "2 do Garrincha, 1 do Vavá"
+  },
+  {
+   "big": "SORTEIO",
+   "small": "O Cruzeiro levou o cão pro Brasil"
+  },
+  {
+   "big": "GARRINCHA<br>GANHOU",
+   "small": "e batizou de Bi, pelo bicampeonato"
+  },
+  {
+   "big": "E AÍ?",
+   "small": "Qual a invasão mais bizarra?"
+  }
+ ],
+ "theme": "laranja"
+}
