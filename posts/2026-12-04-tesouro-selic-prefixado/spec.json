@@ -1,0 +1,100 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Tesouro Selic<br>x<br>Tesouro Prefixado",
+   "sub": "Um acompanha os juros.<br>O outro trava a taxa.",
+   "category": "confronto"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Tesouro Direto",
+   "big": "Selic",
+   "sub": "Acompanha os juros do país",
+   "bullets": [
+    "Rende conforme a taxa Selic do dia a dia",
+    "Selic sobe? Seu rendimento sobe junto",
+    "Selic cai? Seu rendimento cai também",
+    "O preço oscila bem pouco no caminho"
+   ],
+   "quote": "Segue os juros,<br>pra cima e pra baixo."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Tesouro Direto",
+   "big": "Prefixado",
+   "sub": "Taxa travada no dia da compra",
+   "bullets": [
+    "Você sabe a taxa no dia em que compra",
+    "No vencimento, cada título paga R$ 1.000",
+    "Se a Selic mudar, sua taxa não muda",
+    "A taxa vale levando até o vencimento"
+   ],
+   "quote": "Você sabe hoje<br>quanto recebe no fim."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Tesouro Direto",
+   "big": "R$ 10 mil",
+   "sub": "Por 1 ano, num exemplo simples",
+   "bullets": [
+    "Prefixado a 14% ao ano: vira R$ 11.400",
+    "Selic média de 15%: vira R$ 11.500",
+    "Selic média de 12%: vira R$ 11.200",
+    "Valores antes do IR, só pra comparar"
+   ],
+   "quote": "Prefixado: R$ 11.400.<br>Selic: de R$ 11.200 a R$ 11.500."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Tesouro Direto",
+   "big": "Sobe e desce",
+   "sub": "Se precisar vender antes",
+   "bullets": [
+    "No Tesouro Selic, o preço quase não mexe",
+    "No Prefixado, o preço muda todo dia",
+    "Juros subiram? O preço do Prefixado cai",
+    "Vender antes do prazo pode dar prejuízo"
+   ],
+   "quote": "Prefixado é pra quem<br>espera o vencimento."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Tesouro Direto",
+   "big": "Pra quê",
+   "sub": "Cada um tem seu papel",
+   "bullets": [
+    "Na reserva, o ideal é oscilar pouco",
+    "Data certa combina com taxa travada",
+    "O IR é o mesmo nos dois títulos",
+    "Os dois são títulos do governo federal"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>qual você escolheria hoje?<br>Selic ou Prefixado?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Selic: acompanha os juros",
+   "Prefixado: taxa travada",
+   "Prefixado oscila mais no caminho"
+  ]
+ },
+ "tiktok": {
+  "gancho": {
+   "kicker": "Qual a diferença?",
+   "l1": "R$ 10 mil viram<br>R$ 11.200, R$ 11.400<br>ou R$ 11.500?",
+   "l2": "Depende dos juros."
+  },
+  "ritmo": 0.78,
+  "narracao": [
+   "Dez mil reais viram quanto em um ano? Depende do título e dos juros.",
+   "O Tesouro Selic segue os juros: Selic sobe, rende mais. Selic cai, rende menos.",
+   "No Prefixado, a taxa trava na compra. A Selic muda, a sua não.",
+   "Prefixado a catorze por cento vira onze mil e quatrocentos. A Selic, de onze e duzentos a onze e quinhentos.",
+   "O preço do Prefixado muda todo dia. Vender antes do prazo pode dar prejuízo.",
+   "Cada um tem seu papel. Comenta aí: Selic ou Prefixado?",
+   "Segue a Steady Money pra aprender mais."
+  ]
+ }
+}
