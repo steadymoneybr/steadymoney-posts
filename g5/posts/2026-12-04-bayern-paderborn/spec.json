@@ -1,0 +1,112 @@
+{
+ "comp": "Bundesliga · 12ª rodada",
+ "date": "04.12.2026",
+ "source": "Bundesliga / Goalpost / VAVEL",
+ "home": "Bayern",
+ "away": "Paderborn",
+ "hs": 1,
+ "as": 0,
+ "scorers": {
+  "home": [
+   "Olise 11'"
+  ],
+  "away": []
+ },
+ "kicker": "Bayern volta ao topo",
+ "hook": "18 chutes<br>e zero gol.",
+ "lead": "O Paderborn, que tinha feito 8 sobre o Schalke, finalizou 18 vezes em Munique e parou no goleiro reserva Ulreich, com 6 defesas.",
+ "slides": [
+  {
+   "type": "bars",
+   "tag": "1 de 4 · O jogo",
+   "title": "Jogo aberto<br>em Munique",
+   "rows": [
+    [
+     "Posse",
+     59,
+     41,
+     "%"
+    ],
+    [
+     "Finalizações",
+     23,
+     18
+    ],
+    [
+     "No alvo",
+     8,
+     6
+    ]
+   ],
+   "note": "Foram 41 finalizações somadas e 14 chutes no alvo. Os dois goleiros pegaram 13 deles: só o de Olise entrou."
+  },
+  {
+   "type": "big",
+   "tag": "2 de 4 · O herói",
+   "kicker": "Ulreich, o goleiro reserva",
+   "a": "6",
+   "la": "Defesas de Ulreich",
+   "b": "0",
+   "lb": "Gols do Paderborn",
+   "winner": "a",
+   "note": "Com 10 desfalques, entre eles Neuer, Urbig, Kane e Kimmich (suspenso), o Bayern foi de Ulreich no gol. Ele pegou os 6 chutes no alvo do Paderborn."
+  },
+  {
+   "type": "big",
+   "tag": "3 de 4 · O contraste",
+   "kicker": "Paderborn: do 8 a 1 ao zero",
+   "a": "8",
+   "la": "Gols sobre o Schalke",
+   "b": "0",
+   "lb": "Gols contra o Bayern",
+   "winner": "a",
+   "note": "O 8 a 1 sobre o Schalke, na rodada passada, foi a maior vitória do Paderborn na Bundesliga. Em Munique, o time chutou 18 vezes e não passou de Ulreich."
+  },
+  {
+   "type": "big",
+   "tag": "4 de 4 · A tabela",
+   "kicker": "Bayern de volta à liderança",
+   "a": "26",
+   "la": "Bayern (1º, 12 jogos)",
+   "b": "24",
+   "lb": "Dortmund (2º, 11 jogos)",
+   "winner": "a",
+   "note": "Invicto na Bundesliga (7 vitórias e 5 empates), o Bayern passou o Dortmund, que ainda tem um jogo a menos."
+  }
+ ],
+ "cta": "Bayern ou Dortmund no topo?",
+ "hook_static": true,
+ "vtag": "Bundesliga",
+ "vfoot": "Análise",
+ "beats": [
+  {
+   "big": "18 CHUTES",
+   "small": "e zero gol do Paderborn: Bayern 1 x 0"
+  },
+  {
+   "big": "6 DEFESAS",
+   "small": "do goleiro reserva Ulreich"
+  },
+  {
+   "big": "10<br>DESFALQUES",
+   "small": "sem Neuer, Kane e Kimmich"
+  },
+  {
+   "big": "11'",
+   "small": "Olise fez o único gol"
+  },
+  {
+   "big": "8 x 1",
+   "small": "o Paderborn vinha de golear o Schalke"
+  },
+  {
+   "big": "1º LUGAR",
+   "small": "Bayern 26, Dortmund 24 (1 jogo a menos)"
+  },
+  {
+   "big": "E AÍ?",
+   "small": "Bayern ou Dortmund no topo?"
+  }
+ ],
+ "theme": "azul"
+}
