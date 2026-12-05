@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Robô que rende<br>sozinho?",
+   "sub": "Como funciona o golpe do robô<br>de trader que \"não perde\".",
+   "category": "golpe"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Golpes",
+   "big": "1% ao dia",
+   "sub": "O que o anúncio promete",
+   "bullets": [
+    "Robô com IA que opera por você",
+    "Ganho fixo todo dia, sem esforço",
+    "\"95% de acerto\" e zero risco",
+    "Prints de lucro e depoimentos"
+   ],
+   "quote": "Promessa boa demais<br>já é o alerta."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Golpes",
+   "big": "R$ 37 mil",
+   "sub": "A conta que não fecha",
+   "bullets": [
+    "1% ao dia, todo dia, por 1 ano:",
+    "R$ 1.000 virariam mais de R$ 37 mil",
+    "Nenhum investimento sério garante isso",
+    "Mercado tem dia de ganho e de perda"
+   ],
+   "quote": "Ganho fixo na bolsa<br>não existe."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Golpes",
+   "big": "Painel",
+   "sub": "O lucro só existe na tela",
+   "bullets": [
+    "Você deposita e vê o saldo subir",
+    "Esse número é só o site mostrando",
+    "Muitas vezes nem existe operação",
+    "Saques pequenos pagos criam confiança"
+   ],
+   "quote": "Saldo na tela<br>não é dinheiro."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Golpes",
+   "big": "Saque",
+   "sub": "Na hora de tirar, trava",
+   "bullets": [
+    "Pedem taxa ou \"imposto\" pra liberar",
+    "Ou pedem pra depositar mais",
+    "Dão bônus pra você indicar amigos",
+    "Um dia o site some com o dinheiro"
+   ],
+   "quote": "Na hora de sacar,<br>o robô some."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Golpes",
+   "big": "Na prática",
+   "sub": "Antes de mandar um real",
+   "bullets": [
+    "Consulte a empresa no site da CVM",
+    "Desconfie de ganho fixo e garantido",
+    "Pix pra pessoa física? Pare aí",
+    "Na dúvida, não deposite"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>já viu anúncio de robô assim?<br>Sim ou não?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Ganho fixo por dia não existe",
+   "Saldo na tela não é dinheiro",
+   "Consulte a empresa na CVM"
+  ]
+ }
+}

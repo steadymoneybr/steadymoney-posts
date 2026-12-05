@@ -1,0 +1,157 @@
+{
+ "titulo": "Robô que rende sozinho?",
+ "destaques": [
+  "robô",
+  "Robô",
+  "1%",
+  "dia",
+  "R$",
+  "1.000",
+  "quanto",
+  "37",
+  "mil",
+  "IA",
+  "lucro",
+  "garante",
+  "saldo",
+  "tela",
+  "taxa",
+  "sacar",
+  "CVM",
+  "Curte",
+  "manda",
+  "Sim",
+  "não",
+  "Steady",
+  "Money"
+ ],
+ "cenas": [
+  {
+   "dur": 4.0,
+   "pill": "ALERTA DE GOLPE",
+   "legenda": [
+    "R$ 1.000 num robô",
+    "de 1% ao dia.",
+    "Vira quanto em 1 ano?"
+   ],
+   "personagem": {
+    "img": "P14.png",
+    "anim": "shake"
+   },
+   "efeitos": [
+    {
+     "tipo": "interrogacao",
+     "x": 820,
+     "y": 520
+    }
+   ],
+   "narracao": "Mil reais num robô que rende um por cento ao dia. Vira quanto em um ano?"
+  },
+  {
+   "dur": 3.6,
+   "pill": "A PROMESSA",
+   "legenda": [
+    "IA que opera",
+    "por você.",
+    "Lucro todo dia."
+   ],
+   "personagem": {
+    "img": "P03.png"
+   },
+   "narracao": "O anúncio jura: robô com IA, lucro todo dia e zero risco."
+  },
+  {
+   "dur": 3.8,
+   "pill": "A CONTA",
+   "legenda": [
+    "Em 1 ano:",
+    "mais de R$ 37 mil.",
+    "Ninguém garante isso."
+   ],
+   "personagem": {
+    "img": "P04.png",
+    "x": 280,
+    "h": 880
+   },
+   "objetos": [
+    {
+     "img": "O02.png",
+     "x": 780,
+     "w": 360
+    }
+   ],
+   "narracao": "Mais de trinta e sete mil reais. Nenhum investimento sério garante isso."
+  },
+  {
+   "dur": 2.8,
+   "legenda": [
+    "Curte e manda",
+    "pra quem viu",
+    "esse anúncio."
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "efeitos": [
+    {
+     "tipo": "coracoes"
+    }
+   ],
+   "narracao": "Curte e manda pra quem já viu esse anúncio."
+  },
+  {
+   "dur": 3.6,
+   "pill": "O PAINEL",
+   "legenda": [
+    "O saldo sobe",
+    "na tela.",
+    "Mas é só um número."
+   ],
+   "personagem": {
+    "img": "P12.png"
+   },
+   "narracao": "Você deposita e vê o saldo subir. Mas é só um número na tela."
+  },
+  {
+   "dur": 3.6,
+   "pill": "O SAQUE",
+   "legenda": [
+    "Na hora de sacar,",
+    "pedem taxa",
+    "ou mais depósito."
+   ],
+   "personagem": {
+    "img": "P13.png",
+    "anim": "shake"
+   },
+   "narracao": "Na hora de sacar, pedem taxa ou mais depósito. Depois, o site some."
+  },
+  {
+   "dur": 3.8,
+   "pill": "NA PRÁTICA",
+   "legenda": [
+    "Consulte a empresa",
+    "no site da CVM.",
+    "Já viu? Sim ou não?"
+   ],
+   "personagem": {
+    "img": "P09.png"
+   },
+   "narracao": "Consulte a empresa na CVM antes de depositar. Já viu esse anúncio? Sim ou não?"
+  },
+  {
+   "dur": 2.4,
+   "legenda": [
+    "Segue a",
+    "Steady Money",
+    "pra aprender",
+    "mais."
+   ],
+   "personagem": {
+    "img": "P10.png"
+   },
+   "narracao": "Segue a Steady Money pra aprender mais."
+  }
+ ]
+}
