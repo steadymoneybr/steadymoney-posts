@@ -1,0 +1,100 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Ganhar mais<br>resolve as dívidas?",
+   "sub": "Ajuda, sim. Mas sozinho<br>quase nunca resolve.",
+   "category": "mito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Dívidas",
+   "big": "Nem sempre",
+   "sub": "O aumento sozinho não basta",
+   "bullets": [
+    "Mais renda ajuda a pagar mais rápido",
+    "Mas o gasto costuma subir junto",
+    "Sem plano, o aumento some no mês",
+    "E a dívida não diminui"
+   ],
+   "quote": "O aumento ajuda.<br>O plano é que resolve."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Dívidas",
+   "big": "Padrão",
+   "sub": "O custo de vida sobe junto",
+   "bullets": [
+    "Salário subiu, o padrão sobe junto",
+    "Carro novo, mais delivery, mais parcelas",
+    "Em poucos meses, sobra o mesmo de antes",
+    "Isso é a inflação do estilo de vida"
+   ],
+   "quote": "Se o gasto acompanha,<br>a sobra não muda."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Dívidas",
+   "big": "R$ 800",
+   "sub": "Os juros comem o aumento",
+   "bullets": [
+    "Dívida de R$ 10 mil a 8% ao mês",
+    "= R$ 800 só de juros, todo mês",
+    "Um aumento de R$ 500 não cobre isso",
+    "Se só o aumento vai pra dívida, ela cresce"
+   ],
+   "quote": "Juros altos correm<br>mais rápido que aumento."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Dívidas",
+   "big": "O plano",
+   "sub": "O que resolve de verdade",
+   "bullets": [
+    "Liste todas as dívidas e os juros de cada",
+    "Ataque primeiro a de juros mais altos",
+    "Troque dívida cara por uma mais barata",
+    "Renegocie: desconto e parcela que caiba"
+   ],
+   "quote": "Primeiro estanca,<br>depois quita."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Dívidas",
+   "big": "Aumento",
+   "sub": "Use a renda extra a seu favor",
+   "bullets": [
+    "Segure o padrão de vida por um tempo",
+    "Mande a diferença direto pras dívidas",
+    "Quitou? Comece a reserva de emergência",
+    "Aí o aumento passa a trabalhar pra você"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>ganhar mais resolve<br>as dívidas?<br>Mito ou verdade?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "O gasto sobe junto com o salário",
+   "Juros podem engolir o aumento",
+   "Ataque primeiro os juros altos"
+  ]
+ },
+ "tiktok": {
+  "gancho": {
+   "kicker": "Mito ou verdade?",
+   "l1": "Ganhou R$ 500 a mais e a dívida ainda cresce?",
+   "l2": "Faz essa conta."
+  },
+  "ritmo": 0.85,
+  "narracao": [
+   "Ganhou quinhentos reais a mais e a dívida continua crescendo? Faz essa conta comigo.",
+   "Ganhar mais ajuda, sim. Mas sem plano, o aumento some no próprio mês.",
+   "O salário sobe e o padrão sobe junto. No fim, sobra o mesmo de antes.",
+   "Dez mil a oito por cento ao mês: oitocentos de juros. Pagando só quinhentos, a dívida ainda cresce.",
+   "O que resolve é o plano: ataque primeiro a dívida de juros mais altos.",
+   "Segura o padrão e manda o aumento pras dívidas. Comenta aí: mito ou verdade?",
+   "Segue a Steady Money pra aprender mais."
+  ]
+ }
+}
