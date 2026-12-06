@@ -1,0 +1,72 @@
+{
+ "formato": "curiosidade",
+ "tag": "Curiosidade · Gol mil",
+ "vtag": "Gol mil do Romário",
+ "kicker": "O gol 1000 do Baixinho",
+ "hook": "Gol mil<br>aos 41.",
+ "lead": "Romário ficou 56 dias preso no 999. O milésimo saiu de pênalti, em São Januário, e parou o jogo por 16 minutos.",
+ "date": "05.12.2026",
+ "source": "Lance / Reuters / NetVasco / FutDados / Goal",
+ "slides": [
+  {
+   "tag": "1 de 4 · A espera",
+   "big": "56",
+   "title": "dias preso no 999",
+   "text": "O gol 999 saiu em 25/03/2007, no 3x0 do Vasco sobre o Flamengo, no Maracanã. O milésimo demorou quase 2 meses."
+  },
+  {
+   "tag": "2 de 4 · O pênalti",
+   "big": "3x1",
+   "title": "Vasco x Sport, São Januário",
+   "text": "Em 20/05/2007, logo no começo do 2º tempo, a bola bateu na mão do Durval num cruzamento de Thiago Maciel. Romário converteu contra o goleiro Magrão."
+  },
+  {
+   "tag": "3 de 4 · A festa",
+   "big": "16 min",
+   "title": "de jogo parado",
+   "text": "Ele tirou a bola da rede, beijou, abraçou a mãe e os filhos e deu volta olímpica."
+  },
+  {
+   "tag": "4 de 4 · A conta",
+   "big": "2º",
+   "title": "a chegar aos mil",
+   "text": "Pelé foi o único reconhecido antes dele, quase 38 anos atrás. Mas a lista é do próprio Romário e inclui amistosos e gols na base, por isso a conta gera discussão até hoje."
+  }
+ ],
+ "cta": "Amistoso vale pro gol mil?",
+ "beats": [
+  {
+   "big": "GOL MIL<br>AOS 41",
+   "small": "Romário, 20 de maio de 2007"
+  },
+  {
+   "big": "PRESO<br>NO 999",
+   "small": "56 dias de espera"
+  },
+  {
+   "big": "VASCO<br>x SPORT",
+   "small": "São Januário, Brasileirão"
+  },
+  {
+   "big": "PÊNALTI",
+   "small": "mão do Durval na área"
+  },
+  {
+   "big": "INÍCIO DO<br>2º TEMPO",
+   "small": "Romário converteu contra Magrão"
+  },
+  {
+   "big": "16 MINUTOS",
+   "small": "de jogo parado pra festa"
+  },
+  {
+   "big": "SÓ O 2º",
+   "small": "quase 38 anos depois de Pelé"
+  },
+  {
+   "big": "E AÍ?",
+   "small": "Amistoso vale pro gol mil?"
+  }
+ ],
+ "theme": "escuro"
+}

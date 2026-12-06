@@ -18,6 +18,7 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 | 2026-11-30 | Saga do gol 1000 de Pelé: 999º de pênalti x Botafogo-PB em João Pessoa (14/11/1969), goleiro Jair do Santos simulou lesão e Pelé foi pro gol; 16/11 Bahia 1x1 Santos na Fonte Nova, Nildo tirou em cima da linha e foi vaiado; 19/11/1969 Maracanã, Vasco 1x2 Santos, pênalti de Fernando aos 33' do 2º tempo, Andrada tocou na bola; volta com camisa do Vasco com o 1000, dedicou às criancinhas | FIFA, Brasil de Fato, A Tarde, O Povo, NetVasco, Trivela, Folha PE |
 | 2026-12-02 | Just Fontaine, 13 gols na Copa de 1958 (recorde de uma edição, segue após 2026: Mbappé artilheiro com 10); chuteiras emprestadas pelo reserva Stéphane Bruey; gol nos 6 jogos (3 Paraguai 7x3, 2 Iugoslávia, 1 Escócia, 2 Irlanda do Norte, 1 Brasil na semi 5x2, 4 Alemanha Ocidental no 3º lugar 6x3); Kocsis 11 (1954), Müller 10 (1970); parou em 1962 aos 28 por lesão | FIFA, UEFA, Lance, Olympics.com, Wikipedia, Exame, O Povo, Récord |
 | 2026-12-03 | Cachorro da Copa de 1962: vira-lata preto invadiu Brasil 3x1 Inglaterra (quartas, 10/06/1962, Viña del Mar; Garrincha 31' e 59', Hitchens 38', Vavá 53'); Springett e Garrincha não pegaram, Jimmy Greaves ficou de quatro, pegou e levou xixi na camisa, jogou assim; O Cruzeiro levou o cão ao Brasil e sorteou entre os jogadores, Garrincha ganhou, levou pra Pau Grande e chamou de Bi (bicampeonato) | FIFA, the18, balls.ie, DFB, Lance, O Povo |
+| 2026-12-05 | Gol mil do Romário: 999 em 25/03/2007 (Vasco 3x0 Flamengo, Maracanã), 56 dias de espera; mil em 20/05/2007, Vasco 3x1 Sport, São Januário, Brasileirão, pênalti no começo do 2º tempo (bola na mão de Durval em cruzamento de Thiago Maciel), goleiro Magrão; 41 anos; jogo parado 16 min; 2º reconhecido após Pelé (quase 38 anos); lista dele inclui amistosos e base | Lance, JB, NetVasco, Reuters/Dawn, FutDados, Goal |
 
 ## Banco de ideias (confirmar os números antes de usar)
 - A Copa de 1950 não teve final (quadrangular) e o Maracanazo (já pronta em g5/exemplo-curiosidade/)
@@ -30,5 +31,5 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 - Regras que já existiram e sumiram (recuo já usado em 26/11/2026; gol de ouro em 27/11/2026)
 - Maior público da história de um jogo de futebol no Brasil (Fla-Flu de 1963 já usado em 18/11/2026; sobra Brasil x Paraguai 1969 / final de 1950)
 - A maior sequência invicta da história de um clube brasileiro
-- Gol 1000 de Pelé já usado em 30/11/2026 (sobra o gol 1000 do Romário)
+- Gol 1000 de Pelé já usado em 30/11/2026; do Romário em 05/12/2026
 - Goleiros artilheiros (Rogério Ceni já usado em 17/11/2026; dá pra fazer Chilavert/outros goleiros)
