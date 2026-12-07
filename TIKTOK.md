@@ -26,10 +26,13 @@ Você **não substitui** as regras do `CLAUDE.md`. Regras da marca, categorias d
 6. **Uma chamada só**, antes do fim: pergunta fácil de responder com 1 palavra ou número ("Bola de neve ou avalanche?"), ou "manda pra quem precisa ver isso" quando o tema é golpe.
 7. **Séries** criam hábito: "Mito ou verdade #3", "Golpe da semana", "Qual a diferença #5". Use o mesmo kicker no gancho.
 
-## O que os números já provaram (análises de 23/11 e 30/11/2026, detalhes no TIKTOK-APRENDIZADOS.md)
+## O que os números já provaram (análises de 23/11, 30/11 e 07/12/2026, detalhes no TIKTOK-APRENDIZADOS.md)
 - **Laço aberto em reais (30/11):** o gancho faz uma pergunta e **não entrega a resposta** na 1ª cena. "Viver de R$ 4 mil por mês? / Precisa de quanto?" fez 629 views; ganchos que já respondem ("O banco ligou pedindo sua senha? / É golpe.", 78; "Poupança é a mais segura? / Não é.", 192) ficaram na média ou abaixo. O `l2` cria a dúvida ("Precisa de quanto?", "Só 1 site é oficial."), não fecha.
 - **Reais, não porcentagem (30/11):** "446% ou 194,7%?" fez 87; "R$ 2.200 ou R$ 3.300?" 315 e "R$ 4 mil por mês" 629. Quando o tema tem taxa, transforme em valor ("R$ 1.000 viram quanto?").
 - **Golpe → Steady narrado com pergunta-choque** ("Te pediram suas 12 palavras?", "5% ao mês, garantido?"): 681 e 479 views. Só funciona com golpe pouco conhecido ou promessa com número; golpe batido com resposta no gancho (falsa central, "É golpe.", 78) afunda. Não escreva "É golpe." na 1ª cena.
+- **Steady narrado > slides (3 semanas seguidas, 07/12):** médias 215 x 130, 300 x 113 e 362 x 230. Nos slides, `l1` do gancho em até 2 linhas (~35 caracteres), um número só.
+- **Mito no Steady é a aposta mais segura (07/12):** "Carta de R$ 100 mil, sem juros. Quanto você paga no fim?" fez 327 views e 10,4% de curtidas (recorde de taxa); Poupança 392 e Renda fixa 570+ com cauda longa. Crença que custa dinheiro + quanto você paga/perde em reais.
+- **Golpe no máximo 1 por semana (07/12):** 3 golpes em 7 dias deram média 137; golpe em slides e golpe batido (comprovante falso 119, dinheiro esquecido 108) não seguram nem com laço aberto.
 - **Mito → gancho de afirmação falsa + desmentido curto** (`l1` "ETF é isento até R$ 20 mil por mês." / `l2` "Não é. E sai caro."): 373 e 326. Escolha a crença que custa dinheiro ao leitor; mito técnico sem dor (DY, 144) fica na média.
 - **Confronto → número concreto no gancho** ("R$ 2.200 ou R$ 3.300?", 183). Gancho de confronto só com pergunta genérica ("Sua cripto tá na corretora?", 91) não segura.
 - **Conceito** só funciona como meta ou desejo em reais ("Viver de R$ 4 mil por mês? Precisa de quanto?", 629). Como custo ou definição fica fraco (taxa de adm. 146, Liquidez 173). Nunca abra com o nome do conceito.

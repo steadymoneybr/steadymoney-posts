@@ -78,11 +78,30 @@ Atualizado pela análise semanal (toda segunda). Uma linha por aprendizado, com 
 - 2026-11-30: Steady narrado venceu os slides pela 2ª semana seguida: média de 300 x 113 nesta semana e 362 x 230 na anterior (pelos números atuais).
 - 2026-11-30: gancho com porcentagem abstrata (Rotativo "446% ou 194,7%?", 87) perdeu para gancho em reais (R$ 4 mil 629; R$ 2.200 ou R$ 3.300, hoje 315). E o pedido de comentário no meio do vídeo não funcionou: 0 comentários em 6 vídeos.
 
+## Semana 30/11 a 06/12/2026 (Metricool em 07/12; o vídeo de 07/12 sai hoje às 19h e entra na próxima)
+| Vídeo | Formato | Categoria | Duração | Views | Curtidas | Coment. | Compart. |
+|---|---|---|---|---|---|---|---|
+| Consórcio: carta de R$ 100 mil, quanto paga no fim? (03/12) | Steady narrado | mito | 31 s | 327 | 34 | 0 | 0 |
+| Robô de 1% ao dia: R$ 1.000 vira quanto? (05/12) | Steady narrado | golpe | 31 s | 185 | 10 | 0 | 0 |
+| Tesouro Selic x Prefixado: R$ 10 mil viram quanto? (04/12) | slides + gancho + narração (ritmo 0,78) | confronto | 30 s | 170 | 12 | 0 | 0 |
+| Crédito x débito: R$ 1.000 vira quanto? (01/12) | Steady narrado | confronto | 32 s | 132 | 15 | 1 | 1 |
+| Ganhou R$ 500 a mais e a dívida cresce? (06/12, 1 dia) | slides + gancho + narração | mito | 30 s | 124 | 10 | 0 | 0 |
+| Te mandaram o print do Pix? (30/11) | slides + gancho + narração | golpe | 28 s | 119 | 1 | 0 | 0 |
+| R$ 3 mil esquecidos no seu CPF? (02/12) | slides + gancho + narração | golpe | 31 s | 108 | 4 | 0 | 0 |
+
+- 2026-12-07: semana com 1.165 views em 7 originais (média 166, -19% contra os 206 da semana anterior medidos com a mesma idade) e meta de 250+ não batida. Seguidores 86 → 104 (+18, contra +25 e +20): desacelerou.
+- 2026-12-07: Steady narrado venceu os slides pela 3ª semana seguida: média 215 x 130 (na anterior 300 x 113, antes 362 x 230). Slides ficaram em 108–170 mesmo com gancho em laço aberto e valor em reais.
+- 2026-12-07: mito no Steady narrado é a combinação mais consistente da página: Consórcio 327 com 10,4% de curtidas/views (maior taxa já registrada), Poupança subiu de 192 para 392 em 1 semana e Renda fixa segue acima de 570. Crença que custa dinheiro + "quanto você paga no fim?" em reais.
+- 2026-12-07: golpe saturou: 3 golpes em 7 dias, média 137 (Pix 119, valores a receber 108, robô 185), contra 479–683 dos golpes de 16–17/11. Golpe em slides perdeu 2 de 2 e golpe batido (comprovante falso, dinheiro esquecido) não segura nem com laço aberto.
+- 2026-12-07: comentários seguem quase zero (1 em 7 vídeos, no Crédito x débito) e o Metricool continua sem taxa de conclusão e tempo médio assistido.
+
 ## Testes em andamento
-- VALIDADO em 23/11/2026: narração (Lucas) + vídeo de 27–32 s. Continua padrão (todos os vídeos de 23–29/11 tinham 29–32 s).
-- VALIDADO em 23/11/2026: gancho de texto + `ritmo` 0,85 nos slides. Continua padrão, mas os slides ficaram em 87–146 nesta semana: o problema agora é o conteúdo do gancho, não o formato.
-- REPROVADO em 30/11/2026: pedido de comentário de 1 palavra no meio do vídeo (0 comentários em 6 vídeos). Fica 1 pedido só, no fim. Pedir ao Vini o número de comentários do TikTok Studio para descartar falha do Metricool.
-- REPROVADO em 30/11/2026: "2 golpes por semana, mesmo kicker" (falsa central 78). Golpe continua, mas só com pergunta sem resposta sobre golpe pouco conhecido ou com número; nada de "É golpe." no gancho.
-- MANTIDO: fim dos reposts puros (nenhum nesta semana). Repost refeito com gancho + narração ainda não foi testado.
-- A partir de 01/12/2026: gancho em laço aberto com valor em reais (pergunta cuja resposta só vem no fim, ex.: "Viver de R$ 4 mil por mês? Precisa de quanto?"); trocar porcentagem por reais quando der. Meta: originais com média de 250+ sem depender de 1 vídeo. Medir em 07/12.
-- A partir de 01/12/2026: conceito sempre enquadrado como meta ou desejo em reais (viver de renda, juntar 1 milhão), não como custo ou definição. Medir contra os 629 da Regra dos 4%.
+- VALIDADO em 23/11/2026: narração (Lucas) + vídeo de 27–32 s. Continua padrão (todos os vídeos de 30/11–06/12 tinham 28–32 s; duração não explica a diferença entre eles).
+- VALIDADO em 23/11/2026: gancho de texto + `ritmo` 0,85 nos slides. Continua, mas os slides perderam 3 semanas seguidas para o Steady (130 x 215 em 30/11–06/12): o limite agora é o formato, não o gancho.
+- REPROVADO em 30/11/2026: pedido de comentário no meio do vídeo. Fica 1 pedido só, no fim (1 comentário em 7 vídeos em 30/11–06/12). Ainda falta o número de comentários do TikTok Studio para descartar falha do Metricool.
+- REPROVADO em 30/11/2026: "2 golpes por semana". Em 30/11–06/12 saíram 3 golpes e a média caiu para 137. A partir de 08/12: no máximo 1 golpe por semana, só golpe pouco conhecido com número, de preferência no dia do Steady.
+- MANTIDO: fim dos reposts puros (nenhum em 30/11–06/12). Repost refeito com gancho + narração ainda não testado; candidatos: Regra dos 4% (634) e Poupança (392).
+- PARCIAL em 07/12/2026: gancho em laço aberto com valor em reais. Funcionou no Steady (Consórcio 327, Robô 185), não salvou os slides (108–170) nem golpe batido. Continua padrão; meta de média 250+ não batida (166).
+- A partir de 08/12/2026: priorizar mito no dia do Steady (crença que custa dinheiro + "quanto você paga/perde?" em reais). Medir em 14/12 contra os 327 do Consórcio.
+- A partir de 08/12/2026: nos slides, `l1` do gancho em até 2 linhas (~35 caracteres); os de 3 linhas com vários números (valores a receber 108, Tesouro 170) não seguraram. Medir em 14/12.
+- PROPOSTO ao Vini em 07/12/2026: 1 semana com Steady todo dia no TikTok (o carrossel do Instagram continua igual). Depende da aprovação dele, porque a alternância é regra do CLAUDE.md.
