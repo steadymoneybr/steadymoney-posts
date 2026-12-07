@@ -1,0 +1,72 @@
+{
+ "formato": "curiosidade",
+ "tag": "Curiosidade · Maracanã",
+ "vtag": "Recorde do Maracanã",
+ "kicker": "O maior público pagante",
+ "hook": "183.341<br>pagantes.",
+ "lead": "Brasil x Paraguai, em 1969, é o jogo com mais pagantes da história do Maracanã. Nem a decisão de 1950 vendeu tanto.",
+ "date": "06.12.2026",
+ "source": "RSSSF Brasil / Trivela / Goal / Lance",
+ "slides": [
+  {
+   "tag": "1 de 4 · O jogo",
+   "big": "31/08/69",
+   "title": "Brasil x Paraguai",
+   "text": "Último jogo do Brasil nas Eliminatórias da Copa de 1970, no Maracanã. A vaga para o México estava em jogo."
+  },
+  {
+   "tag": "2 de 4 · O gol",
+   "big": "1x0",
+   "title": "gol de Pelé",
+   "text": "Pelé fez o único gol, e o Brasil garantiu a vaga na Copa de 1970, a do tri."
+  },
+  {
+   "tag": "3 de 4 · A campanha",
+   "big": "6 em 6",
+   "title": "vitórias nas Eliminatórias",
+   "text": "O time de João Saldanha marcou 23 gols e sofreu só 2 nos 6 jogos contra Colômbia, Venezuela e Paraguai."
+  },
+  {
+   "tag": "4 de 4 · O recorde",
+   "big": "173.850",
+   "title": "pagantes em 1950",
+   "text": "O Brasil x Uruguai de 1950 teve menos pagantes. O público total daquele dia é estimado em cerca de 200 mil, mas o recorde oficial de pagantes ficou com 1969."
+  }
+ ],
+ "cta": "Que jogo lotaria o Maracanã hoje?",
+ "beats": [
+  {
+   "big": "183.341<br>PAGANTES",
+   "small": "Maracanã, 31/08/1969"
+  },
+  {
+   "big": "BRASIL<br>x PARAGUAI",
+   "small": "Eliminatórias da Copa de 70"
+  },
+  {
+   "big": "1x0",
+   "small": "gol de Pelé"
+  },
+  {
+   "big": "VAGA NA<br>COPA",
+   "small": "rumo ao México"
+  },
+  {
+   "big": "6 EM 6",
+   "small": "23 gols feitos, 2 sofridos"
+  },
+  {
+   "big": "MAIS QUE<br>EM 1950",
+   "small": "173.850 pagantes no Maracanazo"
+  },
+  {
+   "big": "NINGUÉM<br>SUPEROU",
+   "small": "maior público pagante do Maracanã"
+  },
+  {
+   "big": "E AÍ?",
+   "small": "Que jogo lotaria o Maracanã hoje?"
+  }
+ ],
+ "theme": "claro"
+}
