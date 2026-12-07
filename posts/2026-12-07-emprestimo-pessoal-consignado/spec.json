@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Empréstimo pessoal<br>x<br>consignado",
+   "sub": "Mesmo valor emprestado,<br>conta bem diferente no fim.",
+   "category": "confronto"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Crédito",
+   "big": "Consignado",
+   "sub": "A parcela sai direto da renda",
+   "bullets": [
+    "Descontada na folha ou no benefício",
+    "Pra aposentado do INSS, servidor e CLT",
+    "Menos risco pro banco, juro menor",
+    "Só pode comprometer parte da renda"
+   ],
+   "quote": "Menos risco pro banco,<br>juro mais baixo."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Crédito",
+   "big": "Pessoal",
+   "sub": "Sem garantia, juro mais alto",
+   "bullets": [
+    "Nada é descontado na folha",
+    "O banco corre mais risco de calote",
+    "Média de 6,5% ao mês (BC, out/2026)",
+    "Passa de 100% ao ano"
+   ],
+   "quote": "Sem garantia,<br>o risco vira juro."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Crédito",
+   "big": "R$ 5 mil",
+   "sub": "O mesmo valor, em 24 parcelas",
+   "bullets": [
+    "Pessoal a 6,5% ao mês: ~R$ 417/mês",
+    "Total devolvido: ~R$ 10 mil",
+    "Consignado a 1,8% ao mês: ~R$ 258/mês",
+    "Total devolvido: ~R$ 6,2 mil"
+   ],
+   "quote": "Quase R$ 4 mil<br>de diferença."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Crédito",
+   "big": "Cuidado",
+   "sub": "Juro menor não é dinheiro grátis",
+   "bullets": [
+    "A parcela sai antes do salário cair",
+    "Prazo longo prende a renda por anos",
+    "Não dá pra pular parcela no mês difícil",
+    "Desconfie de oferta que você não pediu"
+   ],
+   "quote": "Fácil de pegar,<br>difícil de largar."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Crédito",
+   "big": "Na prática",
+   "sub": "Antes de assinar qualquer um",
+   "bullets": [
+    "Compare o CET, não só a taxa",
+    "Some o total que você vai devolver",
+    "Pegue só o que precisa, no menor prazo",
+    "Dívida cara pode virar dívida barata"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>qual você já pegou?<br>Pessoal ou consignado?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Consignado: juro bem menor",
+   "Pessoal: média de 6,5% ao mês",
+   "Compare o total, não a parcela"
+  ]
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "titulo": "Empréstimo pessoal x consignado",
+ "destaques": [
+  "R$",
+  "5",
+  "mil",
+  "10",
+  "6,2",
+  "4",
+  "24",
+  "consignado",
+  "Consignado",
+  "pessoal",
+  "Pessoal",
+  "6,5%",
+  "juro",
+  "folha",
+  "CET",
+  "taxa",
+  "renda",
+  "grátis",
+  "Curte",
+  "manda",
+  "Steady",
+  "Money"
+ ],
+ "cenas": [
+  {
+   "dur": 4.2,
+   "pill": "QUAL A DIFERENÇA?",
+   "legenda": [
+    "Pegou R$ 5 mil.",
+    "Vai devolver",
+    "R$ 6,2 mil",
+    "ou R$ 10 mil?"
+   ],
+   "personagem": {
+    "img": "P04.png",
+    "x": 280,
+    "h": 880
+   },
+   "objetos": [
+    {
+     "img": "O02.png",
+     "x": 780,
+     "w": 360
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "interrogacao",
+     "x": 860,
+     "y": 520
+    }
+   ],
+   "narracao": "Pegou cinco mil emprestado. Devolve seis mil e duzentos ou dez mil?"
+  },
+  {
+   "dur": 4.0,
+   "pill": "CONSIGNADO",
+   "legenda": [
+    "A parcela sai",
+    "direto da folha",
+    "ou do benefício.",
+    "Juro menor."
+   ],
+   "personagem": {
+    "img": "P12.png"
+   },
+   "narracao": "No consignado, a parcela sai direto da folha. Por isso, juro menor."
+  },
+  {
+   "dur": 3.6,
+   "pill": "PESSOAL",
+   "legenda": [
+    "Sem garantia.",
+    "Média de 6,5%",
+    "ao mês."
+   ],
+   "personagem": {
+    "img": "P05.png",
+    "anim": "shake"
+   },
+   "narracao": "No pessoal, sem garantia, a média é seis e meio por cento ao mês."
+  },
+  {
+   "dur": 2.8,
+   "legenda": [
+    "Curte e manda",
+    "pra quem vai",
+    "pegar empréstimo."
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "efeitos": [
+    {
+     "tipo": "coracoes"
+    }
+   ],
+   "narracao": "Curte e manda pra quem vai pegar um empréstimo."
+  },
+  {
+   "dur": 4.4,
+   "pill": "A CONTA",
+   "legenda": [
+    "Em 24 parcelas:",
+    "pessoal ~R$ 10 mil,",
+    "consignado ~R$ 6,2 mil"
+   ],
+   "personagem": {
+    "img": "P19.png"
+   },
+   "narracao": "Pessoal: uns dez mil. Consignado do INSS: uns seis mil e duzentos."
+  },
+  {
+   "dur": 4.0,
+   "pill": "CUIDADO",
+   "legenda": [
+    "Juro menor",
+    "não é grátis.",
+    "Prende a renda."
+   ],
+   "personagem": {
+    "img": "P13.png"
+   },
+   "narracao": "Mas juro menor não é grátis: a parcela sai antes do salário cair."
+  },
+  {
+   "dur": 4.2,
+   "pill": "NA PRÁTICA",
+   "legenda": [
+    "Compare o CET,",
+    "não só a taxa.",
+    "Pessoal ou consignado?"
+   ],
+   "personagem": {
+    "img": "P09.png"
+   },
+   "narracao": "Compare o CET, não só a taxa. E você: pessoal ou consignado?"
+  },
+  {
+   "dur": 2.4,
+   "legenda": [
+    "Segue a",
+    "Steady Money",
+    "pra aprender",
+    "mais."
+   ],
+   "personagem": {
+    "img": "P10.png"
+   },
+   "narracao": "Segue a Steady Money pra aprender mais."
+  }
+ ]
+}

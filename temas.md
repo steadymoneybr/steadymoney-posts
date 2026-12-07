@@ -46,7 +46,7 @@ Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `m
 | 38 | Tesouro Selic x Tesouro Prefixado | Renda Fixa | confronto | publicado 2026-12-04 |
 | 39 | Consórcio é investimento? | Finanças Intermediário | mito | publicado 2026-12-03 |
 | 40 | Golpe do robô de trader que "rende sozinho" | Multiplicar Dinheiro com Risco Baixo | golpe | publicado 2026-12-05 |
-| 41 | Empréstimo pessoal x consignado: o custo real | Finanças Compacto | confronto | pendente |
+| 41 | Empréstimo pessoal x consignado: o custo real | Finanças Compacto | confronto | publicado 2026-12-07 |
 | 42 | Ganhar mais resolve as dívidas? | Finanças Compacto | mito | publicado 2026-12-06 |
 | 43 | Golpe da taxa pra liberar saque | Como Comprar uma Ação na B3 | golpe | pendente |
 | 44 | Juros nominal x juros real | Renda Fixa | confronto | pendente |
