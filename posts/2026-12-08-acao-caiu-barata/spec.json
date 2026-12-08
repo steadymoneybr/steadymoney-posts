@@ -1,0 +1,136 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "A ação caiu.<br>Ficou barata?",
+   "sub": "Preço menor não quer dizer<br>que ficou barata.",
+   "category": "mito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Ações",
+   "big": "Nem sempre",
+   "sub": "Preço baixo não é o mesmo que barato",
+   "bullets": [
+    "Muita gente vê a queda e pensa: promoção",
+    "Mas o preço não cai à toa, tem um motivo",
+    "Barato é pagar menos do que ela vale",
+    "Se a empresa piorou, o valor dela caiu junto"
+   ],
+   "quote": "Caiu não é sinônimo<br>de barato."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Ações",
+   "big": "O motivo",
+   "sub": "Por que uma ação despenca",
+   "bullets": [
+    "O lucro caiu ou a empresa deu prejuízo",
+    "A dívida ficou alta demais pra pagar",
+    "Perdeu clientes, contratos ou mercado",
+    "Ou a bolsa inteira caiu junto"
+   ],
+   "quote": "Antes do preço,<br>entenda o porquê."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Ações",
+   "big": "+100%",
+   "sub": "A conta da recuperação",
+   "bullets": [
+    "Você coloca R$ 1.000 numa ação",
+    "Ela cai 50% e vira R$ 500",
+    "Pra voltar a R$ 1.000, precisa subir 100%",
+    "Se cair 80%, precisa subir 400% pra voltar"
+   ],
+   "quote": "Cair é rápido.<br>Voltar custa muito mais."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Ações",
+   "big": "Sem piso",
+   "sub": "O preço pode cair ainda mais",
+   "bullets": [
+    "\"Já caiu muito\" não impede de cair mais",
+    "Caiu 50%? Pode cair mais 50% depois",
+    "Aí os R$ 1.000 do começo viram R$ 250",
+    "Se a empresa quebra, a ação quase zera"
+   ],
+   "quote": "Não existe preço<br>que não possa cair."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Ações",
+   "big": "O que olhar",
+   "sub": "Perguntas antes de comprar",
+   "bullets": [
+    "Por que o preço caiu tanto?",
+    "A empresa ainda dá lucro?",
+    "A dívida cabe no que ela ganha?",
+    "Faz sentido pro seu objetivo e seu prazo?"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>ação que caiu muito<br>está barata?<br>Mito ou verdade?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Caiu 50%? Precisa subir 100%",
+   "Toda queda tem um motivo",
+   "Não existe piso pro preço"
+  ]
+ },
+ "tiktok": {
+  "gancho": {
+   "kicker": "Mito ou verdade?",
+   "l1": "Sua ação de R$ 1.000 virou R$ 500.",
+   "l2": "Quanto falta pra voltar?",
+   "l2_at": 1.2
+  },
+  "ritmo": 1.0,
+  "narracao": [
+   "Sua ação de mil reais virou quinhentos. Quanto falta pra voltar?",
+   [
+    "Caiu não é barato.",
+    "Muita gente vê promoção na queda.",
+    "Mas o preço não cai à toa.",
+    "Barato é pagar menos do que ela vale.",
+    "Se a empresa piorou, vale menos.",
+    "Queda não é desconto."
+   ],
+   [
+    "Por que uma ação despenca?",
+    "O lucro caiu, ou veio prejuízo.",
+    "A dívida ficou alta demais.",
+    "Perdeu clientes ou mercado.",
+    "Ou a bolsa toda caiu junto.",
+    "Entenda o porquê."
+   ],
+   [
+    "Agora, a conta.",
+    "Põe mil reais numa ação.",
+    "Ela cai pela metade: quinhentos.",
+    "Pra voltar aos mil, precisa subir cem por cento.",
+    "Se cair oitenta por cento, precisa subir quatrocentos por cento.",
+    "Cair é rápido. Voltar custa mais."
+   ],
+   [
+    "E o preço não tem chão.",
+    "Já caiu muito? Pode cair mais.",
+    "Os quinhentos podem cair mais cinquenta por cento.",
+    "Aí os mil viram duzentos e cinquenta.",
+    "Se a empresa quebra, a ação quase zera.",
+    "Não existe preço que não possa cair."
+   ],
+   [
+    "Antes de comprar, pergunte:",
+    "Por que o preço caiu tanto?",
+    "A empresa ainda dá lucro?",
+    "A dívida cabe no que ela ganha?",
+    "Faz sentido pro seu objetivo e prazo?",
+    "Caiu muito, tá barata? Mito ou verdade?"
+   ],
+   "Segue a Steady Money pra aprender mais."
+  ]
+ }
+}
