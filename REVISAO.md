@@ -31,6 +31,7 @@ Abra e leia TUDO: cada slide e cada quadro do vídeo com a ferramenta de leitura
 - Título de comparação (A x B): se cabe em 1 linha, pode ficar junto; se quebra linha, o "x" tem que estar sozinho na linha do meio (3 linhas simétricas). "x" colado numa linha quebrada → AJUSTAR.
 - Emoji ou caractere aparecendo como quadrado/vazio?
 - O vídeo tem as mesmas informações do carrossel?
+- **Vídeo de slides explicativo (Vini, 07/12/2026):** leia as falas da narração no `spec.json` em ordem. Alguém que nunca ouviu falar do tema entende o assunto só pelo vídeo, sem o carrossel? A explicação segue uma lógica (o que é → como funciona → exemplo → conclusão), com ligação entre as cenas? Tem fala solta, frase de efeito sem explicação ou número sem contexto? Os bullets aparecem na tela junto com a fala de cada um? Se não, → AJUSTAR (gravidade alta).
 
 ### 5. Técnico
 - Os arquivos que vão para o Metricool são `.jpg` (imagens) e `.mp4` (vídeo)? PNG é proibido (o TikTok recusa).

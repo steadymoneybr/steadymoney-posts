@@ -50,7 +50,7 @@ def wrap(text, font, maxw):
     out = []
     for para in text.split('\n'):
         cur = ''
-        for w in para.split():
+        for w in para.split(' '):
             t = (cur + ' ' + w).strip()
             if _meas.textlength(t, font=font) <= maxw:
                 cur = t
@@ -177,30 +177,48 @@ def save_cover(spec, path):
 
 
 def inner_scene(s):
-    """Versão vídeo: só o essencial (palavra grande, subtítulo e frase final). Os bullets ficam no carrossel."""
+    """Versão vídeo EXPLICATIVA (Vini, 07/12/2026): palavra grande + subtítulo + os bullets do carrossel, que
+    aparecem um por um, na ordem, junto com a fala de cada um, e a frase final como conclusão. O vídeo segue a
+    mesma lógica do carrossel, sem informação solta. Os tempos de entrada (draw.cues) são acertados pelo main()
+    quando a narração é uma lista de falas por bullet."""
     big = clean(s['big']); sub = clean(s.get('sub', '')).upper()
-    fB = fit(big, LORA, 'Bold', 150, 80, 940, 2)
+    fB = fit(big, LORA, 'Bold', 120, 76, 940, 2)
     bl = wrap(big, fB, 940); subl = wrap(sub, fSub, 900)
+    fBul = F(DJ, 48)
+    buls = [wrap(clean(b).replace('R$ ', 'R$\u00a0'), fBul, 820) for b in s.get('bullets', [])]
     foot = clean(s.get('quote') or s.get('cta') or '')
-    footf = F(LORAI, 64, 'Italic') if s.get('quote') else F(DJB, 50)
+    footf = F(LORAI, 52, 'Italic') if s.get('quote') else F(DJB, 42)
     footl = wrap(foot, footf, 900)
-    words = len((big + ' ' + sub + ' ' + foot).split())
-    dur = max(3.6, 1.3 + words * 0.19)  # tempo de leitura confortável
+    words = len((big + ' ' + sub + ' ' + ' '.join(clean(b) for b in s.get('bullets', [])) + ' ' + foot).split())
+    dur = max(6.0, 1.5 + words * 0.26)  # tempo de leitura confortável (sem narração)
+    n = len(buls)
 
     def draw(t):
+        D = draw.dur
+        cues = list(draw.cues or [0.9 + i * max(1.2, (D - 2.6) / max(1, n + 1)) for i in range(n + 1)])
+        while len(cues) < n + 1:  # narração sem fala de conclusão: a frase final entra no fim da cena
+            cues.append(max(cues[-1] + 0.8 if cues else 0.9, D - 1.6))
         fr = Fr(); tag(fr, s.get('tag', ''), t)
-        y = 560
+        y = 430
         for ln in bl:
-            a, dy = appear(t, 0.25); fr.text(ln, fB, NAVY, y, a, dy); y += int(fB.size * 1.15)
-        y += 30
+            a, dy = appear(t, 0.2); fr.text(ln, fB, NAVY, y, a, dy); y += int(fB.size * 1.12)
+        y += 18
         for ln in subl:
-            a, dy = appear(t, 0.5); fr.text(ln, fSub, GOLD, y, a, dy, spacing=3); y += 54
-        y += 70
-        fr.rect((390, y, 690, y + 3), LINE, ease((t - 0.8) / 0.4)); y += 90
+            a, dy = appear(t, 0.4); fr.text(ln, fSub, GOLD, y, a, dy, spacing=3); y += 52
+        y += 56
+        for i, lines in enumerate(buls):
+            a, dy = appear(t, cues[i], 0.4)
+            fr.rect((130, y + 18 + dy, 146, y + 34 + dy), GOLD, a, r=8)
+            for ln in lines:
+                fr.text(ln, fBul, NAVY, y, a, dy, x=170); y += 62
+            y += 26
+        y += 24
+        a, dy = appear(t, cues[-1], 0.45)
+        fr.rect((390, y, 690, y + 3), LINE, a); y += 44
         for ln in footl:
-            a, dy = appear(t, 1.1); fr.text(ln, footf, MUTED if s.get('quote') else NAVY, y, a, dy); y += int(footf.size * 1.35)
-        fr.text('STEADY MONEY', fBrand, NAVY, 1500, 0.9)
+            fr.text(ln, footf, MUTED if s.get('quote') else NAVY, y, a, dy); y += int(footf.size * 1.3)
         return fr
+    draw.dur = dur; draw.cues = None
     return draw, dur
 
 
@@ -306,7 +324,7 @@ def main(spec_path, out):
                 scenes.append(cover_scene(s))
         else:
             fn, d = inner_scene(s)
-            scenes.append((fn, max(2.6, d * ritmo)))
+            scenes.append((fn, max(4.0, d * ritmo)))
     scenes.append(end_scene())
     # Narração (ElevenLabs): tiktok.narracao = lista com 1 fala por cena (gancho/capa, 5 internos, final).
     # A cena dura pelo menos o tempo da fala + respiro. Sem ELEVENLABS_API_KEY, o vídeo sai só com a trilha.
@@ -315,9 +333,25 @@ def main(spec_path, out):
     if falas_txt and narracao.ativa():
         pasta = _os.path.dirname(_os.path.abspath(out))
         for i, txt in enumerate(falas_txt[:len(scenes)]):
-            if txt and txt.strip():
-                falas_mp3[i] = narracao.tts(txt.strip(), pasta)
-                fn, d = scenes[i]; scenes[i] = (fn, max(d, narracao.duracao(falas_mp3[i]) + 0.55))
+            fn, d = scenes[i]
+            if isinstance(txt, list):
+                # Vídeo explicativo: [abertura do slide, fala do bullet 1, ..., fala do último bullet, conclusão].
+                # Cada bullet aparece na tela quando a fala dele começa.
+                partes = []; tt = 0.15; cues = []
+                for k, parte in enumerate([x for x in txt if x and x.strip()]):
+                    if k > 0:
+                        cues.append(tt - 0.15)
+                    mp3 = narracao.tts(parte.strip(), pasta); partes.append((tt, mp3))
+                    tt += narracao.duracao(mp3) + 0.3
+                falas_mp3[i] = partes
+                if hasattr(fn, 'cues'):
+                    fn.cues = cues
+                scenes[i] = (fn, max(d, tt + 0.4))
+            elif txt and txt.strip():
+                mp3 = narracao.tts(txt.strip(), pasta); falas_mp3[i] = [(0.15, mp3)]
+                scenes[i] = (fn, max(d, narracao.duracao(mp3) + 0.55))
+            if hasattr(scenes[i][0], 'dur'):
+                scenes[i][0].dur = scenes[i][1]
     elif falas_txt:
         print('aviso: tiktok.narracao existe, mas ELEVENLABS_API_KEY não está definida; vídeo sem voz')
     XF = 0.35
@@ -354,7 +388,7 @@ def main(spec_path, out):
         import os, shutil
         mudo = out + '.mudo.mp4'; shutil.move(out, mudo)
         trilha = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 'trilha-padrao.m4a')
-        falas = [(off + starts[i] + 0.15, m) for i, m in enumerate(falas_mp3) if m]
+        falas = [(off + starts[i] + t0, m) for i, ps in enumerate(falas_mp3) if ps for t0, m in ps]
         narracao.mixar(mudo, out, falas, total, trilha); os.remove(mudo)
     else:
         add_music(out, total)

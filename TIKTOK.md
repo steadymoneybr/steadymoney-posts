@@ -20,7 +20,7 @@ Você **não substitui** as regras do `CLAUDE.md`. Regras da marca, categorias d
    - Dor relatável: "O salário cai e some em 10 dias?"
    - Lacuna de curiosidade: "Esse número no código da ação muda tudo."
    - Contraste: "Isento de IR e mesmo assim rende menos."
-3. **Ritmo:** algo muda na tela a cada 2–4 s. Vídeo de slides ideal entre **18 e 30 s** (os que mais performaram tinham 21–39 s; vídeos curtos são mais fáceis de assistir até o fim e de rever).
+3. **Ritmo:** algo muda na tela a cada 2–4 s (no vídeo de slides, cada bullet que entra conta como mudança). **Vídeo de slides: 45 a 75 s, explicativo** (decidido pelo Vini em 07/12/2026, ver seção abaixo). Clareza vem antes de duração: vídeo curto com informação solta não serve.
 4. **Laço aberto:** prometa no começo, entregue no fim ("o 3º é o que mais gente erra"). Deixe a resposta mais valiosa para o penúltimo slide.
 5. **Loop:** a última frase deve conversar com o gancho, para o recomeço do vídeo parecer continuação.
 6. **Uma chamada só**, antes do fim: pergunta fácil de responder com 1 palavra ou número ("Bola de neve ou avalanche?"), ou "manda pra quem precisa ver isso" quando o tema é golpe.
@@ -44,21 +44,37 @@ Bloco opcional `"tiktok"` no `spec.json` do dia:
 ```json
 "tiktok": {
   "gancho": {"kicker": "Dívidas", "l1": "Você está pagando suas dívidas na ordem errada?", "l2": "Existem 2 métodos.", "l2_at": 1.0, "dur": 2.8},
-  "ritmo": 0.85,
-  "narracao": ["fala do gancho", "fala do slide 1", "slide 2", "slide 3", "slide 4", "fala do slide 5 com a pergunta", "Segue a Steady Money pra aprender mais."]
+  "ritmo": 1.0,
+  "narracao": ["fala do gancho", ["abertura s1", "bullet 1", "bullet 2", "bullet 3", "bullet 4", "conclusão s1"], ["...s2"], ["...s3"], ["...s4"], ["abertura s5", "bullets...", "conclusão com a pergunta"], "Segue a Steady Money pra aprender mais."]
 }
 ```
 - `gancho`: abre o vídeo com uma tela de texto (fundo azul-marinho, frase grande em creme, virada em itálico dourado) **no lugar da capa**. A capa da categoria continua no 1º quadro (`capa_inicio.py`) e na `capa-video.jpg`. `l1` com até ~50 caracteres (cabe em 3 linhas), `l2` com até ~25. Se o dia tiver cena de IA (`"hook"` com `clip`), a cena tem prioridade e o `gancho` é ignorado: nesse caso, escreva o `l1`/`l2` do `hook` com as mesmas regras.
-- `ritmo`: multiplica o tempo de cada slide interno (mínimo de 2,6 s por slide). Use 0,8–0,9 para deixar mais ágil; 1,0 é o padrão.
-- **Padrão aprovado pelo Vini (15/11/2026):** `posts/_referencia-narracao/spec.json` ("Renda fixa pode dar prejuízo?", 28 s). Use como modelo: falas de **10 a 18 palavras**, vídeo final entre **25 e 32 s**, gancho falado provocativo ("...E quase ninguém te explica por quê.").
-- `narracao`: lista com **7 falas, uma por cena** (gancho ou capa, os 5 internos, o final). Cada cena dura pelo menos o tempo da fala. Regras da fala: linguagem falada, frases curtas, números por extenso ("seiscentos reais", "doze por cento"), ~2,5 palavras por segundo, no máx. ~18 palavras por cena (cena parada muito tempo derruba a retenção). A fala do gancho repete a provocação do `l1`; a do slide 5 termina com a pergunta do comentário; a última é sempre "Segue a Steady Money pra aprender mais.". A fala pode explicar mais que o texto da tela, mas nunca dizer algo diferente do carrossel.
-- No vídeo, cada slide interno mostra só `big`, `sub` e `quote` (ou `cta`). Então, pensando no TikTok, você pode sugerir ajustes nesses três campos: `big` curto e forte, `quote` como frase de impacto. Não mude os bullets (são do carrossel) e mantenha o mesmo conteúdo do carrossel.
+- `ritmo`: multiplica o tempo de cada slide interno quando não há narração. Com narração, use 1,0.
+### Vídeo de slides EXPLICATIVO (decidido pelo Vini em 07/12/2026, substitui o padrão "enxuto" de 15/11)
+O Vini reclamou que o vídeo de slides estava com informações soltas, sem lógica, "um resumo feito de qualquer forma", e que quem assiste não entende nada. Regra agora: **o vídeo explica o tema do começo ao fim, na mesma ordem lógica do carrossel, e pode ser mais longo**.
+- Na tela, cada slide interno mostra `big` + `sub` + **os bullets do carrossel, entrando um por um junto com a fala de cada um** + a frase final (`quote`/`cta`) como conclusão. Isso é automático no `tools/video.py`.
+- **Teste do leigo:** alguém que nunca ouviu falar do assunto, assistindo só o vídeo (sem o carrossel), tem que entender o que é, como funciona, um exemplo e a conclusão. Se precisar do carrossel para entender, está errado.
+- **Fio lógico:** o vídeo conta uma história em sequência: problema/pergunta (gancho) → o que é → como funciona → exemplo em reais → cuidado/conclusão → pergunta. Cada cena começa ligando com a anterior ("Agora o outro lado:", "Na prática:", "Mas atenção:", "Então:"). Nada de frase de efeito sem explicação, nada de número sem dizer de onde vem.
+- `narracao`: lista com uma entrada por cena (gancho ou capa, os 5 internos, o final). **Nos 5 slides internos, cada entrada é uma LISTA de falas**: `["abertura do slide (explica o big/sub)", "fala do bullet 1", "fala do bullet 2", "fala do bullet 3", "fala do bullet 4", "conclusão (a frase final)"]`, na ordem dos bullets. O bullet aparece na tela quando a fala dele começa. No slide 5, a conclusão termina com a pergunta do comentário. Gancho e final continuam sendo texto simples (o final é sempre "Segue a Steady Money pra aprender mais.").
+- Regras da fala: linguagem falada, frases completas (sujeito e verbo, nada de fala telegráfica), até ~20 palavras por fala, números por extenso ("onze mil e quatrocentos reais"), ~2,5 palavras por segundo. A fala explica o bullet com as próprias palavras, pode dar mais contexto, mas nunca diz algo diferente do carrossel.
+- **Duração:** vídeo final entre **45 e 75 s**. Se passar de 75 s, enxugue as falas sem tirar etapas da explicação. Use `ritmo` 1,0 (o tempo de cada cena já vem da narração).
+- Pode sugerir ajustes em `big`, `sub`, `quote` e também reescrever um bullet que esteja confuso, desde que o carrossel continue correto (o bullet aparece nos dois).
+
+Exemplo de cena interna (Tesouro Selic x Prefixado, slide 1):
+```json
+["Primeiro, o Tesouro Selic. Ele acompanha a taxa básica de juros do país.",
+ "Ele rende conforme a Selic de cada dia.",
+ "Então, se a Selic sobe, o seu rendimento sobe junto.",
+ "E se a Selic cai, o rendimento cai também.",
+ "Por isso o preço dele quase não oscila no caminho.",
+ "Resumindo: ele segue os juros, pra cima e pra baixo."]
+```
 
 No dia do Steady (`steady.json`, `tools/steady.py`): você escreve a 1ª cena como gancho (pergunta-choque com número ou promessa típica, ex.: "5% ao mês, garantido?", pose de susto ou confusão, `P05`/`P04`/`P14`), mantém cenas de 3,5–4,5 s, **vídeo final de 25 a 32 s** (7 a 8 cenas; os Steady de 39 s sem narração ficaram em 113–123 views, o narrado de 30 s fez 259 em 1 dia, análise de 16/11), põe a cena de "curte o vídeo" no meio e fecha com a cena de seguir. Siga `assets/steady/README-roteiro.md`. Narração: campo `"narracao"` em cada cena do `steady.json` (uma fala por cena, mesmas regras acima); a `legenda` continua sendo o texto curto na tela.
 
 ## Como trabalhar na rotina diária
 Quando a rotina diária te chamar, você recebe a pasta do dia (`posts/AAAA-MM-DD-slug/`) com o `spec.json` (e o `steady.json`, no dia do Steady). Faça:
-1. Leia o tema e o conteúdo dos 6 slides. Leia o `TIKTOK-APRENDIZADOS.md` (o que já funcionou e o que não funcionou).
+1. Leia o tema e o conteúdo dos 6 slides. No vídeo de slides, monte primeiro o fio lógico da explicação (seção "Vídeo de slides EXPLICATIVO") e só depois o gancho. Leia o `TIKTOK-APRENDIZADOS.md` (o que já funcionou e o que não funcionou).
 2. Escreva **3 ganchos** diferentes (fórmulas diferentes), escolha o mais forte e diga por quê em 1 linha.
 3. Grave no `spec.json` o bloco `"tiktok"` (ou ajuste a 1ª cena do `steady.json`). Se sugerir troca de `big`/`quote`, faça direto no arquivo, sem mudar o sentido do conteúdo.
 4. Sugira o `tiktokData.title` (até ~60 caracteres, com a palavra-chave que a pessoa buscaria, ex.: "Bola de neve x avalanche: como quitar dívidas") e confira se a legenda abre com o mesmo gancho.
