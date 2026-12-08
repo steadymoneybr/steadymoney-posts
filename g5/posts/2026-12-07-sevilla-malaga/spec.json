@@ -1,0 +1,121 @@
+{
+ "comp": "LaLiga · 15ª rodada",
+ "date": "07.12.2026",
+ "source": "EFE/Infobae / Flashscore / football.com",
+ "home": "Sevilla",
+ "away": "Málaga",
+ "hs": 6,
+ "as": 1,
+ "scorers": {
+  "home": [
+   "Vargas 8' e 68'",
+   "Suazo 30'",
+   "Fofana 50'",
+   "Peque 81'",
+   "Isaac Romero 85'"
+  ],
+  "away": [
+   "Kike Salas (contra) 13'"
+  ]
+ },
+ "kicker": "Goleada no dérbi andaluz",
+ "hook": "4 gols só<br>no 2º tempo.",
+ "lead": "Foi 2 a 1 até o intervalo. Na volta, o Sevilla fez mais 4, com 5 jogadores diferentes do time marcando.",
+ "slides": [
+  {
+   "type": "bars",
+   "tag": "1 de 4 · O jogo",
+   "title": "Um jogo de<br>dois tempos",
+   "rows": [
+    [
+     "Gols no 1º tempo",
+     2,
+     1
+    ],
+    [
+     "Gols no 2º tempo",
+     4,
+     0
+    ],
+    [
+     "Gols no jogo",
+     6,
+     1
+    ]
+   ],
+   "note": "O Málaga empatou aos 13', num chute de Chupe desviado em Kike Salas, e foi pro intervalo perdendo só por 1. No 2º tempo, o Sevilla fez 4 e não levou nenhum."
+  },
+  {
+   "type": "big",
+   "tag": "2 de 4 · O artilheiro",
+   "kicker": "Rubén Vargas abriu e ampliou",
+   "a": "2",
+   "la": "Gols de Vargas (8' e 68')",
+   "b": "17",
+   "lb": "Finalizações do Sevilla",
+   "winner": "a",
+   "note": "Vargas abriu o placar aos 8' e fez o 4º aos 68'. Ao todo, 5 jogadores do Sevilla balançaram a rede."
+  },
+  {
+   "type": "big",
+   "tag": "3 de 4 · O banco",
+   "kicker": "Quem entrou decidiu",
+   "a": "2",
+   "la": "Gols de reservas",
+   "b": "2",
+   "lb": "Assistências de Ejuke",
+   "winner": "a",
+   "note": "Peque e Isaac Romero saíram do banco e marcaram no fim. Ejuke, que também entrou durante o jogo, deu os passes do 4º e do 5º gols."
+  },
+  {
+   "type": "big",
+   "tag": "4 de 4 · A tabela",
+   "kicker": "Sevilla firme no 5º lugar",
+   "a": "25",
+   "la": "Pontos do Sevilla (5º)",
+   "b": "15",
+   "lb": "Jogos do Málaga sem vencer",
+   "winner": "a",
+   "note": "Depois de 15 rodadas, o Sevilla segue em 5º. O Málaga, lanterna, ainda não venceu nesta LaLiga."
+  }
+ ],
+ "cta": "O Sevilla segura vaga europeia até maio?",
+ "hook_static": true,
+ "vtag": "LaLiga",
+ "vfoot": "Análise",
+ "beats": [
+  {
+   "big": "6 x 1",
+   "small": "Sevilla atropela o Málaga pela LaLiga"
+  },
+  {
+   "big": "4 x 0",
+   "small": "só no 2º tempo"
+  },
+  {
+   "big": "2 GOLS",
+   "small": "de Rubén Vargas: 8' e 68'"
+  },
+  {
+   "big": "5",
+   "small": "jogadores do Sevilla marcaram"
+  },
+  {
+   "big": "DO BANCO",
+   "small": "Peque e Isaac Romero fizeram gol"
+  },
+  {
+   "big": "5º LUGAR",
+   "small": "Sevilla chega a 25 pontos"
+  },
+  {
+   "big": "15 JOGOS",
+   "small": "e o Málaga ainda não venceu"
+  },
+  {
+   "big": "E AÍ?",
+   "small": "Sevilla na Europa: dá pra sonhar?"
+  }
+ ],
+ "theme": "laranja"
+}
