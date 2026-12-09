@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Aluguel<br>x<br>financiamento",
+   "sub": "A conta vai muito além<br>do valor da parcela.",
+   "category": "confronto"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Imóvel",
+   "big": "A dúvida",
+   "sub": "Parcela parecida com o aluguel",
+   "bullets": [
+    "Muita gente diz que aluguel é jogar dinheiro fora",
+    "E que a parcela vira patrimônio no fim",
+    "Mas comparar só parcela e aluguel engana",
+    "Comprar tem custos que a parcela não mostra"
+   ],
+   "quote": "A parcela é só<br>uma parte da conta."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Imóvel",
+   "big": "R$ 75 mil",
+   "sub": "O que sai antes da 1ª parcela",
+   "bullets": [
+    "Exemplo: imóvel de R$ 300 mil",
+    "Entrada de 20%: R$ 60 mil à vista",
+    "ITBI e cartório: uns 5%, perto de R$ 15 mil",
+    "O valor do ITBI varia de cidade pra cidade"
+   ],
+   "quote": "Esse dinheiro deixa<br>de render pra você."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Imóvel",
+   "big": "R$ 411 mil",
+   "sub": "Só de juros em 30 anos",
+   "bullets": [
+    "Financiando R$ 240 mil a 12% ao ano",
+    "Em 30 anos, na tabela SAC",
+    "Os juros somam cerca de R$ 411 mil",
+    "Fora TR, seguros e manutenção"
+   ],
+   "quote": "Juros é o aluguel<br>do dinheiro."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Imóvel",
+   "big": "O aluguel",
+   "sub": "Também tem seu custo",
+   "bullets": [
+    "O valor é reajustado todo ano",
+    "O dono pode pedir o imóvel de volta",
+    "No fim, o imóvel não fica com você",
+    "Em troca, você tem liberdade pra mudar"
+   ],
+   "quote": "Cada lado tem<br>o seu preço."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Imóvel",
+   "big": "Na prática",
+   "sub": "Antes de decidir",
+   "bullets": [
+    "Some entrada, custos, juros e seguros",
+    "Compare com aluguel + entrada investida",
+    "Pense em quanto tempo vai ficar ali",
+    "Não existe resposta certa pra todo mundo"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>hoje você paga aluguel<br>ou parcela?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Parcela não é a conta toda",
+   "Entrada e ITBI saem antes",
+   "Juros: o aluguel do dinheiro"
+  ]
+ }
+}

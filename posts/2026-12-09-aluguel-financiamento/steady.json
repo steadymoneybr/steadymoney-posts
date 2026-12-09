@@ -1,0 +1,157 @@
+{
+ "titulo": "Aluguel x financiamento",
+ "destaques": [
+  "aluguel",
+  "parcela",
+  "300",
+  "mil",
+  "R$",
+  "60",
+  "15",
+  "240",
+  "411",
+  "juros",
+  "ITBI",
+  "entrada",
+  "investida",
+  "liberdade",
+  "além",
+  "Aluguel",
+  "Curte",
+  "manda",
+  "Steady",
+  "Money"
+ ],
+ "cenas": [
+  {
+   "dur": 3.8,
+   "pill": "QUAL A DIFERENÇA?",
+   "legenda": [
+    "Imóvel de R$ 300 mil.",
+    "Quanto você paga",
+    "além da parcela?"
+   ],
+   "personagem": {
+    "img": "P04.png",
+    "x": 280,
+    "h": 880
+   },
+   "objetos": [
+    {
+     "img": "O07.png",
+     "x": 780,
+     "w": 360
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "interrogacao",
+     "x": 860,
+     "y": 520
+    }
+   ],
+   "narracao": "Imóvel de trezentos mil. Quanto você paga além da parcela?"
+  },
+  {
+   "dur": 4.0,
+   "pill": "ANTES DE MUDAR",
+   "legenda": [
+    "Antes da 1ª parcela:",
+    "entrada de R$ 60 mil",
+    "+ ITBI e cartório,",
+    "uns R$ 15 mil."
+   ],
+   "personagem": {
+    "img": "P19.png"
+   },
+   "narracao": "Logo de cara: sessenta mil de entrada e quinze mil de ITBI e cartório."
+  },
+  {
+   "dur": 4.2,
+   "pill": "OS JUROS",
+   "legenda": [
+    "R$ 240 mil a 12%",
+    "ao ano, 30 anos:",
+    "R$ 411 mil de juros.",
+    "Fora TR e seguros."
+   ],
+   "personagem": {
+    "img": "P05.png",
+    "anim": "shake"
+   },
+   "narracao": "Em trinta anos, a doze por cento ao ano: quatrocentos e onze mil de juros."
+  },
+  {
+   "dur": 2.8,
+   "legenda": [
+    "Curte e manda",
+    "pra quem pensa em",
+    "comprar casa."
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "efeitos": [
+    {
+     "tipo": "coracoes"
+    }
+   ],
+   "narracao": "Curte e manda pra quem pensa em comprar casa."
+  },
+  {
+   "dur": 4.0,
+   "pill": "O ALUGUEL",
+   "legenda": [
+    "Aluguel: o imóvel",
+    "não fica com você.",
+    "Em troca, liberdade",
+    "pra mudar."
+   ],
+   "personagem": {
+    "img": "P12.png"
+   },
+   "narracao": "No aluguel, o imóvel não fica com você. Em troca, é mais fácil mudar."
+  },
+  {
+   "dur": 3.8,
+   "pill": "NA PRÁTICA",
+   "legenda": [
+    "Some entrada,",
+    "custos e juros.",
+    "Compare com aluguel",
+    "+ entrada investida."
+   ],
+   "personagem": {
+    "img": "P09.png"
+   },
+   "narracao": "Então some tudo e compare com o aluguel mais a entrada investida."
+  },
+  {
+   "dur": 3.6,
+   "legenda": [
+    "Não tem resposta",
+    "única pra todos.",
+    "Aluguel ou parcela?"
+   ],
+   "personagem": {
+    "img": "P03.png"
+   },
+   "narracao": "Não tem resposta única. E você: aluguel ou parcela?",
+   "pill": "A RESPOSTA"
+  },
+  {
+   "dur": 2.4,
+   "legenda": [
+    "Segue a",
+    "Steady Money",
+    "pra aprender",
+    "mais."
+   ],
+   "personagem": {
+    "img": "P10.png"
+   },
+   "narracao": "Segue a Steady Money pra aprender mais."
+  }
+ ]
+}
