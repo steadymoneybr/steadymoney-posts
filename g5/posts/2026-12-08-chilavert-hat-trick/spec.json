@@ -1,0 +1,72 @@
+{
+ "formato": "curiosidade",
+ "tag": "Curiosidade · Goleiros",
+ "vtag": "Goleiro artilheiro",
+ "kicker": "O goleiro do hat-trick",
+ "hook": "Goleiro<br>fez 3 gols.",
+ "lead": "Em 1999, Chilavert bateu 3 pênaltis no mesmo jogo pelo Vélez e virou o 1º goleiro com hat-trick no futebol profissional.",
+ "date": "08.12.2026",
+ "source": "Guinness / Planet Football / Cape Argus / Goal / FourFourTwo",
+ "slides": [
+  {
+   "tag": "1 de 4 · O jogo",
+   "big": "6x1",
+   "title": "Vélez x Ferro Carril Oeste",
+   "text": "Campeonato Argentino, novembro de 1999. Chilavert, goleiro paraguaio do Vélez, bateu os 3 pênaltis do time aos 45', 75' e 82'."
+  },
+  {
+   "tag": "2 de 4 · O recorde",
+   "big": "1º",
+   "title": "goleiro com hat-trick",
+   "text": "Foi o primeiro hat-trick de um goleiro no futebol profissional. O Guinness registra os 3 gols como o recorde de gols de um goleiro num só jogo."
+  },
+  {
+   "tag": "3 de 4 · A falta",
+   "big": "60 m",
+   "title": "gol de falta contra o River",
+   "text": "Em 1996, ele cobrou uma falta do próprio campo e encobriu o goleiro Germán Burgos, que estava adiantado."
+  },
+  {
+   "tag": "4 de 4 · A carreira",
+   "big": "8",
+   "title": "gols pela seleção do Paraguai",
+   "text": "Na carreira, passou de 60 gols. O recorde de goleiro é de Rogério Ceni, com 131 gols."
+  }
+ ],
+ "cta": "Quem foi maior: Ceni ou Chilavert?",
+ "beats": [
+  {
+   "big": "GOLEIRO<br>FEZ 3 GOLS",
+   "small": "num jogo só, em 1999"
+  },
+  {
+   "big": "CHILAVERT",
+   "small": "goleiro paraguaio do Vélez"
+  },
+  {
+   "big": "3 PÊNALTIS",
+   "small": "aos 45', 75' e 82'"
+  },
+  {
+   "big": "VÉLEZ 6x1",
+   "small": "em cima do Ferro Carril Oeste"
+  },
+  {
+   "big": "1º GOLEIRO",
+   "small": "com hat-trick no profissional"
+  },
+  {
+   "big": "60 METROS",
+   "small": "gol de falta no River, em 1996"
+  },
+  {
+   "big": "+ DE 60<br>GOLS",
+   "small": "na carreira, 8 pelo Paraguai"
+  },
+  {
+   "big": "CENI OU<br>CHILAVERT?",
+   "small": "Comenta e segue a G5"
+  }
+ ],
+ "theme": "azul"
+}

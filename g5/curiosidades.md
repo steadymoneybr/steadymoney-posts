@@ -20,6 +20,7 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 | 2026-12-03 | Cachorro da Copa de 1962: vira-lata preto invadiu Brasil 3x1 Inglaterra (quartas, 10/06/1962, Viña del Mar; Garrincha 31' e 59', Hitchens 38', Vavá 53'); Springett e Garrincha não pegaram, Jimmy Greaves ficou de quatro, pegou e levou xixi na camisa, jogou assim; O Cruzeiro levou o cão ao Brasil e sorteou entre os jogadores, Garrincha ganhou, levou pra Pau Grande e chamou de Bi (bicampeonato) | FIFA, the18, balls.ie, DFB, Lance, O Povo |
 | 2026-12-05 | Gol mil do Romário: 999 em 25/03/2007 (Vasco 3x0 Flamengo, Maracanã), 56 dias de espera; mil em 20/05/2007, Vasco 3x1 Sport, São Januário, Brasileirão, pênalti no começo do 2º tempo (bola na mão de Durval em cruzamento de Thiago Maciel), goleiro Magrão; 41 anos; jogo parado 16 min; 2º reconhecido após Pelé (quase 38 anos); lista dele inclui amistosos e base | Lance, JB, NetVasco, Reuters/Dawn, FutDados, Goal |
 | 2026-12-06 | Brasil 1x0 Paraguai (31/08/1969, Maracanã, último jogo das Eliminatórias de 1970): 183.341 pagantes, maior público pagante da história do Maracanã; gol de Pelé garantiu a vaga no México; Saldanha 6 vitórias em 6, 23 gols feitos e 2 sofridos; Brasil x Uruguai 1950 teve 173.850 pagantes (total estimado ~200 mil) | RSSSF Brasil, Trivela, Goal, Lance, Jovem Pan |
+| 2026-12-08 | Chilavert, goleiro do hat-trick: Vélez 6x1 Ferro Carril Oeste (nov/1999, Campeonato Argentino), 3 pênaltis aos 45', 75' e 82', 1º goleiro com hat-trick no profissional (recorde Guinness de gols de goleiro num jogo); gol de falta de ~60 m do próprio campo no River em 1996 (encobriu Burgos); mais de 60 gols na carreira (62 a 67 conforme a fonte), 8 pelo Paraguai; Ceni recordista com 131 | Guinness, Planet Football, Cape Argus, Goal, FourFourTwo, Wikipedia, RSSSF |
 
 ## Banco de ideias (confirmar os números antes de usar)
 - A Copa de 1950 não teve final (quadrangular) e o Maracanazo (já pronta em g5/exemplo-curiosidade/)
@@ -33,4 +34,4 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 - Maior público da história de um jogo de futebol no Brasil (Fla-Flu de 1963 já usado em 18/11/2026; Brasil x Paraguai 1969 em 06/12/2026)
 - A maior sequência invicta da história de um clube brasileiro
 - Gol 1000 de Pelé já usado em 30/11/2026; do Romário em 05/12/2026
-- Goleiros artilheiros (Rogério Ceni já usado em 17/11/2026; dá pra fazer Chilavert/outros goleiros)
+- Goleiros artilheiros (Rogério Ceni já usado em 17/11/2026; Chilavert em 08/12/2026)
