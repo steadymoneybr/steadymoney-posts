@@ -1,0 +1,186 @@
+{
+ "titulo": "Quiz: quanto você ganhou de verdade?",
+ "formato": "quiz",
+ "destaques": [
+  "R$",
+  "100",
+  "1.000",
+  "48",
+  "5%",
+  "inflação",
+  "verdade",
+  "A",
+  "B",
+  "C",
+  "real",
+  "Steady",
+  "Money",
+  "Comenta",
+  "Curte",
+  "manda",
+  "1.100",
+  "1.048"
+ ],
+ "cenas": [
+  {
+   "dur": 3.4,
+   "pill": "QUIZ DA STEADY",
+   "legenda": [
+    "Seus R$ 1.000",
+    "renderam R$ 100.",
+    "Você ficou",
+    "R$ 100 mais rico?"
+   ],
+   "personagem": {
+    "img": "P04.png",
+    "x": 280,
+    "h": 880
+   },
+   "objetos": [
+    {
+     "img": "O02.png",
+     "x": 780,
+     "w": 340
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "interrogacao",
+     "x": 860,
+     "y": 520
+    }
+   ],
+   "narracao": "Seus mil reais renderam cem reais no ano. Você ficou cem reais mais rico?"
+  },
+  {
+   "dur": 4.0,
+   "pill": "PERGUNTA",
+   "legenda": [
+    "Inflação de 5%",
+    "no mesmo ano.",
+    "Quanto você ganhou",
+    "de verdade?"
+   ],
+   "personagem": {
+    "img": "P03.png",
+    "x": 250,
+    "h": 820
+   },
+   "quiz": {
+    "modo": "pergunta",
+    "opcoes": [
+     "R$ 100",
+     "R$ 50",
+     "R$ 48"
+    ],
+    "correta": 2
+   },
+   "narracao": "A inflação foi de cinco por cento. Quanto você ganhou de verdade? A, cem reais. B, cinquenta. Ou C, quarenta e oito."
+  },
+  {
+   "dur": 3.0,
+   "pill": "VALENDO!",
+   "legenda": [
+    "Comenta A, B ou C",
+    "antes da resposta!"
+   ],
+   "personagem": {
+    "img": "P04.png",
+    "x": 250,
+    "h": 820
+   },
+   "quiz": {
+    "modo": "contagem",
+    "opcoes": [
+     "R$ 100",
+     "R$ 50",
+     "R$ 48"
+    ],
+    "correta": 2
+   },
+   "narracao": "Comenta A, B ou C antes da resposta."
+  },
+  {
+   "dur": 3.0,
+   "pill": "RESPOSTA",
+   "legenda": [
+    "Letra C:",
+    "R$ 48."
+   ],
+   "personagem": {
+    "img": "P09.png",
+    "x": 250,
+    "h": 820
+   },
+   "quiz": {
+    "modo": "revela",
+    "opcoes": [
+     "R$ 100",
+     "R$ 50",
+     "R$ 48"
+    ],
+    "correta": 2,
+    "revela": 0.3
+   },
+   "narracao": "Letra C. Quarenta e oito reais, sem contar o imposto."
+  },
+  {
+   "dur": 4.0,
+   "pill": "POR QUÊ?",
+   "legenda": [
+    "Tudo ficou",
+    "5% mais caro.",
+    "R$ 1.100 hoje compram",
+    "o que R$ 1.048 compravam."
+   ],
+   "personagem": {
+    "img": "P12.png"
+   },
+   "narracao": "Tudo ficou cinco por cento mais caro. Os mil e cem de hoje compram o que uns mil e quarenta e oito compravam antes."
+  },
+  {
+   "dur": 3.0,
+   "legenda": [
+    "Curte e manda",
+    "pra quem acha",
+    "que rendeu R$ 100."
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "efeitos": [
+    {
+     "tipo": "coracoes"
+    }
+   ],
+   "narracao": "Curte e manda pra quem acha que ganhou cem reais."
+  },
+  {
+   "dur": 3.6,
+   "pill": "GUARDA ISSO",
+   "legenda": [
+    "Ganho de verdade",
+    "é o que sobra",
+    "depois da inflação."
+   ],
+   "personagem": {
+    "img": "P11.png"
+   },
+   "narracao": "Ganho de verdade é o que sobra depois da inflação. Isso se chama juro real."
+  },
+  {
+   "dur": 2.6,
+   "legenda": [
+    "Segue a",
+    "Steady Money",
+    "pra aprender",
+    "mais."
+   ],
+   "personagem": {
+    "img": "P10.png"
+   },
+   "narracao": "Segue a Steady Money pra aprender mais."
+  }
+ ]
+}

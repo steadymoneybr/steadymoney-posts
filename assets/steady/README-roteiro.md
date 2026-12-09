@@ -30,3 +30,12 @@ O11 sacola de compras, O12 calendário, O13 cartão de crédito.
 - Nada sobreposto: objeto não pode cobrir mão/rosto do Steady; confira nos checks.
 - Termine com a cena "Segue a Steady Money pra aprender isso de vez." e coloque uma cena de "curte o vídeo" no meio.
 - Texto em superfície (placa/papel) sempre centrado e com a mesma inclinação da superfície.
+
+## Campos novos (09/12/2026) — formatos Quiz, Contador e Mensagens
+Pilotos em `posts/_piloto-quiz/`, `posts/_piloto-contador/`, `posts/_piloto-historia/` e `posts/_piloto-mensagens/`.
+- `quiz` (cena): `{"modo": "pergunta"|"contagem"|"revela", "opcoes": ["R$ 100","R$ 50","R$ 48"], "correta": 2, "revela": 0.3}`.
+  Cartões A/B/C à direita (personagem em x≈250, h 820). `pergunta`: os cartões entram um por um. `contagem`: cartões parados + círculo 3-2-1 (a cena inteira é a contagem). `revela`: no instante `revela` a certa fica dourada com ✓ e as erradas apagam. Use as 3 cenas em sequência. Opções curtas (até ~10 caracteres).
+- `contador` (cena): `{"y": 540, "passos": [{"valor": 1000, "rotulo": "hoje"}, {"valor": 1080, "rotulo": "1 mês"}], "prefixo": "R$ ", "casas": 0, "vermelho_acima": 1500, "max": 2600}`.
+  Número grande que corre de um passo ao outro ao longo da cena, com etiqueta dourada e barra (se `max`). Fica vermelho acima de `vermelho_acima`. Personagem sozinho com `h` 580 (centro). Valores sempre calculados e conferidos.
+- `mensagens` (cena): `[{"de": "amigo", "nome": "Amigo", "texto": "...", "t": 0.2}, {"de": "steady", "texto": "...", "t": 1.2}]` + opcional `mensagens_cfg {x0, x1, y}`.
+  Balões de conversa de celular à direita (amigo: branco à esquerda; Steady: azul à direita). Personagem em x≈240, h 780 (P14 no 1º balão). Para manter um balão da cena anterior, repita com `"t": -1`. No máximo 3 balões por cena.

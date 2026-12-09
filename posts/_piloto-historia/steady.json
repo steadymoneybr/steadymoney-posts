@@ -1,0 +1,143 @@
+{
+ "titulo": "A restituição do Steady",
+ "formato": "historia",
+ "destaques": [
+  "R$",
+  "2.000",
+  "restituição",
+  "extra",
+  "seu",
+  "dinheiro",
+  "imposto",
+  "Mito",
+  "Gasta",
+  "guarda",
+  "Curte",
+  "manda",
+  "Steady",
+  "Money"
+ ],
+ "cenas": [
+  {
+   "dur": 3.4,
+   "pill": "MITO OU VERDADE?",
+   "legenda": [
+    "O Steady recebeu",
+    "R$ 2.000",
+    "de restituição.",
+    "Dinheiro extra?"
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "narracao": "O Steady recebeu dois mil reais de restituição do imposto de renda. Dinheiro extra, certo?"
+  },
+  {
+   "dur": 3.6,
+   "legenda": [
+    "Já tinha planos:",
+    "celular novo,",
+    "viagem, jantar…"
+   ],
+   "personagem": {
+    "img": "P18.png"
+   },
+   "narracao": "Ele já tinha planos: celular novo, viagem, um jantar caprichado."
+  },
+  {
+   "dur": 3.2,
+   "pill": "MAS ESPERA…",
+   "legenda": [
+    "De onde veio",
+    "esse dinheiro?"
+   ],
+   "personagem": {
+    "img": "P12.png"
+   },
+   "narracao": "Até que ele foi ver de onde vinha esse dinheiro."
+  },
+  {
+   "dur": 3.8,
+   "pill": "A VERDADE",
+   "legenda": [
+    "Imposto descontado",
+    "a mais do salário",
+    "o ano inteiro."
+   ],
+   "personagem": {
+    "img": "P19.png"
+   },
+   "narracao": "Era imposto descontado a mais do salário dele, durante o ano inteiro."
+  },
+  {
+   "dur": 3.6,
+   "legenda": [
+    "O governo segurou",
+    "o dinheiro dele",
+    "e devolveu depois."
+   ],
+   "personagem": {
+    "img": "P13.png",
+    "anim": "shake"
+   },
+   "narracao": "O governo ficou com esse dinheiro e só devolveu agora."
+  },
+  {
+   "dur": 3.0,
+   "legenda": [
+    "Curte se você",
+    "também achou",
+    "que era bônus."
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "efeitos": [
+    {
+     "tipo": "coracoes"
+    }
+   ],
+   "narracao": "Curte se você também achava que era bônus."
+  },
+  {
+   "dur": 3.8,
+   "pill": "MITO",
+   "legenda": [
+    "Não é dinheiro extra.",
+    "É o seu dinheiro",
+    "voltando."
+   ],
+   "personagem": {
+    "img": "P09.png"
+   },
+   "narracao": "Restituição não é dinheiro extra. É o seu próprio dinheiro voltando pra você."
+  },
+  {
+   "dur": 3.0,
+   "pill": "E VOCÊ?",
+   "legenda": [
+    "Gasta ou guarda",
+    "a restituição?"
+   ],
+   "personagem": {
+    "img": "P03.png"
+   },
+   "narracao": "E você, gasta ou guarda a restituição?"
+  },
+  {
+   "dur": 2.6,
+   "legenda": [
+    "Segue a",
+    "Steady Money",
+    "pra aprender",
+    "mais."
+   ],
+   "personagem": {
+    "img": "P10.png"
+   },
+   "narracao": "Segue a Steady Money pra aprender mais."
+  }
+ ]
+}

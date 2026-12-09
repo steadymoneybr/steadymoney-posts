@@ -246,6 +246,129 @@ def fx_cofrinho(c, e, t, d, ctx):
 FX = {'interrogacao': fx_interrogacao, 'coracoes': fx_coracoes, 'poeira': fx_poeira, 'chuva': fx_chuva,
       'envelopes': fx_envelopes, 'cofrinho': fx_cofrinho}
 
+
+# ---------- formatos novos (09/12/2026): quiz, contador, mensagens ----------
+F_CARD = font(56); F_LETRA = font(60); F_CONT = font(170); F_ROT = font(52, b'SemiBold'); F_MSG = font(52, b'Medium'); F_NOME = font(32)
+F_CD = font(150); RED = (190, 64, 64)
+
+def _wrap(txt, f, maxw):
+    lines, cur = [], ''
+    for w_ in txt.split():
+        t2 = (cur + ' ' + w_).strip()
+        if f.getlength(t2) <= maxw or not cur: cur = t2
+        else: lines.append(cur); cur = w_
+    if cur: lines.append(cur)
+    return lines
+
+def _card(txt, letra, estado):
+    """estado: normal | certa | errada"""
+    cw, ch = 520, 150
+    im = Image.new('RGBA', (cw + 20, ch + 20), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    fill, txtc, borda = (255, 255, 255), NAVY, NAVY
+    if estado == 'certa': fill, txtc, borda = GOLD_L, NAVY, NAVY
+    d.rounded_rectangle((14, 16, cw + 14, ch + 16), radius=34, fill=(0, 0, 0, 60))
+    d.rounded_rectangle((6, 6, cw + 6, ch + 6), radius=34, fill=fill, outline=borda, width=7)
+    d.ellipse((30, 6 + ch / 2 - 48, 126, 6 + ch / 2 + 48), fill=NAVY)
+    d.text((78, 6 + ch / 2 + 2), letra, font=F_LETRA, fill=GOLD_L if estado != 'certa' else (255, 255, 255), anchor='mm')
+    f = F_CARD; size = 56
+    while f.getlength(txt) > cw - 170 and size > 34:
+        size -= 4; f = font(size)
+    d.text((150, 6 + ch / 2 + 2), txt, font=f, fill=txtc, anchor='lm')
+    if estado == 'certa':
+        d.line((cw - 70, 6 + ch / 2, cw - 48, 6 + ch / 2 + 24), fill=NAVY, width=12)
+        d.line((cw - 48, 6 + ch / 2 + 24, cw - 10, 6 + ch / 2 - 26), fill=NAVY, width=12)
+    if estado == 'errada':
+        a = im.split()[3].point(lambda v: int(v * 0.38)); im.putalpha(a)
+    return im
+
+def draw_quiz(c, q, t, d):
+    modo = q.get('modo', 'pergunta'); ops = q['opcoes']; x = q.get('x', 760)
+    y0 = q.get('y', 470); gap = q.get('gap', 190)
+    for i, txt in enumerate(ops):
+        letra = 'ABC'[i]
+        estado = 'normal'
+        if modo == 'revela':
+            k_r = t >= q.get('revela', 0.4)
+            if k_r: estado = 'certa' if i == q['correta'] else 'errada'
+        k = back((t - 0.35 * i) / 0.4) if modo == 'pergunta' else 1
+        pulse = 1.0
+        if modo == 'revela' and i == q['correta']:
+            r0 = q.get('revela', 0.4); pulse = 1 + 0.1 * max(0, 1 - abs(t - r0 - 0.15) / 0.25)
+        if k > 0.02:
+            card = _card(txt, letra, estado)
+            place(c, card, x, y0 + gap * i + card.height, scale=max(0.05, k) * pulse)
+            if modo == 'revela' and i == q['correta'] and t > q.get('revela', 0.4):
+                sparkle(c, x, y0 + gap * i + card.height / 2, t - q.get('revela', 0.4))
+    if modo == 'contagem':
+        n = max(1, 3 - int(t / (d / 3)))
+        tt = (t % (d / 3)) / (d / 3)
+        k = back(tt / 0.3)
+        b = Image.new('RGBA', (240, 240), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
+        bd.ellipse((8, 8, 232, 232), fill=NAVY)
+        bd.arc((8, 8, 232, 232), -90, -90 + 360 * (1 - tt), fill=GOLD_L, width=14)
+        bd.text((120, 126), str(n), font=F_CD, fill=(255, 255, 255), anchor='mm')
+        place(c, b, x, q.get('cd_y', y0 + gap * len(ops) + 270), scale=max(0.05, 0.85 + 0.15 * k))
+
+def _brl(v, casas=0):
+    s = f'{v:,.{casas}f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
+    return s
+
+def draw_contador(c, k_, t, d):
+    passos = k_['passos']; n = len(passos)
+    t0 = k_.get('inicio', 0.3); seg = max(0.4, (d - t0 - k_.get('fim', 0.6)) / max(1, n - 1)) if n > 1 else 1
+    if t < t0: i, frac = 0, 0
+    else:
+        pos = (t - t0) / seg; i = min(n - 1, int(pos)); frac = pos - i if i < n - 1 else 0
+    a = passos[i]['valor']; b = passos[min(n - 1, i + 1)]['valor']
+    v = a + (b - a) * ease(min(1, frac / 0.7))
+    atual = passos[min(n - 1, i + (1 if frac >= 0.7 else 0))]
+    y = k_.get('y', 540); pref = k_.get('prefixo', 'R$ '); casas = k_.get('casas', 0)
+    txt = pref + _brl(v, casas)
+    cor = RED if (k_.get('vermelho_acima') is not None and v > k_['vermelho_acima']) else NAVY
+    f = F_CONT; size = 170
+    while f.getlength(txt) > W - 120 and size > 90: size -= 8; f = font(size)
+    lay = Image.new('RGBA', (W, 260), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+    ld.text((W / 2 + 5, 137), txt, font=f, fill=(0, 0, 0, 50), anchor='mm')
+    ld.text((W / 2, 130), txt, font=f, fill=cor, anchor='mm')
+    pulse = 1 + 0.06 * max(0, 1 - abs(frac - 0.72) / 0.15) if n > 1 and i < n - 1 else 1
+    place(c, lay, W / 2, y + 130, scale=max(0.05, back(t / 0.35)) * pulse)
+    rot = atual.get('rotulo')
+    if rot:
+        rl = Image.new('RGBA', (W, 90), (0, 0, 0, 0)); rd = ImageDraw.Draw(rl)
+        tw = F_ROT.getlength(rot) + 60
+        rd.rounded_rectangle((W / 2 - tw / 2, 8, W / 2 + tw / 2, 82), radius=37, fill=GOLD_L)
+        rd.text((W / 2, 46), rot, font=F_ROT, fill=NAVY, anchor='mm')
+        place(c, rl, W / 2, y + 215, scale=max(0.05, back(t / 0.4)))
+    mx = k_.get('max')
+    if mx:
+        bw = W - 240; bx = 120; by = y + 235
+        dd = ImageDraw.Draw(c)
+        dd.rounded_rectangle((bx, by, bx + bw, by + 34), radius=17, fill=(222, 216, 201))
+        fw = bw * max(0, min(1, v / mx))
+        if fw > 34: dd.rounded_rectangle((bx, by, bx + fw, by + 34), radius=17, fill=cor if cor == RED else GOLD)
+        if k_.get('max_rotulo'):
+            dd.text((bx + bw, by + 62), k_['max_rotulo'], font=F_NOME, fill=NAVY, anchor='rm')
+
+def draw_mensagens(c, msgs, t, cfg):
+    x0, x1 = cfg.get('x0', 470), cfg.get('x1', 1045); y = cfg.get('y', 450); maxw = x1 - x0 - 70
+    for m in msgs:
+        k = back((t - m.get('t', 0)) / 0.35)
+        if k <= 0.02: continue
+        eu = m.get('de') == 'steady'
+        lines = _wrap(m['texto'], F_MSG, maxw); lh = 64
+        bw = max(F_MSG.getlength(l) for l in lines) + 60; bh = lh * len(lines) + 46 + (40 if not eu else 0)
+        b = Image.new('RGBA', (int(bw) + 20, int(bh) + 20), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
+        bd.rounded_rectangle((10, 12, bw + 10, bh + 12), radius=30, fill=(0, 0, 0, 45))
+        bd.rounded_rectangle((4, 4, bw + 4, bh + 4), radius=30, fill=NAVY if eu else (255, 255, 255), outline=NAVY, width=4)
+        ty = 28
+        if not eu:
+            bd.text((34, 26), m.get('nome', 'Amigo'), font=F_NOME, fill=GOLD, anchor='lt'); ty = 68
+        for j, l in enumerate(lines):
+            bd.text((34, ty + j * lh), l, font=F_MSG, fill=(255, 255, 255) if eu else NAVY, anchor='lt')
+        cx = (x1 - b.width / 2) if eu else (x0 + b.width / 2)
+        place(c, b, cx, y + b.height, scale=max(0.05, k))
+        y += b.height + 26
+
 # ---------- cena ----------
 def draw_scene(c, sc, t):
     d = sc['dur']; ctx = {}
@@ -264,6 +387,9 @@ def draw_scene(c, sc, t):
                 sparkle(c, o['x'], o.get('y', FLOOR) - img.height * 0.47, t - p + 0.2)
     for e in sc.get('efeitos', []):
         if e['tipo'] not in ('chuva', 'cofrinho'): FX[e['tipo']](c, e, t, d, ctx)
+    if sc.get('quiz'): draw_quiz(c, sc['quiz'], t, d)
+    if sc.get('contador'): draw_contador(c, sc['contador'], t, d)
+    if sc.get('mensagens'): draw_mensagens(c, sc['mensagens'], t, sc.get('mensagens_cfg', {}))
 
 def chunk_times(chunks, dur):
     if not chunks: return []

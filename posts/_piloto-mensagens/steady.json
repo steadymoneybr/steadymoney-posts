@@ -1,0 +1,186 @@
+{
+ "titulo": "Meu amigo disse: paguei o mínimo, tá tudo certo",
+ "formato": "mensagens",
+ "destaques": [
+  "R$",
+  "2.000",
+  "300",
+  "1.700",
+  "3.400",
+  "mínimo",
+  "rotativo",
+  "juros",
+  "Sim",
+  "não",
+  "Curte",
+  "manda",
+  "Steady",
+  "Money",
+  "dívida"
+ ],
+ "cenas": [
+  {
+   "dur": 3.6,
+   "pill": "MEU AMIGO DISSE",
+   "legenda": [
+    "Pagar o mínimo",
+    "da fatura",
+    "resolve?"
+   ],
+   "personagem": {
+    "img": "P14.png",
+    "x": 240,
+    "h": 780
+   },
+   "mensagens": [
+    {
+     "de": "amigo",
+     "nome": "Amigo",
+     "texto": "Relaxa, paguei só o mínimo da fatura. Tá tudo certo.",
+     "t": 0.2
+    }
+   ],
+   "narracao": "Meu amigo mandou: relaxa, paguei só o mínimo da fatura, tá tudo certo. Será mesmo?"
+  },
+  {
+   "dur": 3.8,
+   "legenda": [
+    "O que você não paga",
+    "vira dívida",
+    "no rotativo."
+   ],
+   "personagem": {
+    "img": "P04.png",
+    "x": 240,
+    "h": 780
+   },
+   "mensagens": [
+    {
+     "de": "amigo",
+     "nome": "Amigo",
+     "texto": "Relaxa, paguei só o mínimo da fatura. Tá tudo certo.",
+     "t": -1
+    },
+    {
+     "de": "steady",
+     "texto": "Tá certo não. O resto virou dívida.",
+     "t": 0.3
+    }
+   ],
+   "narracao": "Não tá. O que ele não pagou virou dívida no rotativo do cartão."
+  },
+  {
+   "dur": 3.4,
+   "pill": "ROTATIVO",
+   "legenda": [
+    "Um dos juros",
+    "mais caros",
+    "do mercado."
+   ],
+   "personagem": {
+    "img": "P05.png",
+    "anim": "shake"
+   },
+   "narracao": "E o rotativo tem um dos juros mais caros do mercado."
+  },
+  {
+   "dur": 5.2,
+   "pill": "A CONTA",
+   "legenda": [
+    "Fatura de R$ 2.000,",
+    "pagou R$ 300.",
+    "Os R$ 1.700",
+    "podem virar R$ 3.400."
+   ],
+   "personagem": {
+    "img": "P13.png",
+    "h": 580
+   },
+   "contador": {
+    "y": 540,
+    "vermelho_acima": 1800,
+    "passos": [
+     {
+      "valor": 1700,
+      "rotulo": "ficou devendo"
+     },
+     {
+      "valor": 3400,
+      "rotulo": "até onde pode chegar"
+     }
+    ]
+   },
+   "narracao": "Fatura de dois mil, pagou trezentos. Os mil e setecentos que ficaram podem chegar a três mil e quatrocentos."
+  },
+  {
+   "dur": 3.8,
+   "pill": "O LIMITE",
+   "legenda": [
+    "Juros e encargos",
+    "podem chegar",
+    "a 100% da dívida."
+   ],
+   "personagem": {
+    "img": "P12.png"
+   },
+   "narracao": "Por lei, juros e encargos param quando somam o valor da dívida. Ou seja, ela pode dobrar."
+  },
+  {
+   "dur": 3.0,
+   "legenda": [
+    "Curte e manda",
+    "pro amigo que paga",
+    "só o mínimo."
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "efeitos": [
+    {
+     "tipo": "coracoes"
+    }
+   ],
+   "narracao": "Curte e manda pro amigo que paga só o mínimo."
+  },
+  {
+   "dur": 3.6,
+   "pill": "GUARDA ISSO",
+   "legenda": [
+    "O mínimo evita",
+    "o atraso.",
+    "Não evita os juros."
+   ],
+   "personagem": {
+    "img": "P09.png"
+   },
+   "narracao": "Pagar o mínimo evita o atraso. Mas não evita os juros."
+  },
+  {
+   "dur": 3.0,
+   "pill": "E VOCÊ?",
+   "legenda": [
+    "Já pagou",
+    "só o mínimo?",
+    "Sim ou não?"
+   ],
+   "personagem": {
+    "img": "P03.png"
+   },
+   "narracao": "E você, já pagou só o mínimo? Sim ou não?"
+  },
+  {
+   "dur": 2.6,
+   "legenda": [
+    "Segue a",
+    "Steady Money",
+    "pra aprender",
+    "mais."
+   ],
+   "personagem": {
+    "img": "P10.png"
+   },
+   "narracao": "Segue a Steady Money pra aprender mais."
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "titulo": "R$ 1.000 no cheque especial viram quanto?",
+ "formato": "contador",
+ "destaques": [
+  "R$",
+  "1.000",
+  "2.500",
+  "1.518",
+  "8%",
+  "juros",
+  "IOF",
+  "1",
+  "ano",
+  "teto",
+  "Sim",
+  "não",
+  "Curte",
+  "manda",
+  "Steady",
+  "Money"
+ ],
+ "cenas": [
+  {
+   "dur": 3.4,
+   "pill": "ENTENDA",
+   "legenda": [
+    "R$ 1.000",
+    "no cheque especial.",
+    "Viram quanto",
+    "em 1 ano?"
+   ],
+   "personagem": {
+    "img": "P04.png",
+    "h": 580
+   },
+   "contador": {
+    "y": 540,
+    "passos": [
+     {
+      "valor": 1000,
+      "rotulo": "hoje"
+     }
+    ]
+   },
+   "narracao": "Mil reais no cheque especial. Quanto isso vira em um ano?"
+  },
+  {
+   "dur": 7.0,
+   "pill": "JUROS SOBRE JUROS",
+   "legenda": [
+    "8% ao mês,",
+    "o teto da lei.",
+    "E os juros",
+    "entram nos juros."
+   ],
+   "personagem": {
+    "img": "P05.png",
+    "h": 580,
+    "anim": "shake"
+   },
+   "contador": {
+    "y": 540,
+    "vermelho_acima": 1500,
+    "max": 2600,
+    "max_rotulo": "",
+    "passos": [
+     {
+      "valor": 1000,
+      "rotulo": "hoje"
+     },
+     {
+      "valor": 1080,
+      "rotulo": "1 mês"
+     },
+     {
+      "valor": 1260,
+      "rotulo": "3 meses"
+     },
+     {
+      "valor": 1587,
+      "rotulo": "6 meses"
+     },
+     {
+      "valor": 2518,
+      "rotulo": "12 meses"
+     }
+    ]
+   },
+   "narracao": "Com juros de oito por cento ao mês, que é o máximo permitido, todo mês você paga juros em cima dos juros do mês anterior."
+  },
+  {
+   "dur": 3.8,
+   "pill": "EM 1 ANO",
+   "legenda": [
+    "Mais de R$ 2.500.",
+    "R$ 1.518",
+    "só de juros."
+   ],
+   "personagem": {
+    "img": "P13.png",
+    "h": 580
+   },
+   "contador": {
+    "y": 540,
+    "vermelho_acima": 1500,
+    "passos": [
+     {
+      "valor": 2518,
+      "rotulo": "12 meses sem cobrir"
+     }
+    ]
+   },
+   "narracao": "Se ficar um ano sem cobrir, a dívida passa de dois mil e quinhentos. Mais de mil e quinhentos só de juros."
+  },
+  {
+   "dur": 3.0,
+   "legenda": [
+    "Curte e manda",
+    "pra quem vive",
+    "no cheque especial."
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "efeitos": [
+    {
+     "tipo": "coracoes"
+    }
+   ],
+   "narracao": "Curte e manda pra quem vive no cheque especial."
+  },
+  {
+   "dur": 3.4,
+   "pill": "E TEM MAIS",
+   "legenda": [
+    "E ainda tem IOF",
+    "por cima."
+   ],
+   "personagem": {
+    "img": "P19.png"
+   },
+   "narracao": "E nessa conta nem entrou o IOF, que ainda vem por cima."
+  },
+  {
+   "dur": 4.0,
+   "pill": "O QUE FAZER",
+   "legenda": [
+    "Não dá pra cobrir logo?",
+    "Compare com um",
+    "crédito de juro menor."
+   ],
+   "personagem": {
+    "img": "P09.png"
+   },
+   "narracao": "Não dá pra cobrir logo? Compare com um crédito de juro menor pra quitar essa dívida."
+  },
+  {
+   "dur": 3.2,
+   "pill": "E VOCÊ?",
+   "legenda": [
+    "Sabia que ficava",
+    "tão caro?",
+    "Sim ou não?"
+   ],
+   "personagem": {
+    "img": "P03.png"
+   },
+   "narracao": "Você sabia que ficava tão caro? Sim ou não?"
+  },
+  {
+   "dur": 2.6,
+   "legenda": [
+    "Segue a",
+    "Steady Money",
+    "pra aprender",
+    "mais."
+   ],
+   "personagem": {
+    "img": "P10.png"
+   },
+   "narracao": "Segue a Steady Money pra aprender mais."
+  }
+ ]
+}

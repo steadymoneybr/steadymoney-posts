@@ -72,6 +72,19 @@ Exemplo de cena interna (Tesouro Selic x Prefixado, slide 1):
 
 No dia do Steady (`steady.json`, `tools/steady.py`): você escreve a 1ª cena como gancho (pergunta-choque com número ou promessa típica, ex.: "5% ao mês, garantido?", pose de susto ou confusão, `P05`/`P04`/`P14`), mantém cenas de 3,5–4,5 s, **vídeo final de 25 a 32 s** (7 a 8 cenas; os Steady de 39 s sem narração ficaram em 113–123 views, o narrado de 30 s fez 259 em 1 dia, análise de 16/11), põe a cena de "curte o vídeo" no meio e fecha com a cena de seguir. Siga `assets/steady/README-roteiro.md`. Narração: campo `"narracao"` em cada cena do `steady.json` (uma fala por cena, mesmas regras acima); a `legenda` continua sendo o texto curto na tela.
 
+## Formatos novos do TikTok (proposta de 09/12/2026) — **Status: AGUARDANDO APROVAÇÃO DO VINI**
+Motivo: os slides perderam para o Steady narrado 3 semanas seguidas, a média caiu para 166 views e há quase 0 comentários. O Vini pediu para inovar no tipo de vídeo. Enquanto o status não for ATIVO, a rotina segue a alternância atual (slides/Steady).
+
+Proposta de rodízio do TikTok (o carrossel e o Reel do Instagram continuam como estão): **Steady narrado → Quiz → Contador → Steady narrado → …**, com **Mini-história** ou **Meu amigo disse** 1x por semana no lugar de um Steady narrado. Todos usam `tools/steady.py` + narração (Lucas) e a capa da categoria no 1º quadro. Duração 28–37 s.
+
+1. **Quiz** (`quiz` no `steady.json`; piloto `posts/_piloto-quiz/`): gancho com a crença → pergunta com 3 opções em reais → cena "Comenta A, B ou C antes da resposta" com contagem 3-2-1 → revelação → por quê → curte → conclusão → segue. Objetivo: comentário (a pessoa responde antes de ver). Use quando o tema tem um número que a maioria erra. Erradas plausíveis, a certa contraintuitiva.
+2. **Contador** (`contador`; piloto `posts/_piloto-contador/`): o valor cresce ou derrete na tela mês a mês enquanto o narrador fala. Gancho "R$ X viram quanto em N meses?" sem a resposta. Dívida, juros, inflação, taxas. Toda conta feita em código e com a premissa dita (taxa, prazo, "sem IOF").
+3. **Mini-história** (piloto `posts/_piloto-historia/`): o Steady vive o erro (comemora → planeja → descobre → a verdade) e a lição vem no fim. Só poses existentes. Bom para mitos de comportamento.
+4. **Meu amigo disse** (`mensagens`; piloto `posts/_piloto-mensagens/`): começa com a mensagem de um amigo repetindo a crença errada ("Paguei só o mínimo, tá tudo certo") e o Steady responde e explica. O narrador lê a mensagem ("Meu amigo mandou: …").
+5. **Notícia explicada** (avulso, não diário): quando sair algo que mexe no bolso (Copom, regra nova do Pix ou do cartão, golpe circulando), um Steady narrado de 30 s com "o que muda pra você".
+
+Regras que continuam: pedido de comentário só 1 vez (no Quiz, a contagem É o pedido; não repita no fim), gancho em reais e em laço aberto, golpe no máximo 1x por semana, cena "curte" no meio, final "Segue a Steady Money pra aprender mais.".
+
 ## Como trabalhar na rotina diária
 Quando a rotina diária te chamar, você recebe a pasta do dia (`posts/AAAA-MM-DD-slug/`) com o `spec.json` (e o `steady.json`, no dia do Steady). Faça:
 1. Leia o tema e o conteúdo dos 6 slides. No vídeo de slides, monte primeiro o fio lógico da explicação (seção "Vídeo de slides EXPLICATIVO") e só depois o gancho. Leia o `TIKTOK-APRENDIZADOS.md` (o que já funcionou e o que não funcionou).
