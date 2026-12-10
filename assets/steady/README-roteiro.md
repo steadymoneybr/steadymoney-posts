@@ -20,7 +20,7 @@ Gerador: `python3 tools/steady.py posts/AAAA-MM-DD-slug/steady.json posts/AAAA-M
 ## Banco (assets/steady, fundo verde)
 Poses: P01 frente, P03 pensativo, P04 confuso (coçando a cabeça), P05 assustado, P07 comemorando (pulando),
 P08 apontando pra direita, P09 ideia (dedo pra cima), P10 joinha (piscando), P11 braços cruzados (suave),
-P12 lendo papel, P13 carteira vazia, P14 celular (surpreso), P16 placa em branco, P18 relaxado na poltrona, P19 recibo comprido, P20 triste (ombros caídos), P21 bravo (punhos fechados, fumacinha), P22 correndo pra direita (sem linhas de movimento; original com linhas em P22-v1.png), P23 apontando pra esquerda (par do P08 nos confrontos), P24 detetive com lupa (lente sem verde; original em P24-v1.png), P25 escudo azul (proteção), P26 bola de ferro presa no pé (dívida).
+P12 lendo papel, P13 carteira vazia, P14 celular (surpreso), P16 placa em branco, P18 relaxado na poltrona, P19 recibo comprido, P20 triste (ombros caídos), P21 bravo (punhos fechados, fumacinha), P22 correndo pra direita (sem linhas de movimento; original com linhas em P22-v1.png), P23 apontando pra esquerda (par do P08 nos confrontos), P24 detetive com lupa (lente sem verde; original em P24-v1.png), P25 escudo azul (proteção), P26 bola de ferro presa no pé (dívida), P27 regando planta de moedas (investir, juros compostos).
 Objetos: O01 moeda, O02 pilha de moedas, O03 nota, O06 cofrinho, O07/O08/O09 envelopes (casa/cadeado/estrela),
 O11 sacola de compras, O12 calendário, O13 cartão de crédito.
 
