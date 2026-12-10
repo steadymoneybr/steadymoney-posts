@@ -32,7 +32,8 @@ CHAR_H = 1000; FLOOR = 1430; TR = 0.2
 
 # Superfícies onde dá pra escrever (coordenadas na imagem original 1024x1024).
 # ang = inclinação em graus (positivo = sentido horário); o texto gira junto e fica centrado.
-SURFACES = {'P16.png': dict(ang=3.6, cx=381, cy=494, maxw=250, maxh=180)}
+SURFACES = {'P16.png': dict(ang=3.6, cx=381, cy=494, maxw=250, maxh=180),
+            'P35.png': dict(ang=0, cx=511, cy=200, maxw=420, maxh=170)}
 
 
 def font(size, var=b'Bold'):
