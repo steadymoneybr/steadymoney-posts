@@ -1,0 +1,72 @@
+{
+ "formato": "curiosidade",
+ "tag": "Curiosidade · Vasco",
+ "vtag": "Resposta Histórica",
+ "kicker": "O clube que disse não",
+ "hook": "Mandaram cortar<br>12 jogadores.",
+ "lead": "Em 1924, a liga dos clubes da elite do Rio só aceitava o Vasco se ele tirasse 12 jogadores, quase todos negros e operários. O Vasco recusou.",
+ "date": "09.12.2026",
+ "source": "Goal / Trivela / NetVasco / Lance / IstoÉ",
+ "slides": [
+  {
+   "tag": "1 de 4 · O título",
+   "big": "1923",
+   "title": "Vasco campeão carioca",
+   "text": "No 1º ano na elite do Rio, um time de negros e operários (taxista, pintor, mecânico) ganhou o título. Fechou com 3x2 no São Cristóvão, em 12/08."
+  },
+  {
+   "tag": "2 de 4 · A exigência",
+   "big": "12",
+   "title": "jogadores para excluir",
+   "text": "Em 1924, os clubes da elite criaram a AMEA. O Vasco só entrava se cortasse 12 atletas, 7 do time principal e 5 do segundo quadro, com a desculpa de \"padrões morais\"."
+  },
+  {
+   "tag": "3 de 4 · A resposta",
+   "big": "7 ABR",
+   "title": "de 1924: o Vasco disse não",
+   "text": "O presidente José Augusto Prestes assinou um ofício recusando cortar os jogadores e desistindo da AMEA. A carta ficou conhecida como Resposta Histórica."
+  },
+  {
+   "tag": "4 de 4 · A casa",
+   "big": "1927",
+   "title": "São Januário inaugurado",
+   "text": "O Vasco foi campeão de novo em 1924, na outra liga, e ergueu com dinheiro de sócios e torcedores o maior estádio do Brasil na época."
+  }
+ ],
+ "cta": "Qual atitude de clube você acha mais marcante na história?",
+ "beats": [
+  {
+   "big": "CORTA 12<br>JOGADORES",
+   "small": "foi o que pediram ao Vasco em 1924"
+  },
+  {
+   "big": "1923",
+   "small": "um time de negros e operários campeão"
+  },
+  {
+   "big": "AMEA",
+   "small": "a liga nova dos clubes da elite"
+  },
+  {
+   "big": "\"PADRÕES<br>MORAIS\"",
+   "small": "a desculpa pra excluir os 12"
+  },
+  {
+   "big": "O VASCO<br>DISSE NÃO",
+   "small": "Resposta Histórica, 07/04/1924"
+  },
+  {
+   "big": "CAMPEÃO<br>DE NOVO",
+   "small": "em 1924, na outra liga"
+  },
+  {
+   "big": "SÃO<br>JANUÁRIO",
+   "small": "1927, erguido pela torcida"
+  },
+  {
+   "big": "VOCÊ<br>SABIA?",
+   "small": "Comenta e segue a G5"
+  }
+ ],
+ "theme": "escuro"
+}
