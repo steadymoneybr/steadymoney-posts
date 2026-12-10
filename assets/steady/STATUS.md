@@ -45,3 +45,8 @@ P16 placa: a placa está inclinada ~3,6° no sentido horário. Centro real (381,
 
 ## Ativado (06/11/2026)
 O Vini aprovou o vídeo de teste. Intercalação ATIVA no CLAUDE.md. Próximo passo: narração com ElevenLabs (Starter) quando ele mandar a chave e liberar api.elevenlabs.io.
+
+## Poses novas P20–P37 (10/12/2026)
+O Vini gerou no Gemini as 18 poses do PROMPTS-NOVOS.md; todas recortadas, conferidas e listadas no README-roteiro.md.
+Ajustes: P22 e P30 sem os tracinhos de movimento (falhavam no recorte; originais em -v1), P24 lente sem verde (original P24-v1), P33 pontas da corda esmaecidas (original P33-v1). P35 aceita `placa` (SURFACES no steady.py).
+Prompts atualizados para não usar verde nos desenhos. Próximo: objetos O14–O31.
