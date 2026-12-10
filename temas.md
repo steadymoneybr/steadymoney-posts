@@ -54,7 +54,7 @@ Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `m
 | 46 | Golpe do airdrop e da cripto que "só sobe" | Criptomoedas | golpe | pendente |
 | 47 | Ação x FII: dono de empresa ou de imóvel | Fundos Imobiliários | confronto | pendente |
 | 48 | Ação que caiu muito está barata? | Como Comprar uma Ação na B3 | mito | publicado 2026-12-08 |
-| 49 | Golpe do boleto falso | Finanças Básico | golpe | pendente |
+| 49 | Golpe do boleto falso | Finanças Básico | golpe | publicado 2026-12-10 |
 | 50 | CET x taxa de juros: o custo total do empréstimo | Finanças Compacto | confronto | pendente |
 | 51 | Previdência só serve pra aposentadoria? | Previdência Privada | mito | pendente |
 | 52 | Golpe do falso influenciador de investimentos | Multiplicar Dinheiro com Risco Baixo | golpe | pendente |

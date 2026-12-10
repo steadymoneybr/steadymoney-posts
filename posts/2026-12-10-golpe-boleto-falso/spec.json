@@ -1,0 +1,136 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Esse boleto<br>é de verdade?",
+   "sub": "Ele pode estar igualzinho<br>e mandar seu dinheiro pro golpista.",
+   "category": "golpe"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Golpe",
+   "big": "O golpe",
+   "sub": "Como o boleto falso funciona",
+   "bullets": [
+    "O golpista copia um boleto de verdade",
+    "Troca só o código de barras pelo dele",
+    "A logo, o valor e a data ficam iguais",
+    "Você paga e o dinheiro vai pra conta dele"
+   ],
+   "quote": "Parece igual.<br>Mas o código é outro."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Golpe",
+   "big": "Onde chega",
+   "sub": "Os caminhos mais comuns",
+   "bullets": [
+    "E-mail ou WhatsApp oferecendo a 2ª via",
+    "Site falso que aparece na busca",
+    "Vírus no computador que troca o código",
+    "Carta falsa entregue na sua casa"
+   ],
+   "quote": "Boleto que chega sozinho<br>merece desconfiança."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Golpe",
+   "big": "R$ 800",
+   "sub": "Exemplo na prática",
+   "bullets": [
+    "Chega a 2ª via do condomínio: R$ 800",
+    "A logo, o nome e o valor: tudo igual",
+    "Você paga, mas a conta segue em aberto",
+    "Os R$ 800 foram pro golpista"
+   ],
+   "quote": "Paga duas vezes<br>quem paga o boleto errado."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Golpe",
+   "big": "Confira",
+   "sub": "Antes de confirmar o pagamento",
+   "bullets": [
+    "O beneficiário no app é mesmo a empresa?",
+    "Os 3 primeiros números = banco do boleto?",
+    "O valor no fim do código é o certo?",
+    "Na dúvida, pegue a 2ª via no site oficial"
+   ],
+   "quote": "Quem confere o nome<br>não paga golpista."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Golpe",
+   "big": "Proteja-se",
+   "sub": "Hábitos que evitam o golpe",
+   "bullets": [
+    "Ative o DDA no app do seu banco",
+    "Ele lista os boletos emitidos no seu CPF",
+    "Boleto fora da lista? Desconfie",
+    "Caiu? Avise o banco e faça B.O. na hora"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>você confere o nome<br>antes de pagar?<br>Sim ou não?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Confira o nome do beneficiário",
+   "Início do código = banco",
+   "Ative o DDA no app do banco"
+  ]
+ },
+ "tiktok": {
+  "gancho": {
+   "kicker": "Alerta de golpe",
+   "l1": "Pagou R$ 800 e ainda deve?",
+   "l2": "Só 1 detalhe mudou.",
+   "l2_at": 1.2
+  },
+  "ritmo": 1.0,
+  "narracao": [
+   "Pagou oitocentos reais e ainda deve? Só um detalhe mudou.",
+   [
+    "Como funciona?",
+    "O golpista copia um boleto de verdade.",
+    "E troca só o código de barras.",
+    "Valor e vencimento ficam iguais.",
+    "Você paga, e o dinheiro é dele.",
+    "Parece igual. O código é outro."
+   ],
+   [
+    "E onde ele aparece?",
+    "No e-mail ou WhatsApp, como segunda via.",
+    "Num site falso na busca.",
+    "Num vírus que troca o código.",
+    "Ou numa carta falsa em casa.",
+    "Chegou sozinho? Desconfie."
+   ],
+   [
+    "Na prática:",
+    "Chega a segunda via do condomínio: oitocentos reais.",
+    "Valor e data, tudo igual.",
+    "Você paga, e o condomínio segue em aberto.",
+    "O dinheiro foi pro golpista.",
+    "Você paga duas vezes."
+   ],
+   [
+    "Antes de pagar, confira:",
+    "O app mostra quem recebe, o beneficiário. É mesmo a empresa?",
+    "Os três primeiros números são do banco do boleto?",
+    "O valor no fim do código confere?",
+    "Na dúvida, segunda via só no site oficial.",
+    "Confira antes de pagar."
+   ],
+   [
+    "Pra se proteger:",
+    "Ative o DDA no app do banco.",
+    "Ele lista os boletos emitidos no seu CPF.",
+    "Boleto que não aparece lá? Desconfie.",
+    "Caiu? Avise o banco e registre ocorrência.",
+    "Você confere o nome antes de pagar? Sim ou não?"
+   ],
+   "Segue a Steady Money pra aprender mais."
+  ]
+ }
+}
