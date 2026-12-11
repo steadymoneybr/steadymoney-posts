@@ -22,6 +22,7 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 | 2026-12-06 | Brasil 1x0 Paraguai (31/08/1969, Maracanã, último jogo das Eliminatórias de 1970): 183.341 pagantes, maior público pagante da história do Maracanã; gol de Pelé garantiu a vaga no México; Saldanha 6 vitórias em 6, 23 gols feitos e 2 sofridos; Brasil x Uruguai 1950 teve 173.850 pagantes (total estimado ~200 mil) | RSSSF Brasil, Trivela, Goal, Lance, Jovem Pan |
 | 2026-12-08 | Chilavert, goleiro do hat-trick: Vélez 6x1 Ferro Carril Oeste (nov/1999, Campeonato Argentino), 3 pênaltis aos 45', 75' e 82', 1º goleiro com hat-trick no profissional (recorde Guinness de gols de goleiro num jogo); gol de falta de ~60 m do próprio campo no River em 1996 (encobriu Burgos); mais de 60 gols na carreira (62 a 67 conforme a fonte), 8 pelo Paraguai; Ceni recordista com 131 | Guinness, Planet Football, Cape Argus, Goal, FourFourTwo, Wikipedia, RSSSF |
 | 2026-12-09 | Resposta Histórica do Vasco: campeão carioca de 1923 no 1º ano na elite (3x2 São Cristóvão, 12/08/1923) com time de negros e operários; em 1924 a AMEA (clubes da elite) exigiu excluir 12 jogadores (7 do 1º quadro, 5 do 2º) por "padrões morais"; ofício nº 261 de 07/04/1924, assinado por José Augusto Prestes, recusou e desistiu da AMEA; Vasco campeão de 1924 na LMDT; São Januário inaugurado em 21/04/1927, pago por sócios e torcedores, maior estádio do Brasil na época | Goal, Trivela, NetVasco, Lance, IstoÉ |
+| 2026-12-10 | Renato Sá, carrasco das invencibilidades: Botafogo 52 jogos invicto de 21/09/1977 a 16/07/1978 (31V, 21E), maior do futebol brasileiro; caiu em 20/07/1978, Grêmio 3x0 no Maracanã, Brasileirão, Renato Sá 2 gols + 1 assistência; em 03/06/1979, já no Botafogo, fez o gol do 1x0 sobre o Flamengo (aos 9', Carioca, 139.098 no Maracanã), que vinha de 52 invicto | Lance, FogãoNET, NSC Total, Museu da Pelada, DataFogo, Flavilidades |
 
 ## Banco de ideias (confirmar os números antes de usar)
 - A Copa de 1950 não teve final (quadrangular) e o Maracanazo (já pronta em g5/exemplo-curiosidade/)
@@ -33,6 +34,6 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 - Clube com mais títulos brasileiros e a história das unificações de 2010
 - Regras que já existiram e sumiram (recuo já usado em 26/11/2026; gol de ouro em 27/11/2026)
 - Maior público da história de um jogo de futebol no Brasil (Fla-Flu de 1963 já usado em 18/11/2026; Brasil x Paraguai 1969 em 06/12/2026)
-- A maior sequência invicta da história de um clube brasileiro
+- A maior sequência invicta da história de um clube brasileiro (Botafogo 52 jogos/Renato Sá já usado em 10/12/2026)
 - Gol 1000 de Pelé já usado em 30/11/2026; do Romário em 05/12/2026
 - Goleiros artilheiros (Rogério Ceni já usado em 17/11/2026; Chilavert em 08/12/2026)
