@@ -1,0 +1,167 @@
+{
+ "titulo": "Juro nominal x juro real",
+ "destaques": [
+  "10",
+  "100",
+  "1.000",
+  "1.100",
+  "1.050",
+  "5",
+  "4,8",
+  "4",
+  "nominal",
+  "real",
+  "negativo",
+  "inflação",
+  "extrato",
+  "Curte",
+  "manda",
+  "Steady",
+  "Money",
+  "R$",
+  "10%",
+  "4,8%"
+ ],
+ "cenas": [
+  {
+   "dur": 3.0,
+   "pill": "QUAL A DIFERENÇA?",
+   "legenda": [
+    "Rendeu 10%:",
+    "R$ 1.000 viraram",
+    "R$ 1.100.",
+    "Ganhou R$ 100 mesmo?"
+   ],
+   "personagem": {
+    "img": "P04.png",
+    "x": 280,
+    "h": 880
+   },
+   "objetos": [
+    {
+     "img": "O24.png",
+     "x": 780,
+     "w": 360,
+     "texto": "R$ 1.100"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "interrogacao",
+     "x": 860,
+     "y": 520
+    }
+   ],
+   "narracao": "Mil reais renderam dez por cento e viraram mil e cem. Ganhou cem mesmo?"
+  },
+  {
+   "dur": 3.0,
+   "pill": "JURO NOMINAL",
+   "legenda": [
+    "Juro nominal:",
+    "os 10% que",
+    "o extrato mostra."
+   ],
+   "personagem": {
+    "img": "P12.png"
+   },
+   "narracao": "Esses dez por cento são o juro nominal, o do extrato."
+  },
+  {
+   "dur": 3.0,
+   "pill": "A INFLAÇÃO",
+   "legenda": [
+    "Inflação de 5%:",
+    "o que custava R$ 1.000",
+    "agora custa R$ 1.050."
+   ],
+   "personagem": {
+    "img": "P05.png",
+    "x": 280,
+    "h": 880,
+    "anim": "shake"
+   },
+   "objetos": [
+    {
+     "img": "O23.png",
+     "x": 780,
+     "w": 380
+    }
+   ],
+   "narracao": "Mas a inflação foi de cinco por cento. O que custava mil reais, agora custa mil e cinquenta."
+  },
+  {
+   "dur": 2.3,
+   "legenda": [
+    "Curte e manda",
+    "pra quem só",
+    "olha o extrato."
+   ],
+   "personagem": {
+    "img": "P07.png",
+    "anim": "jump"
+   },
+   "efeitos": [
+    {
+     "tipo": "coracoes"
+    }
+   ],
+   "narracao": "Curte e manda pra quem só olha o extrato."
+  },
+  {
+   "dur": 3.0,
+   "pill": "JURO REAL",
+   "legenda": [
+    "R$ 1.100 contra",
+    "R$ 1.050:",
+    "ganho real de 4,8%,",
+    "não 10%."
+   ],
+   "personagem": {
+    "img": "P28.png"
+   },
+   "narracao": "Mil e cem contra mil e cinquenta: ganho real de quatro vírgula oito por cento."
+  },
+  {
+   "dur": 3.0,
+   "pill": "JURO REAL NEGATIVO",
+   "legenda": [
+    "Rendeu 4% com",
+    "inflação de 5%?",
+    "Saldo sobe,",
+    "compra menos."
+   ],
+   "personagem": {
+    "img": "P36.png"
+   },
+   "narracao": "Rendeu quatro por cento com inflação de cinco? Seu dinheiro compra menos."
+  },
+  {
+   "dur": 3.0,
+   "pill": "NA PRÁTICA",
+   "legenda": [
+    "Desconte inflação,",
+    "imposto e taxas.",
+    "Você faz",
+    "essa conta?"
+   ],
+   "personagem": {
+    "img": "P09.png"
+   },
+   "narracao": "Desconte a inflação, o imposto e as taxas. Faz essa conta?"
+  },
+  {
+   "dur": 2.0,
+   "legenda": [
+    "Segue a",
+    "Steady Money",
+    "pra aprender",
+    "mais."
+   ],
+   "personagem": {
+    "img": "P10.png"
+   },
+   "narracao": "Segue a Steady Money pra aprender mais."
+  }
+ ]
+}

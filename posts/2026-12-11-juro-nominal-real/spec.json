@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Juro nominal<br>x<br>juro real",
+   "sub": "Rendeu 10%? Veja quanto você<br>ganhou de verdade.",
+   "category": "confronto"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Juros",
+   "big": "Nominal",
+   "sub": "O número que aparece no extrato",
+   "bullets": [
+    "É a taxa que a aplicação informa",
+    "Ex.: R$ 1.000 a 10% ao ano viram R$ 1.100",
+    "Ele mostra quanto o seu saldo cresceu",
+    "Mas não diz o que esse dinheiro compra"
+   ],
+   "quote": "Saldo maior não é<br>o mesmo que ganho real."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Juros",
+   "big": "Inflação",
+   "sub": "Os preços também sobem",
+   "bullets": [
+    "Inflação é a alta geral dos preços",
+    "No Brasil, a medida oficial é o IPCA",
+    "Com 5% no ano, o que custava R$ 1.000…",
+    "…passa a custar R$ 1.050"
+   ],
+   "quote": "A inflação come o seu<br>dinheiro em silêncio."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Juros",
+   "big": "Juro real",
+   "sub": "O ganho que sobra de verdade",
+   "bullets": [
+    "É o rendimento descontada a inflação",
+    "Você tem R$ 1.100 e a compra custa R$ 1.050",
+    "Seu poder de compra cresceu uns 4,8%, não 10%",
+    "Conta rápida: 10% menos 5% dá perto de 5%"
+   ],
+   "quote": "O que importa é quanto<br>o dinheiro compra."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Juros",
+   "big": "Negativo",
+   "sub": "O saldo sobe e você perde",
+   "bullets": [
+    "Rendeu 4% num ano de inflação de 5%?",
+    "O saldo cresceu, mas compra menos que antes",
+    "Isso é juro real negativo",
+    "Pode acontecer até com aplicação \"segura\""
+   ],
+   "quote": "Render menos que a inflação<br>é perder devagar."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Juros",
+   "big": "Na prática",
+   "sub": "Antes de comemorar o rendimento",
+   "bullets": [
+    "Compare o rendimento com a inflação do período",
+    "Desconte também o IR e as taxas",
+    "Taxa alta com inflação alta pode render pouco",
+    "O juro real mostra se seu poder de compra subiu"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>você compara o rendimento<br>com a inflação?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Nominal: o que o extrato mostra",
+   "A inflação come parte do ganho",
+   "Real: o que sobra de verdade"
+  ]
+ }
+}
