@@ -33,7 +33,8 @@ CHAR_H = 1000; FLOOR = 1430; TR = 0.2
 # Superfícies onde dá pra escrever (coordenadas na imagem original 1024x1024).
 # ang = inclinação em graus (positivo = sentido horário); o texto gira junto e fica centrado.
 SURFACES = {'P16.png': dict(ang=3.6, cx=381, cy=494, maxw=250, maxh=180),
-            'P35.png': dict(ang=0, cx=511, cy=200, maxw=420, maxh=170)}
+            'P35.png': dict(ang=0, cx=511, cy=200, maxw=420, maxh=170),
+            'O24.png': dict(ang=0, cx=515, cy=335, maxw=260, maxh=80)}
 
 
 def font(size, var=b'Bold'):
@@ -382,7 +383,7 @@ def draw_scene(c, sc, t):
         k = back((t - o.get('delay', 0)) / 0.4)
         p = o.get('pulse'); pulse = 1 + 0.08 * max(0, 1 - abs(t - p) / 0.3) if p is not None else 1
         if k > 0.02:
-            img = sized(o['img'], w=o.get('w', 260))
+            img = sized(o['img'], w=o.get('w', 260), text=o.get('texto') if o['img'] in SURFACES else None)
             place(c, img, o['x'], o.get('y', FLOOR), floor=o.get('chao', True), scale=max(0.05, k) * pulse)
             if o.get('brilho') and p is not None and t > p - 0.2:
                 sparkle(c, o['x'], o.get('y', FLOOR) - img.height * 0.47, t - p + 0.2)
