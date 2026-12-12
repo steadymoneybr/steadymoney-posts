@@ -1,0 +1,125 @@
+{
+ "comp": "Bundesliga · 13ª rodada",
+ "date": "11.12.2026",
+ "source": "ESPN / Sofascore / dpa",
+ "home": "Hamburgo",
+ "away": "Schalke 04",
+ "hs": 1,
+ "as": 3,
+ "scorers": {
+  "home": [
+   "Bornauw 83'"
+  ],
+  "away": [
+   "Karaman 10'",
+   "Sylla 11'",
+   "Hwang 45+4'"
+  ]
+ },
+ "kicker": "Pior ataque da Bundesliga",
+ "hook": "6 gols em 12 jogos.<br>3 em 45 minutos.",
+ "lead": "O Schalke chegou com o pior ataque da liga e, em 45 minutos, fez metade do que tinha feito em 12 rodadas.",
+ "slides": [
+  {
+   "type": "bars",
+   "tag": "1 de 4 · O jogo",
+   "title": "O HSV teve<br>a bola",
+   "rows": [
+    [
+     "Posse",
+     65,
+     35,
+     "%"
+    ],
+    [
+     "Finalizações",
+     15,
+     8
+    ],
+    [
+     "Chutes no gol",
+     7,
+     3
+    ],
+    [
+     "Escanteios",
+     7,
+     1
+    ]
+   ],
+   "note": "O Hamburgo dominou os números. Mas o placar já estava 3 a 0 para o Schalke no intervalo."
+  },
+  {
+   "type": "big",
+   "tag": "2 de 4 · O ataque",
+   "kicker": "Metade da temporada em um tempo",
+   "a": "3",
+   "la": "Gols no 1º tempo de hoje",
+   "b": "6",
+   "lb": "Gols nas 12 rodadas antes",
+   "winner": "a",
+   "note": "Karaman abriu aos 10' e Sylla ampliou aos 11'. Hwang fez o 3º nos acréscimos do 1º tempo."
+  },
+  {
+   "type": "big",
+   "tag": "3 de 4 · O goleiro",
+   "kicker": "Karius fechou o gol",
+   "a": "6",
+   "la": "Defesas de Karius",
+   "b": "7",
+   "lb": "Chutes do HSV no gol",
+   "winner": "a",
+   "note": "Dos 7 chutes certos do Hamburgo, só 1 entrou: a cabeçada de Bornauw aos 83', após escanteio."
+  },
+  {
+   "type": "big",
+   "tag": "4 de 4 · A tabela",
+   "kicker": "Fim da seca",
+   "a": "10",
+   "la": "Jogos sem vencer antes de hoje",
+   "b": "3",
+   "lb": "Pontos atrás da zona segura",
+   "winner": "a",
+   "note": "O Schalke não vencia havia 10 jogos, contando todas as competições. Com 10 pontos, segue em 16º."
+  }
+ ],
+ "cta": "O Schalke escapa do rebaixamento?",
+ "hook_static": true,
+ "vtag": "Bundesliga",
+ "vfoot": "Análise",
+ "beats": [
+  {
+   "big": "6 GOLS",
+   "small": "em 12 jogos: o pior ataque da liga"
+  },
+  {
+   "big": "3 GOLS",
+   "small": "em 45 minutos contra o Hamburgo"
+  },
+  {
+   "big": "10' E 11'",
+   "small": "Karaman e Sylla em 2 minutos"
+  },
+  {
+   "big": "65%",
+   "small": "de posse pro HSV. Não adiantou"
+  },
+  {
+   "big": "6 DEFESAS",
+   "small": "de Karius no gol do Schalke"
+  },
+  {
+   "big": "1 x 3",
+   "small": "e o fim de 10 jogos sem vencer"
+  },
+  {
+   "big": "16º",
+   "small": "Schalke a 3 pontos da zona segura"
+  },
+  {
+   "big": "E AÍ?",
+   "small": "O Schalke escapa do rebaixamento?"
+  }
+ ],
+ "theme": "laranja"
+}
