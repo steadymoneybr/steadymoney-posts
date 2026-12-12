@@ -1,0 +1,136 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Pagar o mínimo<br>resolve?",
+   "sub": "Parece um alívio no mês.<br>Mas a dívida quase não diminui.",
+   "category": "mito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Cartão de crédito",
+   "big": "O mínimo",
+   "sub": "O que acontece quando você paga",
+   "bullets": [
+    "O mínimo é só uma parte da fatura",
+    "O resto não some: vira dívida",
+    "Essa dívida entra no rotativo do cartão",
+    "E o rotativo cobra juros altíssimos"
+   ],
+   "quote": "Pagar o mínimo<br>não é pagar a fatura."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Cartão de crédito",
+   "big": "+400%",
+   "sub": "Os juros do rotativo",
+   "bullets": [
+    "A média passa de 400% ao ano",
+    "É um dos juros mais caros do país",
+    "Os juros correm sobre o que ficou devendo",
+    "E ainda tem IOF por cima"
+   ],
+   "quote": "Mês a mês, vira juro<br>em cima de juro."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Cartão de crédito",
+   "big": "R$ 1.000",
+   "sub": "Exemplo na prática",
+   "bullets": [
+    "Fatura de R$ 1.000, você paga R$ 150",
+    "Sobram R$ 850 no rotativo",
+    "A 15% ao mês, sem IOF, viram R$ 977",
+    "São R$ 127 de juros em um só mês"
+   ],
+   "quote": "Pagou R$ 150,<br>mas a dívida caiu só R$ 23."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Cartão de crédito",
+   "big": "A regra",
+   "sub": "O que a lei diz sobre o rotativo",
+   "bullets": [
+    "O rotativo só vale até a próxima fatura",
+    "Depois, o banco oferece parcelar o saldo",
+    "Juros e encargos têm teto de 100%",
+    "Ou seja: a dívida ainda pode dobrar"
+   ],
+   "quote": "O teto existe,<br>mas é o dobro da dívida."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Cartão de crédito",
+   "big": "A saída",
+   "sub": "O que fazer no lugar",
+   "bullets": [
+    "Pague a fatura inteira sempre que der",
+    "Não deu? Compare o custo de parcelar",
+    "Pare de usar o cartão até quitar",
+    "Anote os gastos pra fatura caber no mês"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>você já pagou<br>só o mínimo?<br>Sim ou não?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "O mínimo não quita a fatura",
+   "Rotativo passa de 400% ao ano",
+   "Pague o total sempre que der"
+  ]
+ },
+ "tiktok": {
+  "gancho": {
+   "kicker": "Mito ou verdade?",
+   "l1": "Pagou só o mínimo?",
+   "l2": "A dívida caiu quanto?",
+   "l2_at": 1.2
+  },
+  "ritmo": 1.0,
+  "narracao": [
+   "Pagou só o mínimo da fatura? A dívida caiu quanto?",
+   [
+    "O que é o mínimo?",
+    "É só uma parte da fatura.",
+    "O resto vira dívida.",
+    "Ela vira um empréstimo automático: o rotativo.",
+    "E o rotativo cobra juros altíssimos.",
+    "Pagar o mínimo não é pagar a fatura."
+   ],
+   [
+    "E quanto custa?",
+    "Em média, o rotativo passa de quatrocentos por cento ao ano.",
+    "Está entre os juros mais caros do país.",
+    "Os juros correm sobre o que ficou devendo.",
+    "E ainda tem IOF por cima.",
+    "Mês a mês, vira juro sobre juro."
+   ],
+   [
+    "Na prática:",
+    "Fatura de mil, você paga cento e cinquenta.",
+    "Sobram oitocentos e cinquenta no rotativo.",
+    "Com quinze por cento ao mês, perto dessa média, e sem IOF, viram novecentos e setenta e sete.",
+    "São cento e vinte e sete de juros.",
+    "A dívida caiu só vinte e três."
+   ],
+   [
+    "E a lei?",
+    "O rotativo só vale até a próxima fatura.",
+    "Depois, o banco oferece parcelar o saldo.",
+    "Juros e encargos não podem passar do valor da dívida.",
+    "Mil reais de dívida viram até dois mil.",
+    "O teto existe, mas é o dobro."
+   ],
+   [
+    "O que fazer?",
+    "Pague a fatura inteira.",
+    "Não deu? Compare o custo de parcelar.",
+    "Pare de usar o cartão até quitar.",
+    "Anote os gastos do mês.",
+    "Já pagou só o mínimo? Sim ou não?"
+   ],
+   "Educação financeira sem enrolação. Segue a gente."
+  ]
+ }
+}

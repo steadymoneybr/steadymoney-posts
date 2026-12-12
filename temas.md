@@ -41,7 +41,7 @@ Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `m
 | 33 | Poupança é o investimento mais seguro? | Renda Fixa | mito | publicado 2026-11-29 |
 | 34 | Golpe do comprovante de Pix falso | Finanças Básico | golpe | publicado 2026-11-30 |
 | 35 | Cartão de crédito x débito: qual pesa mais no orçamento | Finanças Compacto | confronto | publicado 2026-12-01 |
-| 36 | Pagar o mínimo da fatura resolve? | Finanças Básico | mito | pendente |
+| 36 | Pagar o mínimo da fatura resolve? | Finanças Básico | mito | publicado 2026-12-12 |
 | 37 | Golpe dos "valores a receber" falsos | Finanças Básico | golpe | publicado 2026-12-02 |
 | 38 | Tesouro Selic x Tesouro Prefixado | Renda Fixa | confronto | publicado 2026-12-04 |
 | 39 | Consórcio é investimento? | Finanças Intermediário | mito | publicado 2026-12-03 |
