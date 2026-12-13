@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "category": "confronto",
+   "title": "Juros<br>x<br>CET",
+   "sub": "A taxa anunciada não é tudo.<br>Veja o custo total do empréstimo."
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Empréstimo",
+   "big": "Juros",
+   "sub": "O preço do dinheiro",
+   "bullets": [
+    "É o que o banco cobra pelo dinheiro",
+    "Vem anunciada em % ao mês",
+    "Ex.: 3% ao mês em 12 parcelas",
+    "Mas não é tudo o que você paga"
+   ],
+   "quote": "A taxa é só uma parte<br>da conta."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Empréstimo",
+   "big": "CET",
+   "sub": "Custo efetivo total",
+   "bullets": [
+    "Soma juros, IOF, seguros e tarifas",
+    "O banco é obrigado a informar",
+    "Vem em % ao mês e ao ano",
+    "É o custo real do contrato"
+   ],
+   "quote": "O CET é o preço<br>de verdade."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Empréstimo",
+   "big": "R$ 10 mil",
+   "sub": "Exemplo em 12x a 3% ao mês",
+   "bullets": [
+    "Só os juros: R$ 12.055 no total",
+    "IOF de ~R$ 219 e seguro de R$ 400",
+    "Com tudo: R$ 12.802 no total",
+    "São R$ 747 a mais: CET ~4% ao mês"
+   ],
+   "quote": "Juros de 3%,<br>custo real de 4%."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Empréstimo",
+   "big": "A regra",
+   "sub": "Compare CET com CET",
+   "bullets": [
+    "Oferta A: 2,8% de juros + seguro",
+    "Oferta B: 3% de juros, sem seguro",
+    "CET: A dá 4,0% e B dá 3,4%",
+    "A taxa menor saiu mais cara"
+   ],
+   "quote": "Mesmo valor, mesmo prazo,<br>CET com CET."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Empréstimo",
+   "big": "Atenção",
+   "sub": "Antes de assinar",
+   "bullets": [
+    "Peça o CET por escrito",
+    "O seguro costuma ser opcional",
+    "Peça a simulação sem ele",
+    "Compare no mesmo valor e prazo"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>você olha a taxa<br>ou o CET?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Juros não são o custo total",
+   "CET soma juros, IOF e seguros",
+   "Compare sempre CET com CET"
+  ]
+ }
+}

@@ -372,7 +372,15 @@ def blocos(ws, maxc=17, maxw=3):
         cur.append((i, (w, h)))
         if w[-1] in '.,!?;:': out.append(cur); cur = []
     if cur: out.append(cur)
-    return out
+    # palavra sozinha no fim da frase ("CENTO.", "QUATRO?") junta com o trecho anterior (até 4 palavras / ~22 letras)
+    res = []
+    for b in out:
+        if res and len(b) == 1 and b[0][1][0][-1] in '.,!?;:' and res[-1][-1][1][0][-1] not in '.,!?;:' \
+                and len(res[-1]) < 4 and sum(len(x[1][0]) + 1 for x in res[-1]) + len(b[0][1][0]) <= 22:
+            res[-1] = res[-1] + b
+        else:
+            res.append(b)
+    return res
 
 
 _capc = {}

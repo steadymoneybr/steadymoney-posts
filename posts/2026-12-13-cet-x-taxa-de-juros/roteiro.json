@@ -1,0 +1,420 @@
+{
+ "titulo": "Juros de 3% ou CET de 4%?",
+ "category": "confronto",
+ "tag": "Educação Financeira",
+ "cenas": [
+  {
+   "fala": "Pegou dez mil a *três* por cento ao mês. Paga três ou *quatro*?",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Quanto você paga?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Juros",
+       "valor": "3%",
+       "nota": "ao mês",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "CET",
+       "valor": "4%",
+       "nota": "ao mês",
+       "cor": "vermelho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Parece três. Mas os juros não são o *custo todo*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Quanto você paga?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Juros",
+       "valor": "3%",
+       "nota": "ao mês",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "CET",
+       "valor": "4%",
+       "nota": "ao mês",
+       "cor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Pegadinha",
+     "y": 1010,
+     "em": 5
+    }
+   ]
+  },
+  {
+   "fala": "*CET* é o *custo efetivo total* do empréstimo.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Taxa x CET"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Taxa",
+       "valor": "JUROS",
+       "nota": "preço do dinheiro",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "CET",
+       "valor": "TUDO",
+       "nota": "custo efetivo total",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Ele soma os juros, o *IOF*, os seguros e as *tarifas*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "O que entra no CET"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Juros",
+       "cor": "verde",
+       "em": 3
+      },
+      {
+       "texto": "IOF (imposto)",
+       "cor": "verde",
+       "em": 5
+      },
+      {
+       "texto": "Seguros",
+       "cor": "verde",
+       "em": 7
+      },
+      {
+       "texto": "Tarifas",
+       "cor": "verde",
+       "em": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Em doze parcelas, o *IOF* dá duzentos e dezenove. E o *seguro*, quatrocentos reais.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 10 mil em 12x"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "IOF",
+       "valor": "R$ 219",
+       "nota": "imposto",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Seguro",
+       "valor": "R$ 400",
+       "nota": "embutido",
+       "cor": "vermelho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Só juros: doze mil e cinquenta e cinco. *Com tudo*: doze mil, oitocentos e dois.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Total que você devolve"
+    },
+    {
+     "tipo": "barras",
+     "max": 13000,
+     "altura": 420,
+     "y": 1110,
+     "itens": [
+      {
+       "rotulo": "Só juros",
+       "valor": 12055,
+       "texto": "R$ 12.055",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Com tudo",
+       "valor": 12802,
+       "texto": "R$ 12.802",
+       "cor": "vermelho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "São setecentos e quarenta e sete reais *a mais*. CET de cerca de *quatro* por cento.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Total que você devolve"
+    },
+    {
+     "tipo": "barras",
+     "max": 13000,
+     "altura": 420,
+     "y": 1110,
+     "itens": [
+      {
+       "rotulo": "Só juros",
+       "valor": 12055,
+       "texto": "R$ 12.055",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Com tudo",
+       "valor": 12802,
+       "texto": "R$ 12.802",
+       "cor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "+ R$ 747",
+     "cor": "vermelho",
+     "x": 780,
+     "y": 520,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "Mesmos dez mil em doze vezes: a A cobra *dois* vírgula oito e a B cobra *três*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Qual sai mais barata?"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Oferta A",
+       "valor": "2,8%",
+       "nota": "juros ao mês",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Oferta B",
+       "valor": "3%",
+       "nota": "juros ao mês",
+       "cor": "navy"
+      }
+     ],
+     "em": 5
+    }
+   ]
+  },
+  {
+   "fala": "Só que a A tem *seguro* de quinhentos reais.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Qual sai mais barata?"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Oferta A",
+       "valor": "2,8%",
+       "nota": "juros ao mês",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Oferta B",
+       "valor": "3%",
+       "nota": "juros ao mês",
+       "cor": "navy"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "+ seguro R$ 500",
+     "cor": "vermelho",
+     "x": 300,
+     "y": 1010,
+     "em": 4
+    }
+   ]
+  },
+  {
+   "fala": "No CET, a A dá *quatro* e a B, *três* vírgula quatro.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Qual sai mais barata?"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Oferta A",
+       "valor": "4%",
+       "nota": "CET ao mês",
+       "cor": "navy",
+       "cor_valor": "vermelho"
+      },
+      {
+       "rotulo": "Oferta B",
+       "valor": "3,4%",
+       "nota": "CET ao mês",
+       "cor": "verde",
+       "cor_valor": "verde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A taxa menor saiu *mais cara*. Compare *CET com CET*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A regra"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Oferta A",
+       "valor": "4%",
+       "nota": "CET ao mês",
+       "cor": "navy",
+       "cor_valor": "vermelho"
+      },
+      {
+       "rotulo": "Oferta B",
+       "valor": "3,4%",
+       "nota": "CET ao mês",
+       "cor": "verde",
+       "cor_valor": "verde"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "CET com CET",
+     "cor": "verde",
+     "y": 1010,
+     "em": 7
+    }
+   ]
+  },
+  {
+   "fala": "Mas atenção: esse seguro costuma ser *opcional*. Peça a simulação *sem ele*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Antes de assinar",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P31",
+     "altura": 600,
+     "base": 1160,
+     "x": 360
+    },
+    {
+     "tipo": "selo",
+     "texto": "Opcional",
+     "x": 790,
+     "y": 700,
+     "em": 6
+    }
+   ]
+  },
+  {
+   "fala": "Comenta aí: você olha a *TAXA* ou o *CET*?",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Quanto você paga?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Juros",
+       "valor": "3%",
+       "nota": "ao mês",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "CET",
+       "valor": "4%",
+       "nota": "ao mês",
+       "cor": "vermelho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money pra aprender mais.",
+   "visual": [
+    {
+     "tipo": "marca",
+     "y": 560
+    },
+    {
+     "tipo": "steady",
+     "pose": "P10",
+     "altura": 330,
+     "base": 1180
+    }
+   ]
+  }
+ ]
+}
