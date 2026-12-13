@@ -23,6 +23,10 @@ python3 tools/capa_inicio.py posts/AAAA-MM-DD-slug/capa-video.jpg posts/AAAA-MM-
 - `capa-video.jpg` = o gancho montado (faixa + cartões da 1ª cena) com a etiqueta da categoria e "STEADY MONEY", dentro da zona segura do TikTok. É a capa do Reel e do TikTok (`videoThumbnailUrl`) e vai como 1º quadro via `capa_inicio.py`.
 - Piloto de referência: `posts/_piloto-explicativo/` (CDB 100% x LCI 90%).
 
+## Movimento (Vini, 13/12/2026: "não pode parecer imagem atrás de imagem")
+O `explicativo.py` já deixa o vídeo contínuo, sem nada para configurar: câmera sempre andando (zoom e deriva lentos) com um "soco" de zoom em cada cena nova, fundo com pontinhos descendo, todo elemento "respirando" (flutua de leve; o Steady balança; o selo pulsa), entradas com movimento (faixa cai do topo, Steady entra pelo lado, carimbo bate, lista desliza da esquerda, gráficos sobem e crescem) e saída animada de tudo que não continua na cena seguinte.
+O que depende do roteiro: **nunca deixe a tela parada esperando a fala**. Toda cena tem pelo menos uma coisa nova entrando (use `em` para escalonar 2 ou 3 entradas na mesma cena) e nenhuma cena fica só com a faixa. Cena com mais de ~4 s sem nada novo → divida em duas.
+
 ## Roteiro (`roteiro.json`)
 
 ```json

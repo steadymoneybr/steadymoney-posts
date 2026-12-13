@@ -41,6 +41,7 @@ Abra o `roteiro.json`, a `capa-video.jpg`, todos os `video-check*.jpg` e alguns 
 - **Contas:** refaça TODAS as contas do vídeo e da legenda em python, com as premissas ditas (taxa, prazo, IR). Diferença de mais de R$ 1 → AJUSTAR (alta). Premissa não dita → AJUSTAR.
 - **Sincronia:** cada elemento entra junto com a palavra que fala dele (campo `em`). A legenda na tela mostra 2 a 4 palavras por vez, sem palavra cortada, com 1 ou 2 palavras-chave em dourado.
 - **Visual:** nada sobreposto ou cortado; nada importante entre y≈1220 e 1400 (onde fica a legenda) nem abaixo de 1500 (interface do TikTok); toda cena tem faixa; números dos cartões e barras legíveis.
+- **Movimento:** abra 4 quadros seguidos de uma mesma cena (ex.: -ss 10, 10.5, 11, 11.5): eles têm que ser diferentes (câmera, elementos entrando). Cena que fica só com a faixa, ou mais de ~4 s sem nada novo entrando → AJUSTAR (média).
 - **Duração:** 40 a 60 s (`ffprobe`), com áudio. Fala com mais de ~18 palavras numa cena → AJUSTAR (média).
 
 ### 5. Técnico

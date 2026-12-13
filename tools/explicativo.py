@@ -423,59 +423,141 @@ def preparar(rot, pasta):
     return cenas, voz
 
 
+ENT, SAI = 0.45, 0.30     # entrada e saída dos elementos (s)
+
+
 def montar(cenas):
-    """Cria os objetos de cada cena e descobre quais já estavam na cena anterior (não animam de novo)."""
+    """Cria os objetos de cada cena, marca o que continua da cena anterior (não anima de novo)
+    e o que sai antes da próxima cena (anima a saída)."""
     ant = set()
-    for k in cenas:
+    for i, k in enumerate(cenas):
+        prox = {key(e) for e in cenas[i + 1]['c'].get('visual', [])} if i + 1 < len(cenas) else set()
         els = []
-        for e in k['c'].get('visual', []):
-            o = TIPOS[e['tipo']](e); em = e.get('em', 0)
-            o.t0 = 0 if key(e) in ant else (k['ts'][min(em, len(k['ts']) - 1)] if isinstance(em, int) else float(em))
-            o.novo = key(e) not in ant
+        for j, e in enumerate(k['c'].get('visual', [])):
+            o = TIPOS[e['tipo']](e); em = e.get('em', 0); kk = key(e)
+            o.novo = kk not in ant; o.sai = kk not in prox and i + 1 < len(cenas); o.fase = (hash(kk) % 100) / 100
+            o.t0 = 0 if not o.novo else (k['ts'][min(em, len(k['ts']) - 1)] if isinstance(em, int) else float(em))
             if e['tipo'] == 'lista':
-                o.t_itens = [k['ts'][min(it.get('em', 0), len(k['ts']) - 1)] if o.novo else 0 for it in e['itens']]
+                o.t_itens = [k['ts'][min(it.get('em', 0), len(k['ts']) - 1)] if o.novo else -9 for it in e['itens']]
             els.append(o)
         k['els'] = els; ant = {key(e) for e in k['c'].get('visual', [])}
         k['blocos'] = blocos(k['ws'])
 
 
-def quadro(bg, k, t, legenda=True):
-    fr = bg.copy().convert('RGBA')
+_cache = {}
+def sprite(o, p):
+    if p >= 1 and id(o) in _cache: return _cache[id(o)]
+    r = o.sprite(min(1.0, p))
+    if p >= 1: _cache[id(o)] = r
+    return r
+
+
+def put(fr, im, cx, cy, sc=1.0, alpha=1.0, rot=0.0):
+    if alpha <= 0.01 or sc <= 0.02: return
+    if rot: im = im.rotate(rot, resample=Image.BICUBIC, expand=True)
+    if abs(sc - 1) > 0.004: im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))), Image.BILINEAR)
+    if alpha < 0.99:
+        a = im.getchannel('A').point(lambda v: int(v * alpha)); im = im.copy(); im.putalpha(a)
+    x, y = int(cx - im.width / 2), int(cy - im.height / 2)
+    if x >= 0 and y >= 0 and x + im.width <= W and y + im.height <= H: fr.alpha_composite(im, (x, y))
+    else: fr.paste(im, (x, y), im)
+
+
+def entrada(o, q):
+    """Movimento de entrada por tipo: (dx, dy, escala, alpha). q = 0..1."""
+    b, e = back(q), ease(q)
+    if isinstance(o, Faixa): return 0, -170 * (1 - b), 1, e
+    if isinstance(o, Steady):
+        lado = -1 if o.e.get('x', 540) < 540 else 1
+        return lado * 620 * (1 - b), 0, 1, 1
+    if isinstance(o, Selo): return 0, 0, 1 + 0.9 * (1 - e), min(1, q * 3)
+    if isinstance(o, (Barras, Linhas, Medidor)): return 0, 120 * (1 - e), 0.92 + 0.08 * e, e
+    if isinstance(o, Cards): return 0, 0, 1, 1
+    return 0, 140 * (1 - b), 0.75 + 0.25 * b, e
+
+
+def visual(fundo_mov, k, t, T):
+    """Camada dos elementos (sem a legenda), com entrada, respiração contínua e saída."""
+    fr = fundo_mov(T)
+    fim = k['dur'] - t
     for o in k['els']:
+        qs = 1 - ease(max(0.0, min(1.0, (SAI - fim) / SAI))) if o.sai else 1.0     # 1 = visível, 0 = saiu
+        sdy, ssc = -70 * (1 - qs), 0.9 + 0.1 * qs
+        bob = 7 * math.sin(2 * math.pi * (0.42 * T + o.fase))
         if isinstance(o, Lista):
             y = o.e.get('y', 420)
-            for im, t0 in zip(o.imgs, o.t_itens):
-                q = (t - t0) / POP
+            for n, (im, t0) in enumerate(zip(o.imgs, o.t_itens)):
+                q = (t - t0) / ENT
                 if q < 0: break
-                kk = 0.7 + 0.3 * back(q) if q < 1 else 1
-                ii = im.resize((int(im.width * kk), int(im.height * kk)), Image.BICUBIC) if kk != 1 else im
-                fr.alpha_composite(ii, (int(W / 2 - ii.width / 2), int(y + 60 - ii.height / 2))); y += 135
+                b = back(min(1, q)); dx = -700 * (1 - b)
+                bb = 5 * math.sin(2 * math.pi * (0.42 * T + o.fase + n * 0.18))
+                put(fr, im, W / 2 + dx, y + 60 + bb + sdy, ssc, qs); y += 135
             continue
-        q = (t - o.t0) / o.dur if o.novo else 1.0
+        q = (t - o.t0) / o.dur if o.novo else 9.0
         if q < 0: continue
-        im, x, y = o.sprite(min(1.0, q))
-        if o.novo and isinstance(o, (Faixa, Texto, Steady, Selo, Marca, Numero)) and q < POP / o.dur:
-            kk = 0.6 + 0.4 * back(q * o.dur / POP)
-            cx, cy = x + im.width / 2, y + im.height / 2
-            im = im.resize((max(1, int(im.width * kk)), max(1, int(im.height * kk))), Image.BICUBIC)
-            x, y = int(cx - im.width / 2), int(cy - im.height / 2)
-        if x >= 0 and y >= 0: fr.alpha_composite(im, (x, y))
-        else: fr.paste(im, (x, y), im)
-    if legenda:
-        ativo = None
-        for b in k['blocos']:
-            if k['ts'][b[0][0]] <= t: ativo = b
-        if ativo:
-            im = legenda_img(ativo); q = (t - k['ts'][ativo[0][0]]) / 0.12
-            if q < 1:
-                kk = 1.12 - 0.12 * ease(q); im = im.resize((int(im.width * kk), int(im.height * kk)), Image.BICUBIC)
-            fr.alpha_composite(im, (int(W / 2 - im.width / 2), int(CAP_Y - im.height / 2)))
+        im, x, y = sprite(o, q)
+        cx, cy = x + im.width / 2, y + im.height / 2
+        qe = (t - o.t0) / ENT if o.novo else 9.0
+        dx, dy, sc, al = entrada(o, min(1.0, qe)) if qe < 1 else (0, 0, 1, 1)
+        rot = 0
+        if isinstance(o, Steady):
+            rot = 2.5 * math.sin(2 * math.pi * (0.55 * T + o.fase)); bob *= 1.4
+        if isinstance(o, Selo) and qe >= 1:
+            sc *= 1 + 0.035 * math.sin(2 * math.pi * (0.9 * T + o.fase))
+        if isinstance(o, (Barras, Linhas, Medidor)): bob *= 0.4
+        put(fr, im, cx + dx, cy + dy + bob + sdy, sc * ssc, al * qs, rot)
+    return fr
+
+
+def camera(fr, k, t, T):
+    """Câmera sempre andando (zoom e deriva lentos) + 'soco' de zoom no começo de cada cena."""
+    import cv2, numpy as np
+    s = 1.035 + 0.025 * math.sin(2 * math.pi * T / 9.0)
+    s += 0.045 * (1 - ease(min(1.0, t / 0.45)))
+    ox, oy = 14 * math.sin(2 * math.pi * T / 13.0), 10 * math.sin(2 * math.pi * T / 11.0)
+    cx, cy = W / 2, 760
+    M = np.float32([[s, 0, (1 - s) * cx + ox], [0, s, (1 - s) * cy + oy]])
+    a = np.asarray(fr.convert('RGB'))
+    return Image.fromarray(cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT))
+
+
+def fundo_movel(bg):
+    """Papel + pontinhos discretos que descem devagar o vídeo todo."""
+    big = Image.new('RGBA', (W + 64, H + 64), (0, 0, 0, 0)); d = ImageDraw.Draw(big)
+    for yy in range(0, H + 64, 64):
+        for xx in range(0, W + 64, 64):
+            ox = 32 if (yy // 64) % 2 else 0
+            d.ellipse((xx + ox - 3, yy - 3, xx + ox + 3, yy + 3), fill=(196, 184, 160, 110))
+    base = bg.convert('RGBA')
+    def f(T):
+        off = int(T * 18) % 64
+        fr = base.copy(); fr.alpha_composite(big.crop((off // 2, 64 - off, off // 2 + W, 64 - off + H)))
+        return fr
+    return f
+
+
+def legenda(fr, k, t):
+    ativo = None
+    for b in k['blocos']:
+        if k['ts'][b[0][0]] <= t: ativo = b
+    if ativo:
+        im = legenda_img(ativo); q = (t - k['ts'][ativo[0][0]]) / 0.14
+        sc = 1.14 - 0.14 * ease(q) if q < 1 else 1.0
+        put(fr, im, W / 2, CAP_Y + (18 * (1 - ease(q)) if q < 1 else 0), sc)
+    return fr
+
+
+def quadro(bg, k, t, legenda_on=True, T=None, fm=None):
+    T = t if T is None else T
+    fm = fm or fundo_movel(bg)
+    fr = camera(visual(fm, k, t, T), k, t, T).convert('RGBA')
+    if legenda_on: legenda(fr, k, t)
     return fr.convert('RGB')
 
 
 def capa(bg, k, rot, path):
     """capa-video.jpg: o gancho já montado (como no Reel de referência) + etiqueta da categoria, na zona segura do TikTok."""
-    im = quadro(bg, k, 99, legenda=False)
+    im = visual(lambda T: bg.convert('RGBA'), dict(k, els=[o for o in k['els']], dur=999), 99, 0).convert('RGB')
     from PIL import ImageChops
     dif = ImageChops.difference(im, bg).convert('L').point(lambda v: 255 if v > 18 else 0)
     bb = dif.getbbox() or (0, 120, W, 1200)
@@ -495,9 +577,13 @@ def render(rot_path, out, check=False):
     capa(bg, cenas[0], rot, os.path.join(pasta, 'capa-video.jpg'))
     total = sum(k['dur'] for k in cenas)
     print(f'{len(cenas)} cenas, {total:.1f} s, narração: {"sim" if voz else "NÃO (sem ELEVENLABS_API_KEY)"}')
+    fm = fundo_movel(bg)
     if check:
+        T = 0.0
         for i, k in enumerate(cenas):
-            quadro(bg, k, k['dur'] - 0.05).save(os.path.join(pasta, f'video-check{i + 1}.jpg'), quality=85)
+            t = k['dur'] - SAI - 0.05
+            quadro(bg, k, t, T=T + t, fm=fm).save(os.path.join(pasta, f'video-check{i + 1}.jpg'), quality=85)
+            T += k['dur']
         return
     mudo = tempfile.mktemp(suffix='.mp4')
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
@@ -506,16 +592,9 @@ def render(rot_path, out, check=False):
     falas, T = [], 0.0
     for k in cenas:
         if k['mp3']: falas.append((T, k['mp3']))
-        n = int(round(k['dur'] * FPS)); ult = None
+        n = int(round(k['dur'] * FPS))
         for f in range(n):
-            t = f / FPS
-            parado = all((not o.novo) or t > o.t0 + o.dur + 0.05 for o in k['els']) and \
-                     all(t > tt + POP for o in k['els'] if isinstance(o, Lista) for tt in o.t_itens)
-            bid = next((b[0][0] for b in reversed(k['blocos']) if k['ts'][b[0][0]] <= t), -1)
-            sig = (bid, t - (k['ts'][bid] if bid >= 0 else 0) > 0.13)
-            if not (parado and ult and ult[0] == sig):
-                ult = (sig, quadro(bg, k, t).tobytes())
-            p.stdin.write(ult[1])
+            p.stdin.write(quadro(bg, k, f / FPS, T=T + f / FPS, fm=fm).tobytes())
         T += n / FPS
     p.stdin.close(); p.wait()
     trilha = os.path.join(ROOT, 'assets', 'trilha-padrao.m4a')
