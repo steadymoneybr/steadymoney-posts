@@ -39,6 +39,32 @@ def tts(texto, pasta):
     return out
 
 
+def tts_ts(texto, pasta):
+    """Como tts(), mas pede também o instante de cada caractere (endpoint with-timestamps), para a legenda
+    palavra a palavra do tools/explicativo.py. Devolve (mp3, alignment). Cache igual ao tts()."""
+    import base64
+    cache = os.path.join(pasta, '.narracao'); os.makedirs(cache, exist_ok=True)
+    h = hashlib.sha1(f'ts|{VOICE_ID}|{MODEL}|{json.dumps(SETTINGS)}|{texto}'.encode()).hexdigest()[:16]
+    mp3, js = os.path.join(cache, h + '.mp3'), os.path.join(cache, h + '.json')
+    if os.path.exists(mp3) and os.path.exists(js) and os.path.getsize(mp3) > 1000:
+        return mp3, json.load(open(js))
+    body = json.dumps({'text': texto, 'model_id': MODEL, 'voice_settings': SETTINGS, 'language_code': 'pt'}).encode()
+    req = urllib.request.Request(
+        f'https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}/with-timestamps?output_format=mp3_44100_128', data=body,
+        headers={'xi-api-key': os.environ['ELEVENLABS_API_KEY'], 'Content-Type': 'application/json'})
+    try:
+        r = json.loads(urllib.request.urlopen(req, timeout=90).read())
+    except urllib.error.HTTPError as e:
+        if e.code == 400 and b'language_code' in e.read():
+            req.data = json.dumps({'text': texto, 'model_id': MODEL, 'voice_settings': SETTINGS}).encode()
+            r = json.loads(urllib.request.urlopen(req, timeout=90).read())
+        else:
+            raise
+    al = r.get('alignment') or r.get('normalized_alignment')
+    open(mp3, 'wb').write(base64.b64decode(r['audio_base64'])); json.dump(al, open(js, 'w'))
+    return mp3, al
+
+
 def duracao(path):
     r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
                        capture_output=True, text=True, check=True)

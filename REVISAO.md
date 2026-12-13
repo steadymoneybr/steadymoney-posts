@@ -22,7 +22,7 @@ Abra e leia TUDO: cada slide e cada quadro do vídeo com a ferramenta de leitura
 - Erros de português, acentuação, concordância.
 - Tom: simples, direto, informal ("pra", "você"). Sem jargão sem explicação.
 - Carrossel tem 6 slides (capa + 5 internos "N DE 5"), o último com a pergunta.
-- Legenda segue o padrão do CLAUDE.md: abertura com 👆, pontos 1️⃣ a 5️⃣ (um por slide interno), frase de fechamento, "💬 Comenta aí:", "Salva esse post pra … 📎", exatamente 5 hashtags em CamelCase com acento, sem disclaimer no final.
+- **Legenda (padrão novo de 13/12/2026, seção "Legenda" do EXPLICATIVO.md):** abre com 📊 + a pergunta do gancho + a virada + 👇; tem os lados com 🟡/🟢 (mesma ordem dos cartões do vídeo), "🧮 A CONTA" com as premissas ditas, "💡 A pergunta certa", "⚠️ A PEGADINHA", "📌 RESUMINDO", "💬 Comenta aqui:" com pergunta de 1 palavra, "Salva esse post pra … 📎" e exatamente 5 hashtags em CamelCase com acento, sem disclaimer. Legenda curta ou no padrão antigo de 1️⃣ a 5️⃣ → AJUSTAR. Todo número da legenda bate com o vídeo.
 - Slides e legenda dizem a mesma coisa (sem contradição).
 
 ### 4. Visual
@@ -32,6 +32,16 @@ Abra e leia TUDO: cada slide e cada quadro do vídeo com a ferramenta de leitura
 - Emoji ou caractere aparecendo como quadrado/vazio?
 - O vídeo tem as mesmas informações do carrossel?
 - **Vídeo de slides explicativo (Vini, 07/12/2026):** leia as falas da narração no `spec.json` em ordem. Alguém que nunca ouviu falar do tema entende o assunto só pelo vídeo, sem o carrossel? A explicação segue uma lógica (o que é → como funciona → exemplo → conclusão), com ligação entre as cenas? Tem fala solta, frase de efeito sem explicação ou número sem contexto? Os bullets aparecem na tela junto com a fala de cada um? Se não, → AJUSTAR (gravidade alta).
+
+### 4b. Vídeo explicativo animado (`roteiro.json` + `tools/explicativo.py`, padrão de 13/12/2026)
+Abra o `roteiro.json`, a `capa-video.jpg`, todos os `video-check*.jpg` e alguns quadros do meio do vídeo (`ffmpeg -ss <s> -i video.mp4 -frames:v 1 ...`). Confira:
+- **Gancho:** a 1ª cena é uma pergunta com dois números concretos e não entrega a resposta. A capa (`capa-video.jpg` e 1º quadro do vídeo) se entende sem som: faixa + cartões com os números + etiqueta da categoria.
+- **Teste do leigo:** lendo só as `fala` em ordem, alguém que nunca ouviu falar do assunto entende o que é cada lado, a diferença que importa, a conta e a regra final? Tem cena solta ou número sem dizer de onde vem? → AJUSTAR (alta).
+- **Estrutura do EXPLICATIVO.md:** gancho → virada → explicação → conta em reais → regra (empate/critério) → cuidado → pergunta de 1 palavra (voltando à tela do gancho) → marca. Falta a conta em reais ou a pegadinha → AJUSTAR (alta).
+- **Contas:** refaça TODAS as contas do vídeo e da legenda em python, com as premissas ditas (taxa, prazo, IR). Diferença de mais de R$ 1 → AJUSTAR (alta). Premissa não dita → AJUSTAR.
+- **Sincronia:** cada elemento entra junto com a palavra que fala dele (campo `em`). A legenda na tela mostra 2 a 4 palavras por vez, sem palavra cortada, com 1 ou 2 palavras-chave em dourado.
+- **Visual:** nada sobreposto ou cortado; nada importante entre y≈1220 e 1400 (onde fica a legenda) nem abaixo de 1500 (interface do TikTok); toda cena tem faixa; números dos cartões e barras legíveis.
+- **Duração:** 40 a 60 s (`ffprobe`), com áudio. Fala com mais de ~18 palavras numa cena → AJUSTAR (média).
 
 ### 5. Técnico
 - Os arquivos que vão para o Metricool são `.jpg` (imagens) e `.mp4` (vídeo)? PNG é proibido (o TikTok recusa).

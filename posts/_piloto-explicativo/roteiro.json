@@ -1,0 +1,71 @@
+{
+  "titulo": "CDB 100% ou LCI 90%?",
+  "category": "confronto",
+  "tag": "Educação Financeira",
+  "cenas": [
+    {"fala": "CDB de *cem por cento* do CDI ou LCI de *noventa*?",
+     "visual": [
+       {"tipo": "faixa", "texto": "Qual rende mais?"},
+       {"tipo": "cards", "meio": "?", "y": 640, "itens": [
+         {"rotulo": "CDB", "valor": "100%", "nota": "do CDI", "cor": "navy"},
+         {"rotulo": "LCI", "valor": "90%", "nota": "do CDI", "cor": "verde"}]}]},
+    {"fala": "Parece óbvio: cem é maior que noventa. Mas tem uma *pegadinha*.",
+     "visual": [
+       {"tipo": "faixa", "texto": "Qual rende mais?"},
+       {"tipo": "cards", "meio": "?", "y": 640, "itens": [
+         {"rotulo": "CDB", "valor": "100%", "nota": "do CDI", "cor": "navy"},
+         {"rotulo": "LCI", "valor": "90%", "nota": "do CDI", "cor": "verde"}]},
+       {"tipo": "selo", "texto": "Pegadinha", "y": 1010, "em": 8}]},
+    {"fala": "O CDB paga *imposto de renda* sobre o lucro. A LCI é *isenta*.",
+     "visual": [
+       {"tipo": "faixa", "texto": "A diferença: o imposto"},
+       {"tipo": "cards", "y": 640, "itens": [
+         {"rotulo": "CDB", "valor": "PAGA IR", "cor": "navy", "cor_valor": "vermelho"},
+         {"rotulo": "LCI", "valor": "ISENTA", "cor": "verde", "cor_valor": "verde"}]}]},
+    {"fala": "E o imposto do CDB cai com o tempo: de *vinte e dois e meio* por cento até *quinze* por cento, depois de dois anos.",
+     "visual": [
+       {"tipo": "faixa", "texto": "IR do CDB pelo prazo"},
+       {"tipo": "lista", "y": 400, "itens": [
+         {"texto": "Até 6 meses: 22,5%", "cor": "vermelho", "em": 9},
+         {"texto": "Até 1 ano: 20%", "cor": "vermelho", "em": 12},
+         {"texto": "Até 2 anos: 17,5%", "cor": "vermelho", "em": 14},
+         {"texto": "Mais de 2 anos: 15%", "cor": "verde", "em": 16}]}]},
+    {"fala": "Na prática: *dez mil reais* por dois anos, com o CDI de hoje, perto de treze e sessenta e cinco por cento.",
+     "visual": [
+       {"tipo": "faixa", "texto": "R$ 10 mil por 2 anos"},
+       {"tipo": "steady", "pose": "P28", "altura": 560, "base": 1150}]},
+    {"fala": "O CDB chega a *doze mil, quatrocentos e setenta e nove*. A LCI, *doze mil, seiscentos e oito*.",
+     "visual": [
+       {"tipo": "faixa", "texto": "R$ 10 mil por 2 anos"},
+       {"tipo": "barras", "max": 12700, "altura": 420, "y": 1150, "coroa": [1], "itens": [
+         {"rotulo": "CDB 100%", "valor": 12479, "texto": "R$ 12.479", "cor": "navy"},
+         {"rotulo": "LCI 90%", "valor": 12608, "texto": "R$ 12.608", "cor": "verde"}]}]},
+    {"fala": "Ou seja: os *noventa por cento* rendem *mais* que os cem.",
+     "visual": [
+       {"tipo": "faixa", "texto": "R$ 10 mil por 2 anos"},
+       {"tipo": "barras", "max": 12700, "altura": 420, "y": 1150, "coroa": [1], "itens": [
+         {"rotulo": "CDB 100%", "valor": 12479, "texto": "R$ 12.479", "cor": "navy"},
+         {"rotulo": "LCI 90%", "valor": 12608, "texto": "R$ 12.608", "cor": "verde"}]},
+       {"tipo": "selo", "texto": "90% > 100%", "cor": "verde", "x": 300, "y": 460, "em": 3}]},
+    {"fala": "Nesse prazo, o empate fica perto de *oitenta e seis por cento* do CDI. Acima disso, a LCI ganha.",
+     "visual": [
+       {"tipo": "faixa", "texto": "Onde fica o empate?"},
+       {"tipo": "medidor", "de": 70, "ate": 100, "marcas": [70, 80, 86, 100], "inicio": 70, "valor": 86, "y": 420,
+        "zonas": [[70, 86, "vermelho"], [86, 100, "verde"]], "rotulo": "Empate ≈ 86%"}]},
+    {"fala": "Mas atenção: a LCI costuma ter *carência*. O dinheiro fica preso por um tempo.",
+     "visual": [
+       {"tipo": "faixa", "texto": "Antes de escolher", "cor": "vermelho"},
+       {"tipo": "steady", "pose": "P31", "altura": 600, "base": 1160, "x": 360},
+       {"tipo": "selo", "texto": "Carência", "x": 790, "y": 700, "em": 6}]},
+    {"fala": "E você, compara *depois do imposto*? Comenta *CDB* ou *LCI*.",
+     "visual": [
+       {"tipo": "faixa", "texto": "Qual rende mais?"},
+       {"tipo": "cards", "meio": "?", "y": 640, "itens": [
+         {"rotulo": "CDB", "valor": "100%", "nota": "do CDI", "cor": "navy"},
+         {"rotulo": "LCI", "valor": "90%", "nota": "do CDI", "cor": "verde"}]}]},
+    {"fala": "Segue a Steady Money pra aprender mais.",
+     "visual": [
+       {"tipo": "marca", "y": 560},
+       {"tipo": "steady", "pose": "P10", "altura": 330, "base": 1180}]}
+  ]
+}

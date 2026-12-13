@@ -37,7 +37,11 @@ Todos os vídeos do TikTok usam a trilha padrão aprovada pelo Vini (`assets/tri
 8. Quando ele responder "aprovado": `updateScheduledPost` com `draft: false` nos dois posts (mantendo todo o resto). Depois do horário de publicação, se tiver como, confira com `getScheduledPosts` se algum status ficou `ERROR` e avise o Vini se ficou. Se pedir ajuste: ajuste, gere de novo, suba e atualize os posts (continuam rascunho até aprovar).
 9. Marque o tema como `publicado AAAA-MM-DD` em `temas.md` e faça commit/push.
 
-## Vídeo do TikTok: formato aprovado pelo Vini em 02/11/2026
+## VÍDEO DO DIA: EXPLICATIVO ANIMADO (Vini, 13/12/2026 — prevalece sobre as duas seções de vídeo abaixo)
+
+Todo vídeo do dia (TikTok e Reel) segue o `EXPLICATIVO.md`: `posts/AAAA-MM-DD-slug/roteiro.json` → `python3 tools/explicativo.py <roteiro.json> <pasta>/video.mp4 --check` (conferir os checks e a `capa-video.jpg`) → sem `--check` (com a `ELEVENLABS_API_KEY` no mesmo comando) → `python3 tools/capa_inicio.py <pasta>/capa-video.jpg <pasta>/video.mp4`. O `explicativo.py` já gera a `capa-video.jpg` (não rode o `video.py --capa`). Acabou a alternância slides/Steady; o `spec.json` continua existindo (carrossel do dia de carrossel e story). **A legenda de todo post do dia segue o padrão novo da seção "Legenda" do `EXPLICATIVO.md`**, que substitui o "Padrão da legenda" do fim deste arquivo e a regra de legenda curta.
+
+## Vídeo do TikTok: formato aprovado pelo Vini em 02/11/2026 (histórico, substituído em 13/12/2026)
 
 - **Vídeo de slides EXPLICATIVO (Vini, 07/12/2026, substitui os "slides enxutos" de 02/11):** o `tools/video.py` mostra palavra grande + subtítulo + os bullets do carrossel entrando um por um, sincronizados com a narração, e a frase final como conclusão. O vídeo tem que explicar o tema com lógica, do começo ao fim, para quem nunca viu o assunto entender sem o carrossel. Pode durar 45–75 s. Regras da narração em `TIKTOK.md` (seção "Vídeo de slides EXPLICATIVO"). Final: "Educação financeira sem enrolação." / "Segue a gente.".
 - **Abertura com cena de IA (gancho de ~5s):** as cenas ficam em `assets/cenas/` (vídeos 9:16 gerados pelo Vini no PixVerse/Veo; o nome do arquivo diz o tema, ex.: `sm-piramide-desmoronando.mp4`). Se existir uma cena que combine com o tema do dia, adicione no `spec.json`:
@@ -47,7 +51,7 @@ Todos os vídeos do TikTok usam a trilha padrão aprovada pelo Vini (`assets/tri
 
 ## Vídeo com o Steady (intercalado no TikTok, decidido pelo Vini em 05/11/2026)
 
-**Status: ATIVO** (o Vini aprovou o vídeo de teste `posts/_teste-steady-5-perguntas/` em 06/11/2026; use-o como referência de estilo).
+**Status: SUBSTITUÍDO pelo explicativo animado em 13/12/2026** (antes: ATIVO; o Vini aprovou o vídeo de teste `posts/_teste-steady-5-perguntas/` em 06/11/2026; use-o como referência de estilo).
 Quando ATIVO: o TikTok alterna os formatos. Olhe a pasta de post mais recente em `posts/` (ignorando as que começam com `_`): se ela tem `steady.json`, hoje é o formato de slides acima; se não tem, hoje é o Steady.
 No dia do Steady: o carrossel do Instagram continua igual; para o TikTok escreva `posts/AAAA-MM-DD-slug/steady.json` com os mesmos 5 pontos, seguindo `assets/steady/README-roteiro.md`, e gere
 `python3 tools/steady.py posts/AAAA-MM-DD-slug/steady.json posts/AAAA-MM-DD-slug/video.mp4 --check` (confira cada `video-check*.jpg`) e depois sem `--check`. Sem cena de IA (hook) e sem prompt de PixVerse nesses dias. O revisor confere os quadros do mesmo jeito. Narração: campo `narracao` em cada cena (ver `TIKTOK.md`); só sai com voz quando `ELEVENLABS_API_KEY` estiver definida.
@@ -86,7 +90,7 @@ Todo tema pertence a uma categoria (coluna "Categoria" do `temas.md`) e a capa d
 - **TikTok segue o mesmo padrão do Instagram (Vini, 14/11/2026):** todo vídeo do TikTok (slides ou Steady) sai com a capa da categoria no 1º quadro (`capa_inicio.py`) e com `videoThumbnailUrl` = `capa-video.jpg` no post do TikTok no Metricool. Nunca publicar vídeo no TikTok sem a capa da categoria.
 - O título da capa do carrossel tem largura máxima (o grid do Instagram corta as laterais do quadrado); confira se nada fica rente às bordas.
 
-## Padrão da legenda (igual aos posts já publicados)
+## Padrão da legenda ANTIGO (substituído em 13/12/2026 pela seção "Legenda" do EXPLICATIVO.md)
 
 ```
 <Pergunta/tema do post> 👆

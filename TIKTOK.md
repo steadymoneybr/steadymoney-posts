@@ -39,7 +39,12 @@ Você **não substitui** as regras do `CLAUDE.md`. Regras da marca, categorias d
 - **Repost puro (sem gancho e narração novos) está proibido**: 4 reposts puros fizeram 77–116 views. Repost só refeito com gancho + narração, de tema que já passou de 300 views.
 - **Comentário:** o pedido de 1 palavra no meio do vídeo foi testado de 24 a 29/11 e deu 0 comentários em 6 vídeos. Volte a **um pedido só, no fim** (pergunta de 1 palavra ligada ao gancho); use a cena 3 ou 4 para entregar a informação mais valiosa, não para pedir comentário.
 
-## O que você controla no `spec.json` (vídeo de slides, `tools/video.py`)
+## FORMATO PRINCIPAL desde 13/12/2026: vídeo EXPLICATIVO ANIMADO (`roteiro.json`, `tools/explicativo.py`)
+Decisão do Vini: todo vídeo do dia (TikTok e Reel) passa a ser no formato do `EXPLICATIVO.md`, inspirado no Reel de ~270 mil views do @ciclosdabolsa. Ele **substitui a alternância slides/Steady e os formatos novos de 09/12** (o Steady continua aparecendo, mas como personagem dentro do explicativo). As seções abaixo sobre `spec.json`/`steady.json` ficam só como referência histórica.
+Seu papel na rotina: o criador escreve o `roteiro.json`; você lê, escreve 3 ganchos (cena 1 = pergunta com dois números, laço aberto), escolhe o melhor, confere o ritmo (cada cena com até ~18 palavras, algo novo entrando a cada 2–4 s, vídeo de 40 a 60 s), ajusta as `fala`, os `*destaques*` e os `em` direto no arquivo e sugere o `tiktokData.title`. Não mude números nem a conta (isso é do criador e do revisor).
+Na análise semanal, compare o explicativo com a média antiga (slides 130–230, Steady 215–362 views por vídeo) e registre no TIKTOK-APRENDIZADOS.md o que segurou ou derrubou a retenção (gancho, tema, duração).
+
+## O que você controlava no `spec.json` (vídeo de slides, `tools/video.py`, histórico)
 Bloco opcional `"tiktok"` no `spec.json` do dia:
 ```json
 "tiktok": {
@@ -72,7 +77,7 @@ Exemplo de cena interna (Tesouro Selic x Prefixado, slide 1):
 
 No dia do Steady (`steady.json`, `tools/steady.py`): você escreve a 1ª cena como gancho (pergunta-choque com número ou promessa típica, ex.: "5% ao mês, garantido?", pose de susto ou confusão, `P05`/`P04`/`P14`), mantém cenas de 3,5–4,5 s, **vídeo final de 25 a 32 s** (7 a 8 cenas; os Steady de 39 s sem narração ficaram em 113–123 views, o narrado de 30 s fez 259 em 1 dia, análise de 16/11), põe a cena de "curte o vídeo" no meio e fecha com a cena de seguir. Siga `assets/steady/README-roteiro.md`. Narração: campo `"narracao"` em cada cena do `steady.json` (uma fala por cena, mesmas regras acima); a `legenda` continua sendo o texto curto na tela.
 
-## Formatos novos do TikTok (proposta de 09/12/2026) — **Status: AGUARDANDO APROVAÇÃO DO VINI**
+## Formatos novos do TikTok (proposta de 09/12/2026) — **Status: SUBSTITUÍDA pelo explicativo animado (13/12/2026)**
 Motivo: os slides perderam para o Steady narrado 3 semanas seguidas, a média caiu para 166 views e há quase 0 comentários. O Vini pediu para inovar no tipo de vídeo. Enquanto o status não for ATIVO, a rotina segue a alternância atual (slides/Steady).
 
 Proposta de rodízio do TikTok (o carrossel e o Reel do Instagram continuam como estão): **Steady narrado → Quiz → Contador → Steady narrado → …**, com **Mini-história** ou **Meu amigo disse** 1x por semana no lugar de um Steady narrado. Todos usam `tools/steady.py` + narração (Lucas) e a capa da categoria no 1º quadro. Duração 28–37 s.

@@ -1,0 +1,526 @@
+"""Vídeo EXPLICATIVO ANIMADO (formato aprovado pelo Vini em 13/12/2026, inspirado no Reel de ~270 mil views
+"Pré-fixado 15% ou IPCA+ 7,7%?" do @ciclosdabolsa). Regras de roteiro em EXPLICATIVO.md.
+
+Uso:
+  python3 tools/explicativo.py posts/AAAA-MM-DD-slug/roteiro.json posts/AAAA-MM-DD-slug/video.mp4 [--check]
+  --check  não gera o vídeo: salva video-check<N>.jpg (último quadro de cada cena) e capa-video.jpg para conferir.
+
+O vídeo final já sai com: narração (voz Lucas, se ELEVENLABS_API_KEY existir), legenda palavra a palavra
+sincronizada, trilha padrão baixinha e capa-video.jpg (o 1º quadro do gancho + etiqueta da categoria).
+Depois rode tools/capa_inicio.py como sempre.
+"""
+import json, math, os, re, subprocess, sys, tempfile
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import narracao
+from categorias import cat, label, rgb
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+W, H, FPS = 1080, 1920, 30
+CREME = (251, 249, 244); PAPEL = (244, 239, 228); NAVY = (27, 42, 65); GOLD = (156, 122, 60)
+GOLD_L = (226, 182, 84); INK = (43, 43, 43); LINE = (222, 216, 201); WHITE = (255, 255, 255)
+SOMBRA = (214, 205, 186)
+CORES = {'navy': NAVY, 'gold': GOLD_L, 'dourado': GOLD_L, 'verde': (62, 124, 89), 'green': (62, 124, 89),
+         'vermelho': (181, 71, 58), 'red': (181, 71, 58), 'creme': CREME, 'cinza': (138, 143, 150), 'branco': WHITE}
+TXT_SOBRE = {'navy': CREME, 'verde': WHITE, 'green': WHITE, 'vermelho': WHITE, 'red': WHITE, 'cinza': WHITE,
+             'gold': NAVY, 'dourado': NAVY, 'creme': NAVY, 'branco': NAVY}
+ANTON = os.path.join(ROOT, 'assets', 'fonts', 'Anton-Regular.ttf')
+LORA = '/usr/share/fonts/truetype/google-fonts/Lora-Variable.ttf'
+DJB = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+CAP_Y = 1300          # centro da legenda (acima da interface do TikTok/Reels)
+POP = 0.28            # duração da entrada de cada elemento (s)
+
+_fc = {}
+def A(size):
+    k = ('a', size)
+    if k not in _fc: _fc[k] = ImageFont.truetype(ANTON, size)
+    return _fc[k]
+def LO(size):
+    k = ('l', size)
+    if k not in _fc:
+        f = ImageFont.truetype(LORA, size)
+        try: f.set_variation_by_name('Bold')
+        except Exception: pass
+        _fc[k] = f
+    return _fc[k]
+def DB(size):
+    k = ('d', size)
+    if k not in _fc: _fc[k] = ImageFont.truetype(DJB, size)
+    return _fc[k]
+
+_m = ImageDraw.Draw(Image.new('RGB', (4, 4)))
+def tw(t, f): return _m.textlength(t, font=f)
+def cor(n, d=NAVY): return CORES.get((n or '').lower(), d) if isinstance(n, str) else (tuple(n) if n else d)
+def txt_sobre(n): return TXT_SOBRE.get((n or 'navy').lower(), WHITE)
+def ease(x): x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
+def back(x):
+    x = max(0.0, min(1.0, x)); c = 1.7; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
+def brl(v, casas=0):
+    s = f'{abs(v):,.{casas}f}'.replace(',', '#').replace('.', ',').replace('#', '.'); return ('-' if v < 0 else '') + s
+
+
+def fit(text, maker, start, minsize, maxw):
+    s = start
+    while s > minsize and tw(text, maker(s)) > maxw: s -= 2
+    return maker(s)
+
+
+# ---------- fundo (papel creme com textura leve, igual em todo vídeo) ----------
+def fundo():
+    import random
+    rnd = random.Random(7)
+    im = Image.new('RGB', (W // 4, H // 4), PAPEL); px = im.load()
+    for y in range(im.height):
+        for x in range(im.width):
+            n = rnd.randint(-5, 5); px[x, y] = tuple(max(0, min(255, c + n)) for c in PAPEL)
+    im = im.filter(ImageFilter.GaussianBlur(1.2)).resize((W, H), Image.BICUBIC)
+    v = Image.new('L', (W, H), 0); ImageDraw.Draw(v).ellipse((-300, -200, W + 300, H + 200), fill=255)
+    v = v.filter(ImageFilter.GaussianBlur(160))
+    escuro = Image.new('RGB', (W, H), (226, 218, 200))
+    return Image.composite(im, escuro, v)
+
+
+# ---------- peças: cada elemento vira um "adesivo" RGBA (com sombra chapada) ----------
+def adesivo(w, h, fill, borda=NAVY, r=26, bw=5, sombra=12):
+    im = Image.new('RGBA', (w + sombra + 4, h + sombra + 4), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((sombra, sombra, w + sombra - 1, h + sombra - 1), r, fill=SOMBRA + (255,))
+    d.rounded_rectangle((0, 0, w - 1, h - 1), r, fill=fill + (255,), outline=(borda + (255,)) if bw else None, width=bw)
+    return im, d
+
+
+def centro_txt(d, cx, cy, t, f, fill, stroke=0, sc=None):
+    d.text((cx, cy), t, font=f, fill=fill, anchor='mm', stroke_width=stroke, stroke_fill=sc)
+
+
+def faixa_img(texto, nome='navy', size=84, maxw=940):
+    f = fit(texto.upper(), A, size, 44, maxw - 80)
+    w = int(tw(texto.upper(), f) + 80); h = int(size * 1.45)
+    im, d = adesivo(w, h, cor(nome), NAVY, 18, 0 if nome == 'navy' else 5, 10)
+    centro_txt(d, w / 2, h / 2 + 2, texto.upper(), f, txt_sobre(nome) + (255,))
+    return im.rotate(1.2, resample=Image.BICUBIC, expand=True)
+
+
+class El:
+    """Elemento da cena. sprite(p) devolve (imagem RGBA, x, y) do canto superior esquerdo; p = progresso 0..1."""
+    dur = POP
+    def __init__(s, e): s.e = e
+    def at(s, img, cx, cy): return img, int(cx - img.width / 2), int(cy - img.height / 2)
+
+
+class Faixa(El):
+    def __init__(s, e):
+        super().__init__(e); s.img = faixa_img(e['texto'], e.get('cor', 'navy'), e.get('tamanho', 84))
+    def sprite(s, p): return s.at(s.img, W / 2, s.e.get('y', 230))
+
+
+class Texto(El):
+    def __init__(s, e):
+        super().__init__(e); size = e.get('tamanho', 90); c = cor(e.get('cor', 'navy'))
+        linhas = e['texto'].upper().split('\n'); f = A(size)
+        for _ in range(30):
+            if max(tw(l, f) for l in linhas) <= 960: break
+            size -= 4; f = A(size)
+        h = int(len(linhas) * size * 1.2 + 20); im = Image.new('RGBA', (1000, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        for i, l in enumerate(linhas):
+            centro_txt(d, 500, size * 0.6 + 10 + i * size * 1.2, l, f, c + (255,))
+        s.img = im
+    def sprite(s, p): return s.at(s.img, W / 2, s.e.get('y', 700))
+
+
+class Cards(El):
+    """Cartões lado a lado: rótulo (etiqueta colorida) + valor grande + nota. Opcional "meio": "?", "x", "=", "≠"."""
+    def __init__(s, e):
+        super().__init__(e); it = e['itens']; n = len(it)
+        gap = 110 if e.get('meio') and n == 2 else 30
+        cw = int(min(420, (1000 - gap * (n - 1)) / n)); ch = e.get('altura', 330 if n <= 2 else 280)
+        s.cards = []
+        for c in it:
+            im, d = adesivo(cw, ch, WHITE)
+            nome = c.get('cor', 'navy'); fr = fit(c.get('rotulo', '').upper(), A, 46 if n <= 2 else 36, 24, cw - 40)
+            d.rounded_rectangle((0, 0, cw - 1, 84 if n <= 2 else 70), 26, fill=cor(nome) + (255,))
+            d.rectangle((0, 40, cw - 1, 84 if n <= 2 else 70), fill=cor(nome) + (255,))
+            d.rounded_rectangle((0, 0, cw - 1, ch - 1), 26, outline=NAVY + (255,), width=5)
+            centro_txt(d, cw / 2, (84 if n <= 2 else 70) / 2 + 2, c.get('rotulo', '').upper(), fr, txt_sobre(nome) + (255,))
+            fv = fit(str(c['valor']), A, 150 if n <= 2 else 104, 40, cw - 40)
+            top = 84 if n <= 2 else 70; nota = c.get('nota')
+            cy = top + (ch - top) / 2 - (22 if nota else 0)
+            centro_txt(d, cw / 2, cy, str(c['valor']), fv, cor(c.get('cor_valor', 'navy')) + (255,))
+            if nota:
+                fn = fit(nota, DB, 30, 18, cw - 30); centro_txt(d, cw / 2, ch - 42, nota, fn, (90, 90, 90, 255))
+            s.cards.append(im)
+        s.cw, s.gap, s.n = cw, gap, n
+        s.meio = e.get('meio')
+        s.cy = e.get('y', 600)
+        s.dur = POP + 0.12 * (n - 1)
+
+    def sprite(s, p):
+        tot = s.n * s.cw + (s.n - 1) * s.gap; x0 = (W - tot) / 2
+        im = Image.new('RGBA', (W, 520), (0, 0, 0, 0))
+        for i, c in enumerate(s.cards):
+            q = ease((p * s.dur - 0.12 * i) / POP) if s.dur else 1
+            if q <= 0: continue
+            k = 0.6 + 0.4 * back((p * s.dur - 0.12 * i) / POP)
+            cc = c.resize((max(1, int(c.width * k)), max(1, int(c.height * k))), Image.BICUBIC) if k != 1 else c
+            cx = x0 + i * (s.cw + s.gap) + s.cw / 2
+            im.alpha_composite(cc, (int(cx - cc.width / 2), int(260 - cc.height / 2)))
+        if s.meio and s.n == 2 and p >= 0.5:
+            d = ImageDraw.Draw(im); f = A(130)
+            centro_txt(d, W / 2, 255, s.meio, f, GOLD_L + (255,), 6, NAVY + (255,))
+        return im, 0, int(s.cy - 260)
+
+
+class Barras(El):
+    """Colunas que crescem: itens [{rotulo, valor, texto, cor}], coroa: [índices], max opcional."""
+    dur = 1.0
+    def __init__(s, e):
+        super().__init__(e); s.it = e['itens']; s.max = e.get('max') or max(abs(i['valor']) for i in s.it)
+        s.base = e.get('y', 1120); s.alt = e.get('altura', 470); s.coroa = set(e.get('coroa', []))
+    def sprite(s, p):
+        n = len(s.it); bw = min(220, int(820 / n)); gap = min(260, (980 - n * bw) / max(1, n - 1)) if n > 1 else 0
+        x0 = (W - (n * bw + (n - 1) * gap)) / 2
+        im = Image.new('RGBA', (W, s.alt + 260), (0, 0, 0, 0)); d = ImageDraw.Draw(im); b = s.alt + 150
+        d.rounded_rectangle((40, b, W - 40, b + 14), 7, fill=NAVY + (255,))
+        for i, c in enumerate(s.it):
+            q = ease((p * s.dur - 0.1 * i) / 0.7); h = max(30, s.alt * abs(c['valor']) / s.max * q)
+            x = x0 + i * (bw + gap); col = cor(c.get('cor', 'navy'))
+            d.rounded_rectangle((x + 10, b - h + 10, x + bw + 10, b), 14, fill=SOMBRA + (255,))
+            d.rounded_rectangle((x, b - h, x + bw, b), 14, fill=col + (255,), outline=NAVY + (255,), width=4)
+            if q > 0.6:
+                t = c.get('texto', brl(c['valor'])); f = fit(t, A, 60, 30, bw + 50)
+                centro_txt(d, x + bw / 2, b - h - 45, t, f, NAVY + (255,))
+                if i in s.coroa and q > 0.95:
+                    coroa(d, x + bw / 2, b - h - 120)
+            fr = fit(c['rotulo'].upper(), A, 42, 24, bw + 40)
+            centro_txt(d, x + bw / 2, b + 55, c['rotulo'].upper(), fr, NAVY + (255,))
+        return im, 0, int(s.base - b)
+
+
+def coroa(d, cx, cy, k=1.0):
+    pts = [(-45, 25), (-45, -15), (-22, 5), (0, -30), (22, 5), (45, -15), (45, 25)]
+    d.polygon([(cx + x * k, cy + y * k) for x, y in pts], fill=GOLD_L + (255,), outline=NAVY + (255,), width=4)
+
+
+class Medidor(El):
+    """Velocímetro: de, ate, marcas [n], valor (ponteiro vai de 'inicio' até 'valor'), rotulo, zonas [[a,b,cor]]."""
+    dur = 1.2
+    def __init__(s, e): super().__init__(e)
+    def sprite(s, p):
+        e = s.e; R = e.get('raio', 400); cx, cy = W / 2, R + 60
+        im = Image.new('RGBA', (W, R + 220), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        a0, a1 = e.get('de', 0), e.get('ate', 10)
+        ang = lambda v: 180 + 180 * (v - a0) / (a1 - a0)
+        box = (cx - R, cy - R, cx + R, cy + R)
+        d.pieslice((box[0] + 10, box[1] + 10, box[2] + 10, box[3] + 10), 180, 360, fill=SOMBRA + (255,))
+        d.pieslice(box, 180, 360, fill=WHITE + (255,), outline=NAVY + (255,), width=6)
+        for z in e.get('zonas', []):
+            d.arc((cx - R + 22, cy - R + 22, cx + R - 22, cy + R - 22), ang(z[0]), ang(z[1]), fill=cor(z[2]) + (255,), width=34)
+        for m in e.get('marcas', []):
+            a = math.radians(ang(m)); x1, y1 = cx + (R - 105) * math.cos(a), cy + (R - 105) * math.sin(a) - (30 if m in (a0, a1) else 0)
+            centro_txt(d, x1, y1, f'{brl(m, 1 if m % 1 else 0)}%' if e.get('pct', True) else brl(m), A(40), NAVY + (255,))
+        v = e.get('inicio', a0) + (e['valor'] - e.get('inicio', a0)) * ease(p)
+        a = math.radians(ang(v)); L = R - 120
+        d.line((cx, cy, cx + L * math.cos(a), cy + L * math.sin(a)), fill=(181, 71, 58, 255), width=14)
+        d.ellipse((cx - 28, cy - 28, cx + 28, cy + 28), fill=NAVY + (255,))
+        if e.get('rotulo'):
+            im2 = faixa_img(e['rotulo'], 'navy', 46); im.alpha_composite(im2, (int(cx - im2.width / 2), int(cy + 30)))
+        return im, 0, int(e.get('y', 420) - 60)
+
+
+class Linhas(El):
+    """Gráfico de linhas desenhado aos poucos: series [{rotulo, valores, cor}], rotulos_x [início, fim], zero (linha base)."""
+    dur = 1.8
+    def __init__(s, e): super().__init__(e)
+    def sprite(s, p):
+        e = s.e; bw, bh = 960, e.get('altura', 560)
+        im, d = adesivo(bw, bh, WHITE, NAVY, 20, 5, 12)
+        vals = [v for sr in e['series'] for v in sr['valores']] + ([e['zero']] if 'zero' in e else [])
+        lo, hi = min(vals), max(vals); pad = (hi - lo) * 0.12 or 1; lo -= pad; hi += pad
+        X0, X1, Y0, Y1 = 60, bw - 260, 50, bh - 90
+        Y = lambda v: Y1 - (v - lo) / (hi - lo) * (Y1 - Y0)
+        for k in range(1, 4): d.line((X0, Y0 + k * (Y1 - Y0) / 4, bw - 40, Y0 + k * (Y1 - Y0) / 4), fill=LINE + (255,), width=2)
+        if 'zero' in e:
+            y0 = Y(e['zero'])
+            for x in range(X0, bw - 40, 26): d.line((x, y0, x + 14, y0), fill=NAVY + (255,), width=3)
+        for i, xl in enumerate(e.get('rotulos_x', [])):
+            centro_txt(d, X0 + 40 if i == 0 else X1, bh - 45, xl, A(36), NAVY + (255,))
+        for sr in e['series']:
+            v = sr['valores']; n = len(v); k = ease(p) * (n - 1); pts = []
+            for j in range(n):
+                if j <= k: pts.append((X0 + (X1 - X0) * j / (n - 1), Y(v[j])))
+                else:
+                    f = k - (j - 1); a, b = v[j - 1], v[j]
+                    pts.append((X0 + (X1 - X0) * (j - 1 + f) / (n - 1), Y(a + (b - a) * f))); break
+            c = cor(sr.get('cor', 'navy'))
+            if len(pts) > 1: d.line(pts, fill=c + (255,), width=12, joint='curve')
+            x, y = pts[-1]; d.ellipse((x - 14, y - 14, x + 14, y + 14), fill=WHITE + (255,), outline=c + (255,), width=6)
+            if p >= 0.98 and sr.get('rotulo'):
+                f = fit(sr['rotulo'].upper(), A, 40, 24, 230)
+                lw = int(tw(sr['rotulo'].upper(), f) + 30)
+                d.rounded_rectangle((x + 22, y - 30, x + 22 + lw, y + 30), 10, fill=c + (255,))
+                centro_txt(d, x + 22 + lw / 2, y, sr['rotulo'].upper(), f, txt_sobre(sr.get('cor', 'navy')) + (255,))
+        return im, int((W - im.width) / 2), int(e.get('y', 400))
+
+
+class Numero(El):
+    """Número que corre: de, ate, prefixo, sufixo, casas, rotulo, cor."""
+    dur = 1.3
+    def __init__(s, e): super().__init__(e)
+    def sprite(s, p):
+        e = s.e; v = e.get('de', 0) + (e['ate'] - e.get('de', 0)) * ease(p)
+        t = f"{e.get('prefixo', '')}{brl(v, e.get('casas', 0))}{e.get('sufixo', '')}"
+        tf = f"{e.get('prefixo', '')}{brl(e['ate'], e.get('casas', 0))}{e.get('sufixo', '')}"
+        f = fit(tf, A, 190, 60, 860); w = 940; h = 330 if e.get('rotulo') else 260
+        im, d = adesivo(w, h, WHITE)
+        centro_txt(d, w / 2, 130, t, f, cor(e.get('cor', 'navy')) + (255,))
+        if e.get('rotulo'):
+            fr = fit(e['rotulo'].upper(), A, 46, 26, w - 60); centro_txt(d, w / 2, h - 52, e['rotulo'].upper(), fr, GOLD + (255,))
+        return s.at(im, W / 2, e.get('y', 680))
+
+
+class Lista(El):
+    """Itens que entram um por um: itens [{texto, em, cor}] (cor do ícone: verde ✓, vermelho ✗)."""
+    def __init__(s, e):
+        super().__init__(e); s.imgs = []
+        for it in e['itens']:
+            c = it.get('cor', 'verde'); f = fit(it['texto'].upper(), A, 54, 30, 760)
+            im, d = adesivo(940, 110, WHITE, NAVY, 20, 4, 8)
+            d.ellipse((24, 18, 96, 90), fill=cor(c) + (255,))
+            centro_txt(d, 60, 54, '✓' if c in ('verde', 'green') else ('✗' if c in ('vermelho', 'red') else '•'), DB(46), WHITE + (255,))
+            d.text((122, 56), it['texto'].upper(), font=f, fill=NAVY + (255,), anchor='lm')
+            s.imgs.append(im)
+    def sprite(s, p): return None
+
+
+class Steady(El):
+    """Mascote: pose (ex. "P10"), x (centro, padrão 540), base (y do pé, padrão 1180), altura (padrão 520)."""
+    def __init__(s, e):
+        super().__init__(e)
+        import steady as st
+        img = st.cut(e['pose'] if e['pose'].endswith('.png') else e['pose'] + '.png')
+        k = e.get('altura', 520) / img.height
+        s.img = img.resize((int(img.width * k), int(img.height * k)), Image.LANCZOS)
+    def sprite(s, p):
+        return s.img, int(s.e.get('x', 540) - s.img.width / 2), int(s.e.get('base', 1180) - s.img.height)
+
+
+class Selo(El):
+    """Carimbo inclinado: texto, cor, x, y."""
+    def __init__(s, e):
+        super().__init__(e); c = cor(e.get('cor', 'vermelho')); f = A(e.get('tamanho', 72)); t = e['texto'].upper()
+        w = int(tw(t, f) + 70); h = int(f.size * 1.5)
+        im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((0, 0, w - 1, h - 1), 14, fill=CREME + (235,), outline=c + (255,), width=8)
+        centro_txt(d, w / 2, h / 2 + 2, t, f, c + (255,))
+        s.img = im.rotate(-7, resample=Image.BICUBIC, expand=True)
+    def sprite(s, p): return s.at(s.img, s.e.get('x', 540), s.e.get('y', 1000))
+
+
+class Marca(El):
+    """Fechamento: barras da marca + STEADY MONEY + chamada para seguir."""
+    def __init__(s, e):
+        super().__init__(e); im = Image.new('RGBA', (W, 600), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        hs = [150, 210, 180, 140]; bw, gap = 60, 24; x0 = W / 2 - (4 * bw + 3 * gap) / 2; b = 260
+        for i, hh in enumerate(hs):
+            x = x0 + i * (bw + gap); d.rounded_rectangle((x, b - hh, x + bw, b), 9, fill=(GOLD if i == 1 else NAVY) + (255,))
+        d.rounded_rectangle((x0 - 18, b + 14, x0 + 4 * bw + 3 * gap + 18, b + 24), 5, fill=NAVY + (255,))
+        centro_txt(d, W / 2, b + 110, 'STEADY MONEY', LO(84), NAVY + (255,))
+        im.alpha_composite(faixa_img(e.get('texto', 'Segue @steadymoneybr'), 'gold', 58), (int(W / 2 - 330), b + 190))
+        s.img = im.crop(im.getbbox())
+    def sprite(s, p): return s.at(s.img, W / 2, s.e.get('y', 760))
+
+
+TIPOS = {'faixa': Faixa, 'texto': Texto, 'cards': Cards, 'barras': Barras, 'medidor': Medidor, 'linhas': Linhas,
+         'numero': Numero, 'lista': Lista, 'steady': Steady, 'selo': Selo, 'marca': Marca}
+
+
+# ---------- fala, palavras e tempos ----------
+def palavras(fala):
+    """'O *pré-fixado* é taxa fixa' -> [('O',False),('PRÉ-FIXADO',True),...]. *...* = dourado na legenda."""
+    out, hl = [], False
+    for tok in fala.split():
+        a = tok.startswith('*'); z = tok.rstrip('.,!?;:').endswith('*')
+        if a: hl = True
+        out.append((tok.replace('*', ''), hl))
+        if z: hl = False
+    return out
+
+
+def limpa(fala): return fala.replace('*', '')
+
+
+def tempos_estimados(ws, dur):
+    pesos = [len(w) + 2 + (6 if w[-1] in '.,!?;:' else 0) for w, _ in ws]; tot = sum(pesos); t = 0.05; out = []
+    for p in pesos: out.append(t); t += (dur - 0.1) * p / tot
+    return out
+
+
+def tempos_alinhados(ws, al):
+    """alignment da ElevenLabs (por caractere) -> instante de início de cada palavra."""
+    chars, st = al['characters'], al['character_start_times_seconds']; out, i = [], 0
+    for w, _ in ws:
+        while i < len(chars) and chars[i].isspace(): i += 1
+        out.append(st[i] if i < len(st) else (out[-1] if out else 0)); i += len(w)
+    return out
+
+
+def blocos(ws, maxc=17, maxw=3):
+    """Agrupa palavras em trechos de legenda (até 3 palavras / ~17 letras; quebra em pontuação)."""
+    out, cur = [], []
+    for i, (w, h) in enumerate(ws):
+        if cur and (len(cur) >= maxw or sum(len(x[1][0]) + 1 for x in cur) + len(w) > maxc):
+            out.append(cur); cur = []
+        cur.append((i, (w, h)))
+        if w[-1] in '.,!?;:': out.append(cur); cur = []
+    if cur: out.append(cur)
+    return out
+
+
+_capc = {}
+def legenda_img(bl):
+    key = tuple((w, h) for _, (w, h) in bl)
+    if key in _capc: return _capc[key]
+    toks = [(w.upper().rstrip(':;'), h) for _, (w, h) in bl]
+    size = 108; f = A(size)
+    while size > 60 and tw(' '.join(t for t, _ in toks), f) > 980: size -= 4; f = A(size)
+    sp = tw(' ', f); tot = sum(tw(t, f) for t, _ in toks) + sp * (len(toks) - 1)
+    im = Image.new('RGBA', (int(tot + 40), int(size * 1.5)), (0, 0, 0, 0)); d = ImageDraw.Draw(im); x = 20
+    for t, h in toks:
+        d.text((x, size * 0.75), t, font=f, fill=(GOLD_L if h else WHITE) + (255,), anchor='lm', stroke_width=9, stroke_fill=NAVY + (255,))
+        x += tw(t, f) + sp
+    _capc[key] = im
+    return im
+
+
+# ---------- montagem ----------
+def key(e): return json.dumps({k: v for k, v in e.items() if k != 'em'}, sort_keys=True, ensure_ascii=False)
+
+
+def preparar(rot, pasta):
+    """Narração (com tempos por palavra) e duração de cada cena."""
+    voz = narracao.ativa(); cenas = []
+    for i, c in enumerate(rot['cenas']):
+        ws = palavras(c['fala']); mp3, al = None, None
+        if voz:
+            try:
+                mp3, al = narracao.tts_ts(limpa(c['fala']), pasta)
+            except Exception as ex:
+                print(f'cena {i + 1}: timestamps falharam ({ex}); usando fala sem alinhamento')
+                mp3 = narracao.tts(limpa(c['fala']), pasta)
+        if mp3:
+            da = narracao.duracao(mp3); dur = max(c.get('min', 0), da + c.get('pausa', 0.25))
+            ts = tempos_alinhados(ws, al) if al else tempos_estimados(ws, da)
+        else:
+            da = len(ws) / 2.7 + 0.2; dur = max(c.get('min', 0), da + c.get('pausa', 0.25)); ts = tempos_estimados(ws, da)
+        cenas.append(dict(c=c, ws=ws, ts=ts, dur=dur, mp3=mp3))
+    return cenas, voz
+
+
+def montar(cenas):
+    """Cria os objetos de cada cena e descobre quais já estavam na cena anterior (não animam de novo)."""
+    ant = set()
+    for k in cenas:
+        els = []
+        for e in k['c'].get('visual', []):
+            o = TIPOS[e['tipo']](e); em = e.get('em', 0)
+            o.t0 = 0 if key(e) in ant else (k['ts'][min(em, len(k['ts']) - 1)] if isinstance(em, int) else float(em))
+            o.novo = key(e) not in ant
+            if e['tipo'] == 'lista':
+                o.t_itens = [k['ts'][min(it.get('em', 0), len(k['ts']) - 1)] if o.novo else 0 for it in e['itens']]
+            els.append(o)
+        k['els'] = els; ant = {key(e) for e in k['c'].get('visual', [])}
+        k['blocos'] = blocos(k['ws'])
+
+
+def quadro(bg, k, t, legenda=True):
+    fr = bg.copy().convert('RGBA')
+    for o in k['els']:
+        if isinstance(o, Lista):
+            y = o.e.get('y', 420)
+            for im, t0 in zip(o.imgs, o.t_itens):
+                q = (t - t0) / POP
+                if q < 0: break
+                kk = 0.7 + 0.3 * back(q) if q < 1 else 1
+                ii = im.resize((int(im.width * kk), int(im.height * kk)), Image.BICUBIC) if kk != 1 else im
+                fr.alpha_composite(ii, (int(W / 2 - ii.width / 2), int(y + 60 - ii.height / 2))); y += 135
+            continue
+        q = (t - o.t0) / o.dur if o.novo else 1.0
+        if q < 0: continue
+        im, x, y = o.sprite(min(1.0, q))
+        if o.novo and isinstance(o, (Faixa, Texto, Steady, Selo, Marca, Numero)) and q < POP / o.dur:
+            kk = 0.6 + 0.4 * back(q * o.dur / POP)
+            cx, cy = x + im.width / 2, y + im.height / 2
+            im = im.resize((max(1, int(im.width * kk)), max(1, int(im.height * kk))), Image.BICUBIC)
+            x, y = int(cx - im.width / 2), int(cy - im.height / 2)
+        if x >= 0 and y >= 0: fr.alpha_composite(im, (x, y))
+        else: fr.paste(im, (x, y), im)
+    if legenda:
+        ativo = None
+        for b in k['blocos']:
+            if k['ts'][b[0][0]] <= t: ativo = b
+        if ativo:
+            im = legenda_img(ativo); q = (t - k['ts'][ativo[0][0]]) / 0.12
+            if q < 1:
+                kk = 1.12 - 0.12 * ease(q); im = im.resize((int(im.width * kk), int(im.height * kk)), Image.BICUBIC)
+            fr.alpha_composite(im, (int(W / 2 - im.width / 2), int(CAP_Y - im.height / 2)))
+    return fr.convert('RGB')
+
+
+def capa(bg, k, rot, path):
+    """capa-video.jpg: o gancho já montado (como no Reel de referência) + etiqueta da categoria, na zona segura do TikTok."""
+    im = quadro(bg, k, 99, legenda=False)
+    from PIL import ImageChops
+    dif = ImageChops.difference(im, bg).convert('L').point(lambda v: 255 if v > 18 else 0)
+    bb = dif.getbbox() or (0, 120, W, 1200)
+    bloco = im.crop((max(0, bb[0] - 30), max(0, bb[1] - 30), min(W, bb[2] + 30), min(H, bb[3] + 30)))
+    kk = min(1.0, 980 / bloco.width, 860 / bloco.height)
+    bloco = bloco.resize((int(bloco.width * kk), int(bloco.height * kk)), Image.LANCZOS)
+    out = bg.copy(); out.paste(bloco, ((W - bloco.width) // 2, int(950 - bloco.height / 2)))
+    d = ImageDraw.Draw(out); c = cat(rot)
+    et = faixa_img(label(rot), 'gold', 58); out.paste(et, (int(W / 2 - et.width / 2), 400), et)
+    centro_txt(d, W / 2, 1490, 'STEADY MONEY', LO(52), NAVY)
+    out.save(path, 'JPEG', quality=92)
+
+
+def render(rot_path, out, check=False):
+    rot = json.load(open(rot_path, encoding='utf-8')); pasta = os.path.dirname(os.path.abspath(rot_path))
+    cenas, voz = preparar(rot, pasta); montar(cenas); bg = fundo()
+    capa(bg, cenas[0], rot, os.path.join(pasta, 'capa-video.jpg'))
+    total = sum(k['dur'] for k in cenas)
+    print(f'{len(cenas)} cenas, {total:.1f} s, narração: {"sim" if voz else "NÃO (sem ELEVENLABS_API_KEY)"}')
+    if check:
+        for i, k in enumerate(cenas):
+            quadro(bg, k, k['dur'] - 0.05).save(os.path.join(pasta, f'video-check{i + 1}.jpg'), quality=85)
+        return
+    mudo = tempfile.mktemp(suffix='.mp4')
+    p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
+                          '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
+                          '-pix_fmt', 'yuv420p', mudo], stdin=subprocess.PIPE)
+    falas, T = [], 0.0
+    for k in cenas:
+        if k['mp3']: falas.append((T, k['mp3']))
+        n = int(round(k['dur'] * FPS)); ult = None
+        for f in range(n):
+            t = f / FPS
+            parado = all((not o.novo) or t > o.t0 + o.dur + 0.05 for o in k['els']) and \
+                     all(t > tt + POP for o in k['els'] if isinstance(o, Lista) for tt in o.t_itens)
+            bid = next((b[0][0] for b in reversed(k['blocos']) if k['ts'][b[0][0]] <= t), -1)
+            sig = (bid, t - (k['ts'][bid] if bid >= 0 else 0) > 0.13)
+            if not (parado and ult and ult[0] == sig):
+                ult = (sig, quadro(bg, k, t).tobytes())
+            p.stdin.write(ult[1])
+        T += n / FPS
+    p.stdin.close(); p.wait()
+    trilha = os.path.join(ROOT, 'assets', 'trilha-padrao.m4a')
+    if falas:
+        narracao.mixar(mudo, out, falas, T, trilha)
+    else:
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mudo, '-stream_loop', '-1', '-i', trilha,
+                        '-filter_complex', f'[1:a]atrim=0:{T},afade=t=out:st={max(0, T - 2)}:d=2,loudnorm=I=-25:TP=-5:LRA=7[a]',
+                        '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-shortest',
+                        '-movflags', '+faststart', out], check=True)
+    os.remove(mudo)
+    print(f'{out}: {T:.1f} s')
+
+
+if __name__ == '__main__':
+    render(sys.argv[1], sys.argv[2], '--check' in sys.argv)
