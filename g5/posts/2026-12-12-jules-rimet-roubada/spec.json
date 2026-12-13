@@ -1,0 +1,72 @@
+{
+ "formato": "curiosidade",
+ "tag": "Curiosidade · Taça Jules Rimet",
+ "vtag": "Taça Jules Rimet",
+ "kicker": "A taça que sumiu duas vezes",
+ "hook": "Roubada<br>duas vezes.",
+ "lead": "A Jules Rimet, taça da Copa do Mundo, foi roubada em Londres e no Rio. Na primeira, quem achou foi um cachorro. Na segunda, ninguém achou.",
+ "date": "12.12.2026",
+ "source": "Wikipedia / A Bola / Trivela / Lance",
+ "slides": [
+  {
+   "tag": "1 de 4 · O 1º roubo",
+   "big": "1966",
+   "title": "roubada em Londres",
+   "text": "Em 20/03/1966, meses antes da Copa na Inglaterra, a taça sumiu de uma exposição no Westminster Central Hall."
+  },
+  {
+   "tag": "2 de 4 · O herói",
+   "big": "7 dias",
+   "title": "e um cachorro achou",
+   "text": "Em 27/03, o cachorro Pickles farejou um pacote embaixo de uma cerca viva, no sul de Londres. Era a taça, embrulhada em jornal."
+  },
+  {
+   "tag": "3 de 4 · Pra sempre",
+   "big": "3",
+   "title": "títulos e a taça ficou aqui",
+   "text": "Com o tri no México, em 1970, o Brasil ganhou a posse definitiva da Jules Rimet."
+  },
+  {
+   "tag": "4 de 4 · O 2º roubo",
+   "big": "1983",
+   "title": "e nunca mais apareceu",
+   "text": "Em 19/12/1983, ladrões renderam o vigia e levaram a taça da sede da CBF, no Rio. Nem o apelo de Pelé adiantou. Sobrou uma réplica."
+  }
+ ],
+ "cta": "Você acha que a taça ainda existe em algum lugar?",
+ "beats": [
+  {
+   "big": "ROUBADA<br>2 VEZES",
+   "small": "a taça da Copa do Mundo"
+  },
+  {
+   "big": "LONDRES<br>1966",
+   "small": "sumiu de uma exposição"
+  },
+  {
+   "big": "7 DIAS",
+   "small": "sumida, com a Copa chegando"
+  },
+  {
+   "big": "PICKLES",
+   "small": "o cachorro que achou a taça"
+  },
+  {
+   "big": "TRI EM 1970",
+   "small": "e a taça ficou com o Brasil"
+  },
+  {
+   "big": "RIO<br>1983",
+   "small": "roubada da sede da CBF"
+  },
+  {
+   "big": "NUNCA MAIS<br>APARECEU",
+   "small": "o Brasil ficou com uma réplica"
+  },
+  {
+   "big": "VOCÊ<br>SABIA?",
+   "small": "Comenta e segue a G5"
+  }
+ ],
+ "theme": "azul"
+}
