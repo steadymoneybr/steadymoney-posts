@@ -95,13 +95,30 @@ Atualizado pela análise semanal (toda segunda). Uma linha por aprendizado, com 
 - 2026-12-07: golpe saturou: 3 golpes em 7 dias, média 137 (Pix 119, valores a receber 108, robô 185), contra 479–683 dos golpes de 16–17/11. Golpe em slides perdeu 2 de 2 e golpe batido (comprovante falso, dinheiro esquecido) não segura nem com laço aberto.
 - 2026-12-07: comentários seguem quase zero (1 em 7 vídeos, no Crédito x débito) e o Metricool continua sem taxa de conclusão e tempo médio assistido.
 
+## Semana 07 a 13/12/2026 (Metricool em 14/12; o vídeo de 14/12 sai hoje às 19h e entra na próxima)
+| Vídeo | Formato | Categoria | Duração | Views | Curtidas | Coment. | Compart. |
+|---|---|---|---|---|---|---|---|
+| Sua ação de R$ 1.000 virou R$ 500. Quanto falta pra voltar? (08/12) | slides explicativo + gancho + narração | mito | 74 s | 310 | 16 | 0 | 0 |
+| Rendeu 10%: ganhou R$ 100 mesmo? (11/12) | Steady narrado | confronto | 32 s | 161 | 13 | 0 | 0 |
+| Pegou R$ 10 mil a 3%. Paga 3% ou 4%? (13/12, 1 dia) | EXPLICATIVO animado (1º) | confronto | 48 s | 150 | 11 | 0 | 0 |
+| Imóvel de R$ 300 mil: quanto paga além da parcela? (09/12) | Steady narrado | confronto | 31 s | 149 | 18 | 0 | 0 |
+| Pegou R$ 5 mil: devolve R$ 6,2 mil ou R$ 10 mil? (07/12) | Steady narrado | confronto | 31 s | 96 | 6 | 0 | 0 |
+| Pagou R$ 800 e ainda deve? (boleto falso, 10/12) | slides explicativo + gancho + narração | golpe | 74 s | 94 | 3 | 0 | 0 |
+| Pagou só o mínimo? A dívida caiu quanto? (12/12) | slides explicativo + gancho + narração | mito | 75 s | 93 | 2 | 0 | 0 |
+
+- 2026-12-14: semana com 1.053 views em 7 vídeos (média 150, -10% contra os 166 da semana anterior medidos com a mesma idade; 4ª queda seguida: 251 → 206 → 166 → 150). Seguidores 104 → 116 (+12, contra +18, +25 e +20): desacelerou de novo.
+- 2026-12-14: só mito com perda em reais passa de 300: Ação "R$ 1.000 virou R$ 500. Quanto falta pra voltar?" 310, e a cauda longa é toda de mito (Ganhar mais 124 → 353, Consórcio 327 → 474 em 1 semana). Tema de cartão/fatura falhou 2 de 2: Pagar o mínimo 93 e Rotativo 88.
+- 2026-12-14: confronto no Steady perdeu 3 de 3 mesmo com número no gancho (Empréstimo 96, Aluguel 149, Juro real 161; média 135), mas com curtidas altas (Aluguel 12,1%, Juro real 8,1%): quem vê gosta, o tema não puxa o clique. O teste "mito no dia do Steady" não rodou (os 3 Steady foram confronto).
+- 2026-12-14: golpe em slides perdeu 3 de 3 (Pix 119, valores a receber 109, boleto 94). Slides explicativos de 74–75 s fizeram média 166 (contra 130 dos slides de ~30 s): a duração maior não derrubou o alcance, mas 2 dos 3 foram os piores da semana; sem retenção não dá para separar tema de duração.
+- 2026-12-14: 1º explicativo animado (CET x taxa, confronto, 48 s) fez 150 views e 7,3% de curtidas em 1 dia, acima de Ganhar mais (124) e abaixo de Poupança (192) com a mesma idade. Cedo para julgar. Comentários e compartilhamentos: 0 e 0 em 7 vídeos; Metricool segue sem retenção.
+
 ## Testes em andamento
-- VALIDADO em 23/11/2026: narração (Lucas) + vídeo de 27–32 s. Continua padrão (todos os vídeos de 30/11–06/12 tinham 28–32 s; duração não explica a diferença entre eles).
-- VALIDADO em 23/11/2026: gancho de texto + `ritmo` 0,85 nos slides. Continua, mas os slides perderam 3 semanas seguidas para o Steady (130 x 215 em 30/11–06/12): o limite agora é o formato, não o gancho.
-- REPROVADO em 30/11/2026: pedido de comentário no meio do vídeo. Fica 1 pedido só, no fim (1 comentário em 7 vídeos em 30/11–06/12). Ainda falta o número de comentários do TikTok Studio para descartar falha do Metricool.
-- REPROVADO em 30/11/2026: "2 golpes por semana". Em 30/11–06/12 saíram 3 golpes e a média caiu para 137. A partir de 08/12: no máximo 1 golpe por semana, só golpe pouco conhecido com número, de preferência no dia do Steady.
-- MANTIDO: fim dos reposts puros (nenhum em 30/11–06/12). Repost refeito com gancho + narração ainda não testado; candidatos: Regra dos 4% (634) e Poupança (392).
-- PARCIAL em 07/12/2026: gancho em laço aberto com valor em reais. Funcionou no Steady (Consórcio 327, Robô 185), não salvou os slides (108–170) nem golpe batido. Continua padrão; meta de média 250+ não batida (166).
-- A partir de 08/12/2026: priorizar mito no dia do Steady (crença que custa dinheiro + "quanto você paga/perde?" em reais). Medir em 14/12 contra os 327 do Consórcio.
-- A partir de 08/12/2026: nos slides, `l1` do gancho em até 2 linhas (~35 caracteres); os de 3 linhas com vários números (valores a receber 108, Tesouro 170) não seguraram. Medir em 14/12.
-- PROPOSTO ao Vini em 07/12/2026: 1 semana com Steady todo dia no TikTok (o carrossel do Instagram continua igual). Depende da aprovação dele, porque a alternância é regra do CLAUDE.md.
+- EM TESTE desde 13/12/2026: vídeo EXPLICATIVO animado (40–60 s) como formato único. Medir em 21/12 com 7 vídeos: meta média 250+ (semana de 07–13/12: 150; Steady narrado fazia 215–362). Pedir ao Vini retenção do TikTok Studio do CET (48 s) para calibrar a duração.
+- A partir de 15/12/2026: cena 1 do explicativo de preferência com MITO + perda em reais (crença que custa dinheiro: "R$ X virou R$ Y. Quanto falta?"). Confronto só quando a resposta contraria a intuição; confronto "técnico" (juro real, CET, aluguel) ficou em 96–161.
+- A partir de 15/12/2026: pausa em temas de cartão/fatura/rotativo (2 falhas: 88 e 93). O cheque especial de 14/12 é do mesmo grupo: se ficar abaixo de 150, confirma.
+- VALIDADO em 23/11/2026: narração (Lucas). Continua no explicativo.
+- REPROVADO em 30/11/2026: pedido de comentário no meio do vídeo. 1 pedido só, no fim. Comentários seguem 0 (0 em 7 vídeos em 07–13/12); falta o número do TikTok Studio para descartar falha do Metricool.
+- MANTIDO: no máximo 1 golpe por semana, só golpe pouco conhecido com número. Golpe em slides perdeu 3 de 3; no explicativo, ainda não testado.
+- MANTIDO: fim dos reposts puros. Repost refeito (agora como explicativo) ainda não testado; candidatos: Regra dos 4% (635), Consórcio (474), Poupança (392), Ganhar mais (353).
+- ENCERRADO em 14/12/2026: `l1` do gancho dos slides em até 2 linhas. Inconclusivo (Ação 310 x boleto 94 e mínimo 93, todos curtos): o tema pesou mais que o tamanho. Os slides saíram do TikTok em 13/12.
+- ENCERRADO em 14/12/2026: "mito no dia do Steady" e "Steady todo dia" (proposta de 07/12). Substituídos pelo explicativo animado (decisão do Vini em 13/12).
