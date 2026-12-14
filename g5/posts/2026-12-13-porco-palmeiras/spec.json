@@ -1,0 +1,72 @@
+{
+ "formato": "curiosidade",
+ "tag": "Curiosidade · Palmeiras",
+ "vtag": "Apelido do Palmeiras",
+ "kicker": "De provocação a mascote",
+ "hook": "Era<br>xingamento.",
+ "lead": "O porco, hoje o grito da torcida do Palmeiras, nasceu como provocação dos rivais. Levou 17 anos pra virar festa.",
+ "date": "13.12.2026",
+ "source": "Palmeiras / Lance / Flashscore / Gazeta SP",
+ "slides": [
+  {
+   "tag": "1 de 4 · A origem",
+   "big": "1969",
+   "title": "o voto que gerou o apelido",
+   "text": "O Corinthians perdeu 2 jogadores num acidente e pediu pra inscrever substitutos fora do prazo. O Palmeiras foi o único clube a votar contra."
+  },
+  {
+   "tag": "2 de 4 · A provocação",
+   "big": "17 anos",
+   "title": "ouvindo \"porco\" dos rivais",
+   "text": "Os dirigentes palmeirenses passaram a ser chamados de \"porcos\", e as torcidas rivais adotaram o apelido pra provocar."
+  },
+  {
+   "tag": "3 de 4 · A virada",
+   "big": "1x0",
+   "title": "no Santos, com \"Dá-lhe, porco!\"",
+   "text": "Em 29/10/1986, no Pacaembu, pelo Brasileiro, gol de Mirandinha. A torcida assumiu o apelido, ideia do diretor de marketing João Roberto Gobbato."
+  },
+  {
+   "tag": "4 de 4 · Oficial",
+   "big": "2016",
+   "title": "o porco vira mascote oficial",
+   "text": "Em 1986, a Placar pôs na capa o meia Jorginho segurando um porco. Em 2016, o clube oficializou o mascote: o Porco Gobbato."
+  }
+ ],
+ "cta": "Qual apelido de clube brasileiro tem a melhor história?",
+ "beats": [
+  {
+   "big": "ERA<br>XINGAMENTO",
+   "small": "o porco do Palmeiras"
+  },
+  {
+   "big": "1969",
+   "small": "o único voto contra o Corinthians"
+  },
+  {
+   "big": "PORCOS",
+   "small": "o apelido dos rivais pegou"
+  },
+  {
+   "big": "17 ANOS",
+   "small": "ouvindo a provocação"
+  },
+  {
+   "big": "1986",
+   "small": "a torcida assume o apelido"
+  },
+  {
+   "big": "DÁ-LHE,<br>PORCO!",
+   "small": "1x0 no Santos, no Pacaembu"
+  },
+  {
+   "big": "2016",
+   "small": "vira mascote oficial"
+  },
+  {
+   "big": "VOCÊ<br>SABIA?",
+   "small": "Comenta e segue a G5"
+  }
+ ],
+ "theme": "escuro"
+}

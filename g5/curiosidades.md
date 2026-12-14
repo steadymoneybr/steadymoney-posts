@@ -24,13 +24,14 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 | 2026-12-09 | Resposta Histórica do Vasco: campeão carioca de 1923 no 1º ano na elite (3x2 São Cristóvão, 12/08/1923) com time de negros e operários; em 1924 a AMEA (clubes da elite) exigiu excluir 12 jogadores (7 do 1º quadro, 5 do 2º) por "padrões morais"; ofício nº 261 de 07/04/1924, assinado por José Augusto Prestes, recusou e desistiu da AMEA; Vasco campeão de 1924 na LMDT; São Januário inaugurado em 21/04/1927, pago por sócios e torcedores, maior estádio do Brasil na época | Goal, Trivela, NetVasco, Lance, IstoÉ |
 | 2026-12-10 | Renato Sá, carrasco das invencibilidades: Botafogo 52 jogos invicto de 21/09/1977 a 16/07/1978 (31V, 21E), maior do futebol brasileiro; caiu em 20/07/1978, Grêmio 3x0 no Maracanã, Brasileirão, Renato Sá 2 gols + 1 assistência; em 03/06/1979, já no Botafogo, fez o gol do 1x0 sobre o Flamengo (aos 9', Carioca, 139.098 no Maracanã), que vinha de 52 invicto | Lance, FogãoNET, NSC Total, Museu da Pelada, DataFogo, Flavilidades |
 | 2026-12-12 | Taça Jules Rimet roubada 2 vezes: 20/03/1966 sumiu de exposição no Westminster Central Hall (Londres), achada 7 dias depois (27/03) pelo cachorro Pickles, embrulhada em jornal embaixo de cerca viva no sul de Londres; Brasil ganhou a posse definitiva com o tri de 1970; 19/12/1983 ladrões renderam o vigia e levaram a taça da sede da CBF no Rio; apelo de Pelé; nunca recuperada, Brasil ficou com réplica | Wikipedia, FIFA, A Bola, Trivela, Lance, Estado de Minas |
+| 2026-12-13 | Apelido Porco do Palmeiras: em 1969 o Corinthians perdeu Lidu e Eduardo num acidente e pediu pra inscrever substitutos fora do prazo, Palmeiras único clube contra (votação 03/05/1969); dirigentes chamados de "porcos", rivais adotaram; 17 anos depois, 29/10/1986, Palmeiras 1x0 Santos no Pacaembu (Brasileiro, gol de Mirandinha), torcida assume o "Dá-lhe, porco!", ideia do diretor de marketing João Roberto Gobbato; capa da Placar 1986 com Jorginho segurando um porco; mascote oficial Gobbato em 2016 | palmeiras.com.br, Lance, Flashscore, Gazeta SP |
 
 ## Banco de ideias (confirmar os números antes de usar)
 - A Copa de 1950 não teve final (quadrangular) e o Maracanazo (já pronta em g5/exemplo-curiosidade/)
 - Maior goleada da história das Copas (Hungria 10x1 já usado em 29/11/2026)
 - Gol mais rápido da história das Copas (já usado em 21/11/2026)
 - O recorde de gols numa única Copa (Fontaine já usado em 02/12/2026)
-- Origem dos apelidos de clubes brasileiros (Urubu já usado em 24/11/2026; sobram Porco, Peixe, Timão…)
+- Origem dos apelidos de clubes brasileiros (Urubu já usado em 24/11/2026; Porco em 13/12/2026; sobram Peixe, Timão…)
 - Jogador com mais jogos pela Seleção Brasileira
 - Clube com mais títulos brasileiros e a história das unificações de 2010
 - Roubos da taça Jules Rimet já usados em 12/12/2026
