@@ -1,0 +1,30 @@
+📊 R$ 1.000 no cheque especial por 1 ano: vira R$ 1.960 ou R$ 2.518? A resposta é: R$ 2.518, e ainda sem contar o IOF. Neste post eu te mostro a conta. 👇
+
+Muita gente vê "8% ao mês" e faz 8 x 12 = 96% ao ano. Mas o cheque especial não funciona assim: o juro que você não paga entra na dívida e passa a pagar juro também. 🧠
+
+🟡 O QUE É
+Um empréstimo automático ligado à sua conta. Quando o saldo fica negativo, o banco cobre e cobra juros por dia de uso, debitados no mês seguinte, com IOF por cima. Pela regra do Banco Central, os juros têm teto de 8% ao mês (cerca de 152% ao ano), e grandes bancos cobram esse teto.
+
+🟢 O JURO SOBRE JURO
+Se você não cobre o saldo, os juros do mês viram dívida. No mês seguinte, os 8% incidem sobre a dívida maior. É por isso que 8% ao mês não dá 96% ao ano, e sim cerca de 152%.
+
+🧮 A CONTA (exemplo hipotético com R$ 1.000 no vermelho, por 12 meses, sem nenhum depósito, juros de 8% ao mês, sem contar o IOF):
+• Conta simples (8% x 12) → R$ 1.960
+• Conta real (juro sobre juro) → R$ 2.518, R$ 558 a mais
+• ⚖️ Regra de bolso: a 8% ao mês, a dívida dobra em cerca de 9 meses
+
+💡 A pergunta certa, então, não é "quanto é 8%?". É: por quanto tempo esse dinheiro vai ficar no vermelho?
+
+⚠️ A PEGADINHA: o limite parece saldo
+Muitos apps mostram o limite do cheque especial somado ao seu saldo, como "saldo disponível". Esse dinheiro não é seu: é empréstimo do banco, e, em geral, cobra juros desde o primeiro dia.
+
+📌 RESUMINDO
+🟡 Cheque especial: empréstimo automático, até 8% ao mês.
+🟢 Juro sobre juro: R$ 1.000 viram R$ 2.518 em 1 ano.
+Usou? Cubra o quanto antes. Se usar mais de 15% do limite por 30 dias seguidos, pela autorregulação dos bancos você recebe a oferta de parcelar com juros menores: peça e compare o CET.
+
+💬 Comenta aqui: você já usou o cheque especial? Sim ou não?
+
+Salva esse post pra consultar quando a conta ficar no vermelho 📎
+
+#EducaçãoFinanceira #ChequeEspecial #JurosCompostos #FinançasPessoais #DicasFinanceiras

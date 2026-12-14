@@ -1,0 +1,396 @@
+{
+ "titulo": "R$ 1.000 no cheque especial: R$ 1.960 ou R$ 2.518?",
+ "category": "conceito",
+ "tag": "Educação Financeira",
+ "cenas": [
+  {
+   "fala": "Mil reais no cheque especial, em um ano: *mil, novecentos e sessenta* ou *dois mil, quinhentos e dezoito*?",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Cheque especial: 1 ano"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Resposta A",
+       "valor": "R$ 1.960",
+       "nota": "em 1 ano",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Resposta B",
+       "valor": "R$ 2.518",
+       "nota": "em 1 ano",
+       "cor": "vermelho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "O juro vai até *oito por cento ao mês*, o teto do Banco Central. Parece pouco, mas tem *pegadinha*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Cheque especial: 1 ano"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Resposta A",
+       "valor": "R$ 1.960",
+       "nota": "em 1 ano",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Resposta B",
+       "valor": "R$ 2.518",
+       "nota": "em 1 ano",
+       "cor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Pegadinha",
+     "y": 1010,
+     "em": 18
+    }
+   ]
+  },
+  {
+   "fala": "É um *empréstimo automático*: entra quando a conta fica *negativa*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "O que é"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Seu saldo",
+       "valor": "R$ 0",
+       "nota": "acabou",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Na conta",
+       "valor": "-R$ 1.000",
+       "nota": "dívida com o banco",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P13",
+     "altura": 330,
+     "base": 1180,
+     "em": 9
+    }
+   ]
+  },
+  {
+   "fala": "Os juros correm *por dia*, vêm no mês seguinte, e ainda tem *IOF*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Como cobra"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Juros por dia de uso",
+       "cor": "vermelho",
+       "em": 1
+      },
+      {
+       "texto": "Cobrados no mês seguinte",
+       "cor": "vermelho",
+       "em": 5
+      },
+      {
+       "texto": "IOF por cima",
+       "cor": "vermelho",
+       "em": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Não cobriu? O juro *entra na dívida* e você paga *juro sobre juro*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Juro sobre juro",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P26",
+     "altura": 600,
+     "base": 1160,
+     "x": 360
+    },
+    {
+     "tipo": "selo",
+     "texto": "Bola de neve",
+     "cor": "vermelho",
+     "x": 790,
+     "y": 700,
+     "em": 9
+    }
+   ]
+  },
+  {
+   "fala": "Na prática: *mil reais* no vermelho por *um ano*, sem cobrir.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Na prática"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Dívida",
+       "valor": "R$ 1.000",
+       "nota": "no vermelho",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Prazo",
+       "valor": "12",
+       "nota": "meses",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Juros",
+       "valor": "8%",
+       "nota": "ao mês",
+       "cor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P28",
+     "altura": 330,
+     "base": 1180,
+     "em": 2
+    }
+   ]
+  },
+  {
+   "fala": "Viram *dois mil, quinhentos e dezoito*. E sem contar o IOF.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Depois de 1 ano"
+    },
+    {
+     "tipo": "numero",
+     "de": 1000,
+     "ate": 2518,
+     "prefixo": "R$ ",
+     "rotulo": "sem contar o IOF",
+     "y": 680
+    },
+    {
+     "tipo": "steady",
+     "pose": "P36",
+     "altura": 320,
+     "base": 1200,
+     "x": 860,
+     "em": 7
+    }
+   ]
+  },
+  {
+   "fala": "Na conta simples, oito vezes doze, seriam mil, novecentos e sessenta. *Quinhentos e cinquenta e oito* a mais.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Simples x real"
+    },
+    {
+     "tipo": "barras",
+     "max": 2700,
+     "altura": 420,
+     "y": 1110,
+     "itens": [
+      {
+       "rotulo": "Conta simples",
+       "valor": 1960,
+       "texto": "R$ 1.960",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Conta real",
+       "valor": 2518,
+       "texto": "R$ 2.518",
+       "cor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "+ R$ 558",
+     "cor": "vermelho",
+     "x": 780,
+     "y": 480,
+     "em": 11
+    }
+   ]
+  },
+  {
+   "fala": "Regra de bolso: a oito por cento ao mês, a dívida *dobra* em *nove meses*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A regra"
+    },
+    {
+     "tipo": "linhas",
+     "y": 400,
+     "rotulos_x": [
+      "Hoje",
+      "12 meses"
+     ],
+     "series": [
+      {
+       "rotulo": "Dívida (R$)",
+       "valores": [
+        1000,
+        1260,
+        1587,
+        1999,
+        2518
+       ],
+       "cor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Dobra em 9 meses",
+     "cor": "vermelho",
+     "y": 1090,
+     "em": 11
+    }
+   ]
+  },
+  {
+   "fala": "Atenção: muito app soma o *limite* ao saldo. Esse dinheiro *não é seu*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A pegadinha",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P32",
+     "altura": 600,
+     "base": 1160,
+     "x": 360
+    },
+    {
+     "tipo": "selo",
+     "texto": "Limite não é saldo",
+     "x": 700,
+     "y": 520,
+     "em": 5
+    }
+   ]
+  },
+  {
+   "fala": "Usou? Cubra *rápido*. Passou de um mês? Peça pra *parcelar* e compare o custo.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A saída",
+     "cor": "verde"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Cubra o negativo rápido",
+       "cor": "verde",
+       "em": 1
+      },
+      {
+       "texto": "30 dias? Peça parcelamento",
+       "cor": "verde",
+       "em": 7
+      },
+      {
+       "texto": "Compare o CET",
+       "cor": "verde",
+       "em": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Já caiu no cheque especial? Comenta *sim* ou *não*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Cheque especial: 1 ano"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Resposta A",
+       "valor": "R$ 1.960",
+       "nota": "em 1 ano",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Resposta B",
+       "valor": "R$ 2.518",
+       "nota": "em 1 ano",
+       "cor": "vermelho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money pra aprender mais.",
+   "visual": [
+    {
+     "tipo": "marca",
+     "y": 560
+    },
+    {
+     "tipo": "steady",
+     "pose": "P10",
+     "altura": 330,
+     "base": 1180
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Cheque especial:<br>quanto custa?",
+   "sub": "8% ao mês parece pouco.<br>Em 1 ano, vira cerca de 152%.",
+   "category": "conceito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Cheque especial",
+   "big": "O que é",
+   "sub": "Um empréstimo automático",
+   "bullets": [
+    "É um limite extra ligado à sua conta",
+    "Entra sozinho quando o saldo fica negativo",
+    "Não é dinheiro seu: é crédito do banco",
+    "Em geral, cobra juros desde o 1º dia"
+   ],
+   "quote": "Saldo negativo<br>é dívida."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Cheque especial",
+   "big": "8% ao mês",
+   "sub": "O teto dos juros",
+   "bullets": [
+    "O Banco Central limita os juros a 8% ao mês",
+    "Grandes bancos cobram esse teto",
+    "Os juros correm por dia de uso",
+    "E ainda tem IOF por cima"
+   ],
+   "quote": "8% parece pouco.<br>Mas é por mês."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Cheque especial",
+   "big": "152%",
+   "sub": "O juro sobre juro",
+   "bullets": [
+    "8% x 12 daria 96% ao ano",
+    "Mas o juro não pago vira dívida",
+    "E essa dívida nova também paga juros",
+    "Resultado: cerca de 152% ao ano"
+   ],
+   "quote": "No cheque especial,<br>o juro cobra juro."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Cheque especial",
+   "big": "R$ 2.518",
+   "sub": "Exemplo na prática",
+   "bullets": [
+    "R$ 1.000 no vermelho por 12 meses",
+    "A 8% ao mês, sem contar o IOF",
+    "Na conta simples: R$ 1.960",
+    "Na real: R$ 2.518, R$ 558 a mais"
+   ],
+   "quote": "Em 9 meses,<br>a dívida já dobrou."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Cheque especial",
+   "big": "A saída",
+   "sub": "O que fazer se você usou",
+   "bullets": [
+    "Cubra o saldo negativo o quanto antes",
+    "Não conte o limite como saldo",
+    "Passou de 30 dias? Peça pra parcelar",
+    "Compare o CET de outras opções"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>você já usou o<br>cheque especial?<br>Sim ou não?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Cheque especial: até 8% ao mês",
+   "Em 1 ano, vira cerca de 152%",
+   "Cubra o saldo negativo rápido"
+  ]
+ }
+}
