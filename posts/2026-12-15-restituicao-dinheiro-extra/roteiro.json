@@ -1,0 +1,480 @@
+{
+ "titulo": "Restituição de R$ 2.400: ganhou ou perdeu?",
+ "category": "mito",
+ "tag": "Educação Financeira",
+ "cenas": [
+  {
+   "fala": "Restituição: você ganhou *dois mil e quatrocentos* ou deixou de ganhar *duzentos e trinta e dois*?",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Caiu a restituição!"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Você ganhou",
+       "valor": "R$ 2.400",
+       "cor": "verde",
+       "nota": "de presente"
+      },
+      {
+       "rotulo": "Deixou de ganhar",
+       "valor": "R$ 232",
+       "cor": "vermelho",
+       "nota": "sem perceber"
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P03",
+     "x": 540,
+     "altura": 330,
+     "base": 1190,
+     "em": 7
+    }
+   ]
+  },
+  {
+   "fala": "Parece presente, mas esse dinheiro *já era seu*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Caiu a restituição!"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Você ganhou",
+       "valor": "R$ 2.400",
+       "cor": "verde",
+       "nota": "de presente"
+      },
+      {
+       "rotulo": "Deixou de ganhar",
+       "valor": "R$ 232",
+       "cor": "vermelho",
+       "nota": "sem perceber"
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P03",
+     "x": 540,
+     "altura": 330,
+     "base": 1190
+    },
+    {
+     "tipo": "selo",
+     "texto": "Já era seu",
+     "y": 1010,
+     "em": 5,
+     "x": 830
+    }
+   ]
+  },
+  {
+   "fala": "Todo mês, sai imposto do salário. Saiu a mais? *Volta no ano seguinte*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "O acerto de contas"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Você pagou",
+       "valor": "R$ 6.000",
+       "cor": "navy",
+       "nota": "no ano"
+      },
+      {
+       "rotulo": "Você devia",
+       "valor": "R$ 3.600",
+       "cor": "navy",
+       "nota": "no ano"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Volta R$ 2.400",
+     "cor": "verde",
+     "y": 1010,
+     "em": 9,
+     "x": 690
+    },
+    {
+     "tipo": "steady",
+     "pose": "P12",
+     "x": 230,
+     "altura": 330,
+     "base": 1190,
+     "em": 3
+    }
+   ]
+  },
+  {
+   "fala": "Mas volta *parado*: a Selic, taxa básica de juros, só corrige *depois do prazo* de declarar.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Dinheiro parado",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Jan. a dez.: sai do salário",
+       "cor": "vermelho",
+       "em": 1
+      },
+      {
+       "texto": "Até maio: sem correção",
+       "cor": "vermelho",
+       "em": 5
+      },
+      {
+       "texto": "De junho em diante: Selic",
+       "cor": "verde",
+       "em": 11
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P34",
+     "x": 540,
+     "altura": 330,
+     "base": 1190,
+     "em": 2
+    }
+   ]
+  },
+  {
+   "fala": "Na prática: *duzentos a mais* de imposto por mês, o ano todo, devolvidos em maio.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Na prática"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Imposto a mais",
+       "valor": "R$ 200",
+       "nota": "por mês, 12 meses",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Volta",
+       "valor": "R$ 2.400",
+       "nota": "em maio",
+       "cor": "verde"
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P03",
+     "x": 320,
+     "altura": 330,
+     "base": 1190,
+     "em": 4
+    },
+    {
+     "tipo": "selo",
+     "texto": "12 x R$ 200",
+     "cor": "verde",
+     "x": 740,
+     "y": 1030,
+     "em": 9
+    }
+   ]
+  },
+  {
+   "fala": "E se rendesse *cem por cento do CDI*, a taxa de referência da renda fixa?",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "E se rendesse?"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P27",
+     "x": 540,
+     "altura": 318,
+     "base": 1190,
+     "em": 0
+    },
+    {
+     "tipo": "selo",
+     "texto": "100% do CDI",
+     "cor": "verde",
+     "y": 392,
+     "em": 3
+    },
+    {
+     "tipo": "texto",
+     "texto": "Taxa de referência\nda renda fixa",
+     "tamanho": 84,
+     "y": 700,
+     "em": 9
+    }
+   ]
+  },
+  {
+   "fala": "No exemplo, *treze e sessenta e cinco* por cento ao ano.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "E se rendesse?"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P27",
+     "x": 540,
+     "altura": 318,
+     "base": 1190,
+     "em": 0
+    },
+    {
+     "tipo": "selo",
+     "texto": "100% do CDI",
+     "cor": "verde",
+     "y": 392,
+     "em": 3
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 13.65,
+     "casas": 2,
+     "sufixo": "%",
+     "rotulo": "CDI ao ano, no exemplo",
+     "y": 678,
+     "em": 2
+    }
+   ]
+  },
+  {
+   "fala": "Viraria *dois mil, seiscentos e trinta e dois*, já sem imposto.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Parado x rendendo"
+    },
+    {
+     "tipo": "barras",
+     "max": 2750,
+     "altura": 420,
+     "y": 1080,
+     "coroa": [
+      1
+     ],
+     "itens": [
+      {
+       "rotulo": "Restituição",
+       "valor": 2400,
+       "texto": "R$ 2.400",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Se rendesse",
+       "valor": 2632,
+       "texto": "R$ 2.632",
+       "cor": "verde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Você deixou de ganhar *duzentos e trinta e dois*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Parado x rendendo"
+    },
+    {
+     "tipo": "barras",
+     "max": 2750,
+     "altura": 420,
+     "y": 1080,
+     "coroa": [
+      1
+     ],
+     "itens": [
+      {
+       "rotulo": "Restituição",
+       "valor": 2400,
+       "texto": "R$ 2.400",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Se rendesse",
+       "valor": 2632,
+       "texto": "R$ 2.632",
+       "cor": "verde"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "R$ 232 a menos",
+     "cor": "vermelho",
+     "x": 330,
+     "y": 470,
+     "em": 4
+    }
+   ]
+  },
+  {
+   "fala": "Nesse exemplo, cada *mil reais* de restituição custam uns *noventa e sete*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A regra"
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 97,
+     "prefixo": "R$ ",
+     "rotulo": "a cada R$ 1.000 de restituição",
+     "y": 680
+    },
+    {
+     "tipo": "steady",
+     "pose": "P28",
+     "altura": 330,
+     "base": 1190,
+     "em": 3
+    }
+   ]
+  },
+  {
+   "fala": "Tem *dependentes*? Avise o RH: o desconto do mês *pode cair*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "O que fazer",
+     "cor": "verde"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Avise o RH: dependentes",
+       "cor": "verde",
+       "em": 2
+      },
+      {
+       "texto": "Desconto mensal pode cair",
+       "cor": "verde",
+       "em": 6
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P09",
+     "altura": 420,
+     "base": 1190,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "E antecipar a restituição é *empréstimo*: você paga juros pelo que *já é seu*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A pegadinha",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P31",
+     "altura": 600,
+     "base": 1160,
+     "x": 360
+    },
+    {
+     "tipo": "selo",
+     "texto": "É empréstimo",
+     "cor": "vermelho",
+     "x": 760,
+     "y": 700,
+     "em": 5
+    }
+   ]
+  },
+  {
+   "fala": "Restituição é *lucro* ou *troco*? Comenta aqui.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Caiu a restituição!"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Você ganhou",
+       "valor": "R$ 2.400",
+       "cor": "verde",
+       "nota": "de presente"
+      },
+      {
+       "rotulo": "Deixou de ganhar",
+       "valor": "R$ 232",
+       "cor": "vermelho",
+       "nota": "sem perceber"
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P29",
+     "x": 540,
+     "altura": 330,
+     "base": 1190,
+     "em": 2
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money pra aprender mais.",
+   "visual": [
+    {
+     "tipo": "marca",
+     "y": 560
+    },
+    {
+     "tipo": "steady",
+     "pose": "P10",
+     "altura": 330,
+     "base": 1180
+    }
+   ]
+  }
+ ]
+}

@@ -59,5 +59,5 @@ Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `m
 | 51 | Previdência só serve pra aposentadoria? | Previdência Privada | mito | pendente |
 | 52 | Golpe do falso influenciador de investimentos | Multiplicar Dinheiro com Risco Baixo | golpe | pendente |
 | 53 | Aluguel x financiamento: a conta além da parcela | Finanças Avançado | confronto | publicado 2026-12-09 |
-| 54 | Restituição do IR é dinheiro extra? | Finanças Básico | mito | pendente |
+| 54 | Restituição do IR é dinheiro extra? | Finanças Básico | mito | publicado 2026-12-15 |
 | 55 | Cheque especial: o dinheiro mais caro do banco | Finanças Compacto | conceito | publicado 2026-12-14 |

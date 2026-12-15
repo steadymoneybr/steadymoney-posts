@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Restituição do IR<br>é dinheiro extra?",
+   "sub": "Caiu R$ 2.400 na conta.<br>Esse dinheiro já era seu.",
+   "category": "mito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Restituição",
+   "big": "Já era seu",
+   "sub": "O que é a restituição",
+   "bullets": [
+    "O imposto sai do salário todo mês",
+    "No ano seguinte, você faz a declaração",
+    "Pagou mais do que devia? A diferença volta",
+    "Não é prêmio: é troco"
+   ],
+   "quote": "Restituição é<br>devolução."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Restituição",
+   "big": "Parado",
+   "sub": "Quando ela é corrigida",
+   "bullets": [
+    "O imposto sai de janeiro a dezembro",
+    "Até o fim do prazo de declarar, sem correção",
+    "Depois do prazo, corrige pela Selic",
+    "Quem recebe no 1º lote não tem correção"
+   ],
+   "quote": "O dinheiro volta,<br>mas volta parado."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Restituição",
+   "big": "R$ 232",
+   "sub": "Exemplo na prática",
+   "bullets": [
+    "R$ 200 a mais por mês, de janeiro a dezembro",
+    "Restituição no fim de maio: R$ 2.400",
+    "Rendendo 100% do CDI, líquido: R$ 2.632",
+    "Diferença: R$ 232 a menos pra você"
+   ],
+   "quote": "Cada R$ 1.000 custou<br>uns R$ 97."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Restituição",
+   "big": "O que fazer",
+   "sub": "Pagar menos a mais",
+   "bullets": [
+    "Informe seus dependentes ao RH",
+    "O desconto do mês pode cair",
+    "Entregue a declaração cedo e sem erro",
+    "Antecipar no banco é empréstimo, com juros"
+   ],
+   "quote": "Menos a devolver,<br>mais no mês."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Restituição",
+   "big": "O destino",
+   "sub": "Quando a restituição cair",
+   "bullets": [
+    "Tem dívida cara? Ela vem primeiro",
+    "Sem dívida? Reforce a reserva",
+    "Trate como salário atrasado",
+    "E não como prêmio pra gastar"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>restituição é<br>lucro ou troco?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Restituição é dinheiro seu",
+   "Até maio, volta sem correção",
+   "No exemplo, R$ 232 a menos"
+  ]
+ }
+}

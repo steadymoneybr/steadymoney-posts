@@ -391,9 +391,9 @@ def legenda_img(bl):
     size = 108; f = A(size)
     while size > 60 and tw(' '.join(t for t, _ in toks), f) > 980: size -= 4; f = A(size)
     sp = tw(' ', f); tot = sum(tw(t, f) for t, _ in toks) + sp * (len(toks) - 1)
-    im = Image.new('RGBA', (int(tot + 40), int(size * 1.5)), (0, 0, 0, 0)); d = ImageDraw.Draw(im); x = 20
+    im = Image.new('RGBA', (int(tot + 40), int(size * 1.9)), (0, 0, 0, 0)); d = ImageDraw.Draw(im); x = 20
     for t, h in toks:
-        d.text((x, size * 0.75), t, font=f, fill=(GOLD_L if h else WHITE) + (255,), anchor='lm', stroke_width=9, stroke_fill=NAVY + (255,))
+        d.text((x, size * 0.95), t, font=f, fill=(GOLD_L if h else WHITE) + (255,), anchor='lm', stroke_width=9, stroke_fill=NAVY + (255,))
         x += tw(t, f) + sp
     _capc[key] = im
     return im
