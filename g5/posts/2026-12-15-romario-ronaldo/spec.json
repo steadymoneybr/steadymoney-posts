@@ -1,0 +1,129 @@
+{
+ "formato": "curiosidade",
+ "pilar": "QUEM É MAIOR?",
+ "tag": "Duelo de craques",
+ "vtag": "Quem é maior?",
+ "vfoot": "Quem é maior?",
+ "kicker": "Quem é maior?",
+ "hook": "Romário<br>ou<br>Ronaldo?",
+ "lead": "O Baixinho e o Fenômeno, lado a lado, em quatro números. Quem decide é você.",
+ "date": "15.12.2026",
+ "source": "RSSSF / FIFA",
+ "slides": [
+  {
+   "tag": "1 de 4 · Seleção",
+   "duelo": {
+    "a": "55",
+    "b": "62",
+    "na": "Romário",
+    "nb": "Ronaldo",
+    "sa": "em 70 jogos",
+    "sb": "em 98 jogos"
+   },
+   "title": "Gols pela Seleção",
+   "text": "Ronaldo fez mais gols. Romário tem a média maior: 0,79 por jogo, contra 0,63 do Fenômeno."
+  },
+  {
+   "tag": "2 de 4 · Copa do Mundo",
+   "duelo": {
+    "a": "5",
+    "b": "15",
+    "na": "Romário",
+    "nb": "Ronaldo",
+    "sa": "em 8 jogos",
+    "sb": "em 19 jogos"
+   },
+   "title": "Gols em Copas",
+   "text": "Romário fez os 5 no tetra, em 1994. Ronaldo fez 4 em 1998, 8 no penta, em 2002, e 3 em 2006."
+  },
+  {
+   "tag": "3 de 4 · Barcelona",
+   "duelo": {
+    "a": "30",
+    "b": "34",
+    "na": "Romário",
+    "nb": "Ronaldo",
+    "sa": "em 33 jogos",
+    "sb": "em 37 jogos"
+   },
+   "title": "Gols no 1º Espanhol",
+   "text": "Os dois estrearam na liga pelo Barça e foram artilheiros logo de cara: Romário em 1993/94, Ronaldo em 1996/97."
+  },
+  {
+   "tag": "4 de 4 · Melhor do mundo",
+   "duelo": {
+    "a": "1",
+    "b": "3",
+    "na": "Romário",
+    "nb": "Ronaldo",
+    "sa": "1994",
+    "sb": "1996, 1997 e 2002"
+   },
+   "title": "Prêmios da FIFA",
+   "text": "Romário foi eleito o melhor do mundo no ano do tetra. Ronaldo levou o prêmio três vezes."
+  }
+ ],
+ "cta": "Romário ou Ronaldo?",
+ "beats": [
+  {
+   "big": "ROMÁRIO<br>OU<br>RONALDO?",
+   "small": "Quem é maior?",
+   "dur": 1.8
+  },
+  {
+   "label": "Gols pela Seleção",
+   "duelo": {
+    "a": "55",
+    "b": "62",
+    "na": "Romário",
+    "nb": "Ronaldo",
+    "sa": "em 70 jogos",
+    "sb": "em 98 jogos"
+   },
+   "dur": 2.1
+  },
+  {
+   "label": "Gols em Copas",
+   "duelo": {
+    "a": "5",
+    "b": "15",
+    "na": "Romário",
+    "nb": "Ronaldo",
+    "sa": "em 8 jogos",
+    "sb": "em 19 jogos"
+   },
+   "dur": 2.0
+  },
+  {
+   "label": "1º Espanhol no Barça",
+   "duelo": {
+    "a": "30",
+    "b": "34",
+    "na": "Romário",
+    "nb": "Ronaldo",
+    "sa": "em 33 jogos",
+    "sb": "em 37 jogos"
+   },
+   "dur": 2.1
+  },
+  {
+   "label": "Melhor do mundo",
+   "duelo": {
+    "a": "1",
+    "b": "3",
+    "na": "Romário",
+    "nb": "Ronaldo",
+    "sa": "1994",
+    "sb": "1996, 1997 e 2002"
+   },
+   "dur": 2.0
+  },
+  {
+   "big": "BAIXINHO<br>OU<br>FENÔMENO?",
+   "small": "Comenta um nome só",
+   "dur": 1.9
+  }
+ ],
+ "theme": "claro",
+ "hook_size": 210
+}

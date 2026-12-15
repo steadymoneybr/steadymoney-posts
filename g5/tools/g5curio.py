@@ -2,7 +2,7 @@
 
 Gera, a partir de um spec.json com "formato": "curiosidade":
   - carrossel 1080x1350 (slide1..5 .png/.jpg): capa com o gancho + 4 slides "N de 4" (o último com o CTA);
-  - video.mp4 1080x1920 DINÂMICO (15–20 s): frases curtas em "beats" de ~1,5–2,6 s, texto gigante
+  - video.mp4 1080x1920 DINÂMICO (8–12 s): frases curtas em "beats" de ~1,5–2,6 s, texto gigante
     entrando com zoom/punch, flash entre cortes, barra de progresso no topo e trilha padrão;
   - story.jpg (1º quadro do vídeo, 9:16) e video-check*.jpg (um por beat, só para conferência; não subir).
 
@@ -18,14 +18,19 @@ Formato do spec (ver g5/exemplo-curiosidade/spec.json):
  "tag": "Curiosidade · Copa do Mundo",      # etiqueta do topo
  "kicker": "Recorde que ninguém bateu",       # linha laranja da capa
  "hook": "13 gols<br>em 1 Copa.",            # gancho grande da capa (número chocante)
+ "hook_size": 150,                            # opcional: tamanho do gancho da capa
  "lead": "Frase de apoio de 1–2 linhas.",
  "date": "17.11.2026",
  "source": "FIFA / ge",
  "slides": [ {"tag": "1 de 4 · O feito", "big": "13", "title": "gols em 6 jogos", "text": "..."}, ... ],
  "cta": "Alguém bate esse recorde?",
- "beats": [ {"big": "13 GOLS", "small": "em uma única Copa"}, ... ],   # vídeo: 6–9 beats, o 1º é o gancho
+ "beats": [ {"big": "13 GOLS", "small": "em uma única Copa"}, ... ],   # vídeo: 4–6 beats, o 1º é o gancho (até 7 palavras)
  "theme": "escuro|claro|laranja"            # opcional; sem ele segue o rodízio do g5render
 }
+Pilar QUEM É MAIOR? (14/12/2026): no slide (no lugar de "big") e no beat, use
+  "duelo": {"a": "55", "b": "62", "na": "Romário", "nb": "Ronaldo", "sa": "em 70 jogos", "sb": "em 98 jogos"}
+No beat, "label" é a linha curta acima do duelo (ex.: "Gols pela Seleção"). "dur" força a duração do beat.
+Duração alvo do vídeo desde 14/12/2026: 8 a 12 s, 4 a 6 beats.
 """
 import asyncio, json, os, shutil, subprocess, sys
 from playwright.async_api import async_playwright
@@ -54,6 +59,13 @@ h2{font-weight:800;font-size:76px;line-height:1;text-transform:uppercase;margin-
 .w{color:var(--acc)}
 .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;font-weight:600;font-size:28px;letter-spacing:3px;text-transform:uppercase;color:var(--faint)}
 .foot > span:last-child{white-space:nowrap}
+.duelo{display:flex;align-items:center;gap:calc(var(--ds) * .2)}
+.duelo .c{flex:none}
+.duelo .n{font-weight:800;font-size:calc(var(--ds) * .26);line-height:1;text-transform:uppercase;color:var(--fg)}
+.duelo .v{font-weight:900;font-size:var(--ds);line-height:.95;color:var(--acc)}
+.duelo .s{font-weight:600;font-size:calc(var(--ds) * .17);line-height:1.1;color:var(--sub);white-space:nowrap}
+.duelo .x{font-weight:800;font-size:calc(var(--ds) * .34);color:var(--mut)}
+.vl{font-weight:800;font-size:84px;line-height:1;text-transform:uppercase;margin-bottom:50px}
 /* vídeo */
 .bar{position:absolute;left:0;top:0;height:14px;width:calc(var(--pg) * 100%);background:var(--acc)}
 .vtop{position:absolute;left:80px;right:80px;top:330px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:32px;letter-spacing:4px;text-transform:uppercase;color:var(--mut)}
@@ -69,17 +81,25 @@ def head(tag):
     return f"<div class=grid></div><div class=pad><div class=top><span class=logo>G5<b>.</b>DELAY</span><span>{tag}</span></div>"
 
 
+def duelo_html(d, size):
+    def col(k):
+        sub = f"<div class=s>{d['s' + k]}</div>" if d.get('s' + k) else ''
+        return f"<div class=c><div class=n>{d['n' + k]}</div><div class=v>{d[k]}</div>{sub}</div>"
+    return f"<div class=duelo style='--ds:{size}px'>{col('a')}<div class=x>x</div>{col('b')}</div>"
+
+
 def cover(spec):
     kick = f"<div class=kicker>{spec['kicker']}</div>" if spec.get('kicker') else ''
     return head(spec.get('tag', 'Curiosidade')) + f"""<div class=stripe></div>{kick}
-<div class=hook>{spec['hook']}</div><p class=lead>{spec.get('lead', '')}</p>
+<div class=hook style='font-size:{spec.get('hook_size', 150)}px'>{spec['hook']}</div><p class=lead>{spec.get('lead', '')}</p>
 <div class=foot><span>Arrasta pro lado →</span><span>{spec.get('date', '')}</span></div></div>"""
 
 
 def inner(spec, s, last):
     foot_left = (f"<span class=cta>{spec.get('cta', 'Sabia dessa?')}<br><span class=w>Comenta aí.</span></span>"
                  if last else f"<span>Fonte: {spec.get('source', '')}</span>")
-    big = f"<div class=big>{s['big']}</div>" if s.get('big') else ''
+    big = (duelo_html(s['duelo'], 350) if s.get('duelo')
+           else f"<div class=big>{s['big']}</div>" if s.get('big') else '')
     return head(s['tag']) + f"""<div class=stripe></div>{big}<h2>{s.get('title', '')}</h2>
 <p class=text>{s.get('text', '')}</p>
 <div class=foot>{foot_left}<span>G5 Delay</span></div></div>"""
@@ -91,17 +111,23 @@ def beat_size(txt):
 
 
 def beat_html(spec, b, i, n):
-    size = b.get('size') or beat_size(b['big'])
+    size = b.get('size') or (330 if b.get('duelo') else beat_size(b['big']))
     small = f"<div class=vs>{b['small']}</div>" if b.get('small') else ''
     color = "color:var(--acc)" if b.get('acc', i == 0 or i == n - 1) else ''
+    if b.get('duelo'):
+        main = f"<div class=vl>{b.get('label', '')}</div><div class=vb>{duelo_html(b['duelo'], size)}</div>"
+    else:
+        main = f"<div class=vb style='font-size:{size}px;{color}'>{b['big']}</div>"
     return f"""<div class=grid></div><div class=bar></div>
 <div class=vtop><span class=logo>G5<b>.</b>DELAY</span><span>{spec.get('vtag', spec.get('tag', 'Curiosidade'))}</span></div>
-<div class=stage><div class=vb style='font-size:{size}px;{color}'>{b['big']}</div>{small}</div>
+<div class=stage>{main}{small}</div>
 <div class=vfoot><span>{'Segue a G5' if i == n - 1 else spec.get('vfoot', 'Curiosidade')}</span><span>@g5delay</span></div>
 <div class=flash></div>"""
 
 
 def beat_dur(b, first):
+    if b.get('dur'):
+        return b['dur']
     words = len((b.get('big', '') + ' ' + b.get('small', '')).replace('<br>', ' ').split())
     d = 0.9 + 0.2 * words
     if first:
@@ -198,8 +224,8 @@ async def render(spec_path, video_only=False):
     subprocess.run(cmd, check=True)
     shutil.rmtree(frames_dir, ignore_errors=True)
     print(f'ok: {len(pages)} slides, {n} beats, vídeo {total:.1f}s -> {out}')
-    if not 14 <= total <= 22:
-        print(f'ATENÇÃO: vídeo com {total:.1f}s; o alvo é 15–20 s (ajuste o nº de beats ou o texto).')
+    if not 8 <= total <= 12:
+        print(f'ATENÇÃO: vídeo com {total:.1f}s; o alvo é 8–12 s (ajuste o nº de beats ou o texto).')
 
 
 if __name__ == '__main__':
