@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Ação x FII",
+   "sub": "Mesmo lucro de R$ 2 mil na venda.<br>Um paga R$ 0 de imposto. O outro, R$ 400.",
+   "category": "confronto"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Ação x FII",
+   "big": "Ação",
+   "sub": "Um pedacinho de uma empresa",
+   "bullets": [
+    "Você vira sócio de uma empresa da bolsa",
+    "Pode ganhar se ela crescer e valorizar",
+    "E com dividendos, que são parte do lucro",
+    "Se a empresa vai mal, a ação pode cair"
+   ],
+   "quote": "Na ação,<br>você é dono de empresa."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Ação x FII",
+   "big": "FII",
+   "sub": "Um pedacinho de um fundo de imóveis",
+   "bullets": [
+    "O fundo tem shoppings, galpões, escritórios",
+    "Ou títulos ligados ao setor imobiliário",
+    "Costuma pagar rendimentos todo mês",
+    "A cota também sobe e desce na bolsa"
+   ],
+   "quote": "No FII,<br>você é dono de parte do fundo."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Ação x FII",
+   "big": "R$ 0 x R$ 400",
+   "sub": "O imposto sobre o mesmo lucro",
+   "bullets": [
+    "Comprou a R$ 10 mil, vendeu a R$ 12 mil",
+    "Lucro de R$ 2 mil nos dois casos",
+    "Ação: vendas até R$ 20 mil no mês, isento",
+    "FII: 20% de R$ 2 mil = R$ 400"
+   ],
+   "quote": "Lucro igual,<br>imposto diferente."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Ação x FII",
+   "big": "R$ 20 mil",
+   "sub": "O limite é da venda, não do lucro",
+   "bullets": [
+    "Conta tudo que vendeu em ações no mês",
+    "Passou do limite? 15% sobre todo o lucro",
+    "No exemplo, seriam R$ 300 de imposto",
+    "Day trade (compra e vende no dia): 20%"
+   ],
+   "quote": "Vendeu R$ 20.001?<br>A isenção daquele mês acabou."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Ação x FII",
+   "big": "DARF",
+   "sub": "Quem calcula e paga é você",
+   "bullets": [
+    "Teve lucro com imposto? Gere o DARF",
+    "Prazo: último dia útil do mês seguinte",
+    "Rendimento mensal do FII costuma ser isento",
+    "O imposto do FII é no lucro da venda"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>você prefere ser dono<br>de empresa ou de imóvel?<br>Ação ou FII?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Ação: pedacinho de uma empresa",
+   "FII: pedacinho de um fundo",
+   "Lucro igual, imposto diferente"
+  ]
+ }
+}

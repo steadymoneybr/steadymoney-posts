@@ -1,0 +1,453 @@
+{
+ "titulo": "Ação ou FII: quem paga R$ 400 de imposto?",
+ "category": "confronto",
+ "tag": "Educação Financeira",
+ "cenas": [
+  {
+   "fala": "Você lucrou *dois mil reais*. Quem perde *quatrocentos* pro imposto: a ação ou o FII?",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Ação ou FII?"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Um paga",
+       "valor": "R$ 0",
+       "nota": "de imposto",
+       "cor": "verde"
+      },
+      {
+       "rotulo": "O outro",
+       "valor": "R$ 400",
+       "nota": "de imposto",
+       "cor": "vermelho"
+      }
+     ],
+     "meio": "?"
+    },
+    {
+     "tipo": "selo",
+     "texto": "Lucro de R$ 2 mil",
+     "cor": "navy",
+     "y": 1010,
+     "tamanho": 64,
+     "em": 2
+    }
+   ]
+  },
+  {
+   "fala": "O lucro é *igual*. Muita gente acha que o imposto também é. *Não é*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Ação ou FII?"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Um paga",
+       "valor": "R$ 0",
+       "nota": "de imposto",
+       "cor": "verde"
+      },
+      {
+       "rotulo": "O outro",
+       "valor": "R$ 400",
+       "nota": "de imposto",
+       "cor": "vermelho"
+      }
+     ],
+     "meio": "?"
+    },
+    {
+     "tipo": "selo",
+     "texto": "Mesmo lucro",
+     "y": 1010,
+     "em": 3,
+     "x": 300,
+     "tamanho": 56,
+     "cor": "verde"
+    },
+    {
+     "tipo": "selo",
+     "texto": "Imposto, não",
+     "x": 770,
+     "y": 1010,
+     "tamanho": 56,
+     "em": 12
+    }
+   ]
+  },
+  {
+   "fala": "A ação é um pedacinho de uma *empresa*. O FII, de um *fundo imobiliário*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "O que é cada um"
+    },
+    {
+     "tipo": "cards",
+     "y": 600,
+     "itens": [
+      {
+       "rotulo": "Ação",
+       "valor": "EMPRESA",
+       "nota": "você vira sócio",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "FII",
+       "valor": "IMÓVEIS",
+       "nota": "você é cotista do fundo",
+       "cor": "gold"
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P04",
+     "altura": 330,
+     "base": 1190,
+     "em": 8
+    }
+   ]
+  },
+  {
+   "fala": "Na prática: você compra por *dez mil* e vende por *doze mil*. Lucro de dois mil.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Na prática"
+    },
+    {
+     "tipo": "cards",
+     "y": 560,
+     "itens": [
+      {
+       "rotulo": "Comprou",
+       "valor": "R$ 10 mil",
+       "nota": "",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Vendeu",
+       "valor": "R$ 12 mil",
+       "nota": "",
+       "cor": "navy"
+      }
+     ]
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 2000,
+     "prefixo": "R$ ",
+     "rotulo": "de lucro",
+     "cor": "verde",
+     "y": 960,
+     "em": 12
+    }
+   ]
+  },
+  {
+   "fala": "Na ação, quem vende até *vinte mil reais* no mês é *isento*. Aqui, imposto *zero*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Se for ação"
+    },
+    {
+     "tipo": "cards",
+     "y": 510,
+     "itens": [
+      {
+       "rotulo": "Vendas no mês",
+       "valor": "até R$ 20 mil",
+       "nota": "total em ações",
+       "cor": "navy"
+      }
+     ]
+    },
+    {
+     "tipo": "numero",
+     "de": 400,
+     "ate": 0,
+     "prefixo": "R$ ",
+     "rotulo": "de imposto",
+     "y": 910,
+     "cor": "verde",
+     "em": 11
+    }
+   ]
+  },
+  {
+   "fala": "No FII, essa isenção *não existe*. O lucro paga *vinte por cento*: quatrocentos reais.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Se for FII",
+     "cor": "gold"
+    },
+    {
+     "tipo": "cards",
+     "y": 510,
+     "itens": [
+      {
+       "rotulo": "Lucro",
+       "valor": "R$ 2 mil",
+       "nota": "na venda da cota",
+       "cor": "gold"
+      }
+     ]
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 400,
+     "prefixo": "R$ ",
+     "rotulo": "20% de R$ 2.000",
+     "y": 910,
+     "cor": "vermelho",
+     "em": 9
+    },
+    {
+     "tipo": "selo",
+     "texto": "Sem isenção",
+     "y": 510,
+     "em": 3,
+     "x": 897,
+     "tamanho": 40
+    }
+   ]
+  },
+  {
+   "fala": "No bolso: *dois mil* com a ação, *mil e seiscentos* com o FII.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Quanto sobra do lucro"
+    },
+    {
+     "tipo": "barras",
+     "max": 2100,
+     "altura": 420,
+     "y": 1110,
+     "coroa": [
+      0
+     ],
+     "itens": [
+      {
+       "rotulo": "Ação",
+       "valor": 2000,
+       "texto": "R$ 2.000",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "FII",
+       "valor": 1600,
+       "texto": "R$ 1.600",
+       "cor": "gold"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Mas vendeu mais de *vinte mil* em ações no mês? Paga *quinze por cento* de todo o lucro.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A regra dos R$ 20 mil"
+    },
+    {
+     "tipo": "medidor",
+     "de": 0,
+     "ate": 40,
+     "marcas": [
+      0,
+      20,
+      40
+     ],
+     "pct": false,
+     "inicio": 0,
+     "valor": 30,
+     "zonas": [
+      [
+       0,
+       20,
+       "verde"
+      ],
+      [
+       20,
+       40,
+       "vermelho"
+      ]
+     ],
+     "rotulo": "Vendas no mês, em R$ mil",
+     "y": 420
+    },
+    {
+     "tipo": "selo",
+     "texto": "15% do lucro",
+     "y": 1080,
+     "em": 11
+    }
+   ]
+  },
+  {
+   "fala": "Nesse caso, os mesmos dois mil de lucro pagariam *trezentos reais*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Passou dos R$ 20 mil"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Ação",
+       "valor": "R$ 300",
+       "nota": "15% do lucro",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "FII",
+       "valor": "R$ 400",
+       "nota": "20% do lucro",
+       "cor": "gold"
+      }
+     ],
+     "meio": "x"
+    }
+   ]
+  },
+  {
+   "fala": "A pegadinha: conta o *total vendido*, não o lucro. Comprar e vender no *mesmo dia*? Sem isenção.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A pegadinha",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "lista",
+     "y": 400,
+     "itens": [
+      {
+       "texto": "Conta o total vendido no mês",
+       "cor": "verde",
+       "em": 2
+      },
+      {
+       "texto": "Conta só o lucro",
+       "cor": "vermelho",
+       "em": 6
+      },
+      {
+       "texto": "Day trade (no mesmo dia): sem isenção",
+       "cor": "vermelho",
+       "em": 9
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P31",
+     "altura": 330,
+     "base": 1190
+    }
+   ]
+  },
+  {
+   "fala": "Quem calcula e paga é *você*, num boleto, o *DARF*, até o *último dia útil* do mês seguinte.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Quem paga o imposto?"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P12",
+     "altura": 600,
+     "base": 1160,
+     "x": 360
+    },
+    {
+     "tipo": "selo",
+     "texto": "DARF",
+     "x": 790,
+     "y": 560,
+     "em": 9
+    },
+    {
+     "tipo": "selo",
+     "texto": "Último dia útil",
+     "x": 780,
+     "y": 760,
+     "tamanho": 52,
+     "cor": "navy",
+     "em": 11
+    },
+    {
+     "tipo": "selo",
+     "texto": "do mês seguinte",
+     "x": 790,
+     "y": 900,
+     "tamanho": 52,
+     "cor": "navy",
+     "em": 14
+    }
+   ]
+  },
+  {
+   "fala": "Prefere ser dono de empresa ou de imóvel? Comenta *ação* ou *FII*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Ação ou FII?"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Um paga",
+       "valor": "R$ 0",
+       "nota": "de imposto",
+       "cor": "verde"
+      },
+      {
+       "rotulo": "O outro",
+       "valor": "R$ 400",
+       "nota": "de imposto",
+       "cor": "vermelho"
+      }
+     ],
+     "meio": "?"
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money pra aprender mais.",
+   "visual": [
+    {
+     "tipo": "marca",
+     "y": 560
+    },
+    {
+     "tipo": "steady",
+     "pose": "P10",
+     "altura": 330,
+     "base": 1180
+    }
+   ]
+  }
+ ]
+}

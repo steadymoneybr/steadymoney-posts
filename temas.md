@@ -52,7 +52,7 @@ Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `m
 | 44 | Juro nominal x juro real | Renda Fixa | confronto | publicado 2026-12-11 |
 | 45 | Quem investe pouco não precisa declarar no IR? | Finanças Intermediário | mito | pendente |
 | 46 | Golpe do airdrop e da cripto que "só sobe" | Criptomoedas | golpe | pendente |
-| 47 | Ação x FII: dono de empresa ou de imóvel | Fundos Imobiliários | confronto | pendente |
+| 47 | Ação x FII: dono de empresa ou de imóvel | Fundos Imobiliários | confronto | publicado 2026-12-16 |
 | 48 | Ação que caiu muito está barata? | Como Comprar uma Ação na B3 | mito | publicado 2026-12-08 |
 | 49 | Golpe do boleto falso | Finanças Básico | golpe | publicado 2026-12-10 |
 | 50 | CET x taxa de juros: o custo total do empréstimo | Finanças Compacto | confronto | publicado 2026-12-13 |
