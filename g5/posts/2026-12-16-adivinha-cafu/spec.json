@@ -1,0 +1,73 @@
+{
+ "formato": "curiosidade",
+ "pilar": "ADIVINHA QUEM É",
+ "tag": "Adivinha quem é",
+ "vtag": "Adivinha quem é",
+ "vfoot": "Adivinha quem é",
+ "kicker": "Adivinha quem é",
+ "hook": "Reprovado<br>9 vezes.",
+ "hook_size": 200,
+ "lead": "Ele conta que ouviu 9 nãos em peneiras. Depois, virou lenda da Seleção. Três pistas, resposta no último slide.",
+ "date": "16.12.2026",
+ "source": "FIFA / Gazeta SP / Folha PE",
+ "slides": [
+  {
+   "tag": "1 de 4 · Pista 1",
+   "big": "142",
+   "title": "jogos pela Seleção",
+   "text": "Na contagem da FIFA, nenhum homem jogou mais vezes pelo Brasil. Nem Pelé, nem Neymar."
+  },
+  {
+   "tag": "2 de 4 · Pista 2",
+   "big": "3",
+   "title": "finais de Copa seguidas",
+   "text": "Messi também jogou três finais. Mas em três Copas seguidas, só ele: 1994, 1998 e 2002."
+  },
+  {
+   "tag": "3 de 4 · Pista 3",
+   "big": "2002",
+   "title": "Capitão do penta",
+   "text": "Levantou a taça no Japão com o nome do bairro dele escrito na camisa: “100% Jardim Irene”."
+  },
+  {
+   "tag": "4 de 4 · Resposta",
+   "big": "Cafu",
+   "title": "O dono da lateral direita",
+   "text": "Dos 9 nãos nas peneiras a bicampeão do mundo: ganhou as Copas de 1994 e de 2002."
+  }
+ ],
+ "cta": "Acertou antes da última pista?",
+ "beats": [
+  {
+   "big": "REPROVADO<br>9 VEZES.",
+   "small": "Adivinha quem é",
+   "dur": 1.9,
+   "size": 200
+  },
+  {
+   "big": "142<br>JOGOS",
+   "small": "Recorde da Seleção masculina",
+   "dur": 2.1,
+   "size": 300
+  },
+  {
+   "big": "3 FINAIS<br>DE COPA",
+   "small": "seguidas. Só ele conseguiu.",
+   "dur": 2.1,
+   "size": 220
+  },
+  {
+   "big": "CAPITÃO<br>DO PENTA",
+   "small": "Última pista. Já sabe?",
+   "dur": 2.1,
+   "size": 220
+  },
+  {
+   "big": "CAFU!",
+   "small": "Acertou antes da última pista?",
+   "dur": 1.9,
+   "size": 340
+  }
+ ],
+ "theme": "laranja"
+}

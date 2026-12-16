@@ -26,6 +26,7 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 | 2026-12-12 | Taça Jules Rimet roubada 2 vezes: 20/03/1966 sumiu de exposição no Westminster Central Hall (Londres), achada 7 dias depois (27/03) pelo cachorro Pickles, embrulhada em jornal embaixo de cerca viva no sul de Londres; Brasil ganhou a posse definitiva com o tri de 1970; 19/12/1983 ladrões renderam o vigia e levaram a taça da sede da CBF no Rio; apelo de Pelé; nunca recuperada, Brasil ficou com réplica | Wikipedia, FIFA, A Bola, Trivela, Lance, Estado de Minas |
 | 2026-12-13 | Apelido Porco do Palmeiras: em 1969 o Corinthians perdeu Lidu e Eduardo num acidente e pediu pra inscrever substitutos fora do prazo, Palmeiras único clube contra (votação 03/05/1969); dirigentes chamados de "porcos", rivais adotaram; 17 anos depois, 29/10/1986, Palmeiras 1x0 Santos no Pacaembu (Brasileiro, gol de Mirandinha), torcida assume o "Dá-lhe, porco!", ideia do diretor de marketing João Roberto Gobbato; capa da Placar 1986 com Jorginho segurando um porco; mascote oficial Gobbato em 2016 | palmeiras.com.br, Lance, Flashscore, Gazeta SP |
 | 2026-12-15 | [QUEM É MAIOR?] Romário x Ronaldo: Seleção 55 gols em 70 jogos x 62 em 98 (contagem FIFA; média 0,79 x 0,63); Copas 5 gols em 8 jogos (todos em 1994) x 15 em 19 (4 em 1998, 8 em 2002, 3 em 2006); 1ª temporada de Espanhol pelo Barcelona 30 em 33 (1993/94) x 34 em 37 (1996/97), os dois artilheiros; melhor do mundo da FIFA 1 (1994) x 3 (1996, 1997, 2002) | RSSSF, Wikipedia, Trivela, Placar, Goal, Itatiaia, FIFA |
+| 2026-12-16 | [ADIVINHA QUEM É] Cafu: 9 nãos em peneiras (relato dele; outras fontes citam 4 ou 5 clubes); 142 jogos pela Seleção (FIFA; CBF conta 150), recorde masculino, Neymar parou em 130; único em 3 finais de Copa seguidas (1994, 1998, 2002; Messi tem 3, não seguidas: 2014, 2022, 2026); capitão do penta, "100% Jardim Irene" na camisa; campeão em 1994 e 2002 | FIFA, Gazeta SP, Lance, Folha PE, Um Dois Esportes, RSSSF, Trivela, Wikipedia |
 
 ## Banco de ideias (confirmar os números antes de usar)
 - A Copa de 1950 não teve final (quadrangular) e o Maracanazo (já pronta em g5/exemplo-curiosidade/)
@@ -33,7 +34,7 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 - Gol mais rápido da história das Copas (já usado em 21/11/2026)
 - O recorde de gols numa única Copa (Fontaine já usado em 02/12/2026)
 - Origem dos apelidos de clubes brasileiros (Urubu já usado em 24/11/2026; Porco em 13/12/2026; sobram Peixe, Timão…)
-- Jogador com mais jogos pela Seleção Brasileira
+- Jogador com mais jogos pela Seleção Brasileira (Cafu já usado em 16/12/2026)
 - Clube com mais títulos brasileiros e a história das unificações de 2010
 - Roubos da taça Jules Rimet já usados em 12/12/2026
 - Regras que já existiram e sumiram (recuo já usado em 26/11/2026; gol de ouro em 27/11/2026)
