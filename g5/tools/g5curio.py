@@ -29,6 +29,7 @@ Formato do spec (ver g5/exemplo-curiosidade/spec.json):
 }
 Pilar QUEM É MAIOR? (14/12/2026): no slide (no lugar de "big") e no beat, use
   "duelo": {"a": "55", "b": "62", "na": "Romário", "nb": "Ronaldo", "sa": "em 70 jogos", "sb": "em 98 jogos"}
+No slide, "duelo_size" (padrão 350) diminui o duelo quando os números têm 3 dígitos (use ~270).
 No beat, "label" é a linha curta acima do duelo (ex.: "Gols pela Seleção"). "dur" força a duração do beat.
 Duração alvo do vídeo desde 14/12/2026: 8 a 12 s, 4 a 6 beats.
 """
@@ -98,7 +99,7 @@ def cover(spec):
 def inner(spec, s, last):
     foot_left = (f"<span class=cta>{spec.get('cta', 'Sabia dessa?')}<br><span class=w>Comenta aí.</span></span>"
                  if last else f"<span>Fonte: {spec.get('source', '')}</span>")
-    big = (duelo_html(s['duelo'], 350) if s.get('duelo')
+    big = (duelo_html(s['duelo'], s.get('duelo_size', 350)) if s.get('duelo')
            else f"<div class=big>{s['big']}</div>" if s.get('big') else '')
     return head(s['tag']) + f"""<div class=stripe></div>{big}<h2>{s.get('title', '')}</h2>
 <p class=text>{s.get('text', '')}</p>

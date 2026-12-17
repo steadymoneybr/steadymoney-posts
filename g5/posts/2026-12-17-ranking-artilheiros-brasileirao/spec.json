@@ -1,0 +1,105 @@
+{
+ "formato": "curiosidade",
+ "pilar": "RANKING",
+ "tag": "Ranking",
+ "vtag": "Ranking",
+ "vfoot": "Top 5 artilheiros",
+ "kicker": "Top 5 do Brasileirão",
+ "hook": "Gabigol<br>igualou<br>Zico.",
+ "hook_size": 220,
+ "lead": "Os maiores artilheiros da história do Brasileirão, do 5º ao 1º. O líder está bem longe dos dois.",
+ "date": "17.12.2026",
+ "source": "CBF / Placar",
+ "slides": [
+  {
+   "tag": "1 de 4 · 5º lugar",
+   "duelo": {
+    "a": "135",
+    "b": "135",
+    "na": "Zico",
+    "nb": "Gabigol"
+   },
+   "duelo_size": 270,
+   "title": "gols cada um",
+   "text": "Zico fez todos pelo Flamengo. Gabigol chegou lá em novembro de 2026, pelo Santos, somando também Flamengo e Cruzeiro."
+  },
+  {
+   "tag": "2 de 4 · 4º e 3º lugares",
+   "duelo": {
+    "a": "153",
+    "b": "154",
+    "na": "4º Edmundo",
+    "nb": "3º Romário",
+    "sa": "em 316 jogos",
+    "sb": "em 251 jogos"
+   },
+   "duelo_size": 270,
+   "title": "gols: 1 de diferença",
+   "text": "Romário ficou na frente por um golzinho só. E com 65 jogos a menos que o Animal."
+  },
+  {
+   "tag": "3 de 4 · 2º lugar",
+   "big": "158",
+   "title": "gols de Fred",
+   "text": "É o maior artilheiro da era dos pontos corridos, que começou em 2003. Ninguém fez mais gols que ele nesse formato."
+  },
+  {
+   "tag": "4 de 4 · 1º lugar",
+   "big": "190",
+   "title": "gols de Dinamite",
+   "text": "Roberto Dinamite tem 32 gols a mais que o segundo colocado. O ídolo do Vasco hoje dá nome ao troféu de artilheiro do Brasileirão."
+  }
+ ],
+ "cta": "Zico ou Gabigol?",
+ "beats": [
+  {
+   "big": "GABIGOL<br>IGUALOU<br>ZICO.",
+   "small": "Top 5 do Brasileirão",
+   "dur": 2.0,
+   "size": 230
+  },
+  {
+   "label": "5º lugar",
+   "duelo": {
+    "a": "135",
+    "b": "135",
+    "na": "Zico",
+    "nb": "Gabigol"
+   },
+   "size": 270,
+   "small": "gols no Brasileirão",
+   "dur": 2.0
+  },
+  {
+   "label": "Por um gol",
+   "duelo": {
+    "a": "153",
+    "b": "154",
+    "na": "4º Edmundo",
+    "nb": "3º Romário"
+   },
+   "size": 270,
+   "small": "gols no Brasileirão",
+   "dur": 2.1
+  },
+  {
+   "big": "158",
+   "small": "gols: Fred, 2º lugar",
+   "dur": 1.7,
+   "size": 420
+  },
+  {
+   "big": "190",
+   "small": "gols: Roberto Dinamite, 1º lugar",
+   "dur": 2.0,
+   "size": 420
+  },
+  {
+   "big": "ZICO OU<br>GABIGOL?",
+   "small": "Comenta um nome só",
+   "dur": 1.9,
+   "size": 230
+  }
+ ],
+ "theme": "azul"
+}
