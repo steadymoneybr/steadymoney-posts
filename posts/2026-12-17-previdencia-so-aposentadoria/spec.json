@@ -1,0 +1,82 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Previdência é só<br>pra aposentar?",
+   "sub": "De R$ 1.000 de lucro, o imposto<br>leva R$ 350 ou R$ 100?",
+   "category": "mito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Previdência",
+   "big": "Longo prazo",
+   "sub": "O que é a previdência privada",
+   "bullets": [
+    "Você aplica e o dinheiro rende",
+    "O saque não depende da sua idade",
+    "Serve pra faculdade do filho, por exemplo",
+    "O que pesa é o tempo aplicado"
+   ],
+   "quote": "O nome engana:<br>não é só aposentadoria."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Previdência",
+   "big": "35% a 10%",
+   "sub": "A tabela regressiva",
+   "bullets": [
+    "Até 2 anos: 35% de imposto",
+    "Cai 5 pontos a cada 2 anos",
+    "De 8 a 10 anos: 15%",
+    "Mais de 10 anos: 10%"
+   ],
+   "quote": "Quanto mais tempo,<br>menos imposto."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Previdência",
+   "big": "R$ 2.280",
+   "sub": "A diferença em 18 anos",
+   "bullets": [
+    "R$ 10 mil num VGBL, a 10% ao ano",
+    "Em 1 ano: R$ 10.650 (renda fixa: R$ 10.825)",
+    "Em 18 anos: R$ 51.039",
+    "Na renda fixa comum: R$ 48.759"
+   ],
+   "quote": "O mesmo dinheiro,<br>outro prazo."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Previdência",
+   "big": "A taxa",
+   "sub": "A pegadinha do plano",
+   "bullets": [
+    "O exemplo usa o mesmo rendimento nos dois",
+    "Se a taxa tirar 0,3 ponto por ano, empata",
+    "Compare sempre depois das taxas",
+    "No PGBL, o imposto é sobre o total"
+   ],
+   "quote": "Taxa alta come<br>a vantagem."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Previdência",
+   "big": "8 e 10 anos",
+   "sub": "A regra de bolso",
+   "bullets": [
+    "Antes de 8 anos: paga mais imposto",
+    "De 8 a 10 anos: empata em 15%",
+    "Depois de 10 anos: paga menos"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>previdência é só<br>pra aposentar?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Serve pra qualquer plano longo",
+   "Sacou cedo? Imposto de até 35%",
+   "Após 10 anos, pode cair pra 10%"
+  ]
+ }
+}

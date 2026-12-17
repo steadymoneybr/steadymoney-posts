@@ -56,7 +56,7 @@ Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `m
 | 48 | Ação que caiu muito está barata? | Como Comprar uma Ação na B3 | mito | publicado 2026-12-08 |
 | 49 | Golpe do boleto falso | Finanças Básico | golpe | publicado 2026-12-10 |
 | 50 | CET x taxa de juros: o custo total do empréstimo | Finanças Compacto | confronto | publicado 2026-12-13 |
-| 51 | Previdência só serve pra aposentadoria? | Previdência Privada | mito | pendente |
+| 51 | Previdência só serve pra aposentadoria? | Previdência Privada | mito | publicado 2026-12-17 |
 | 52 | Golpe do falso influenciador de investimentos | Multiplicar Dinheiro com Risco Baixo | golpe | pendente |
 | 53 | Aluguel x financiamento: a conta além da parcela | Finanças Avançado | confronto | publicado 2026-12-09 |
 | 54 | Restituição do IR é dinheiro extra? | Finanças Básico | mito | publicado 2026-12-15 |

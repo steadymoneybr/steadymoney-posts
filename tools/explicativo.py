@@ -176,7 +176,7 @@ class Barras(El):
         super().__init__(e); s.it = e['itens']; s.max = e.get('max') or max(abs(i['valor']) for i in s.it)
         s.base = e.get('y', 1120); s.alt = e.get('altura', 470); s.coroa = set(e.get('coroa', []))
     def sprite(s, p):
-        n = len(s.it); bw = min(220, int(820 / n)); gap = min(260, (980 - n * bw) / max(1, n - 1)) if n > 1 else 0
+        lg = s.e.get('largura', 980); n = len(s.it); bw = min(220, int((lg - 160) / n)); gap = min(260, (lg - n * bw) / max(1, n - 1)) if n > 1 else 0
         x0 = (W - (n * bw + (n - 1) * gap)) / 2
         im = Image.new('RGBA', (W, s.alt + 260), (0, 0, 0, 0)); d = ImageDraw.Draw(im); b = s.alt + 150
         d.rounded_rectangle((40, b, W - 40, b + 14), 7, fill=NAVY + (255,))

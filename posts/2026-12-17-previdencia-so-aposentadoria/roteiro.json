@@ -1,0 +1,577 @@
+{
+ "titulo": "Previdência é só pra aposentar?",
+ "category": "mito",
+ "tag": "Educação Financeira",
+ "cenas": [
+  {
+   "fala": "Lucrou mil reais na previdência? O imposto leva *trezentos e cinquenta* ou *cem*?",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Previdência é só pra aposentar?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Imposto A",
+       "valor": "R$ 350",
+       "nota": "de R$ 1.000 de lucro",
+       "cor": "vermelho"
+      },
+      {
+       "rotulo": "Imposto B",
+       "valor": "R$ 100",
+       "nota": "de R$ 1.000 de lucro",
+       "cor": "verde"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Qual dos dois?",
+     "cor": "navy",
+     "y": 930,
+     "em": 6
+    }
+   ]
+  },
+  {
+   "fala": "Depende do *tempo*, não da sua idade. E ela serve pra *outros planos* também.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Previdência é só pra aposentar?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Imposto A",
+       "valor": "R$ 350",
+       "nota": "de R$ 1.000 de lucro",
+       "cor": "vermelho"
+      },
+      {
+       "rotulo": "Imposto B",
+       "valor": "R$ 100",
+       "nota": "de R$ 1.000 de lucro",
+       "cor": "verde"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Depende do tempo",
+     "y": 1010,
+     "em": 2
+    }
+   ]
+  },
+  {
+   "fala": "É um *investimento de longo prazo*. Serve até pra *faculdade do filho*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "O que é"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Investimento de longo prazo",
+       "cor": "verde",
+       "em": 2
+      },
+      {
+       "texto": "Faculdade do filho",
+       "cor": "verde",
+       "em": 9
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P37",
+     "altura": 420,
+     "base": 1180,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "Na tabela *regressiva*, uma das duas opções, o imposto começa em *trinta e cinco por cento*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Imposto por anos aplicados"
+    },
+    {
+     "tipo": "barras",
+     "max": 38,
+     "largura": 900,
+     "altura": 480,
+     "y": 1080,
+     "itens": [
+      {
+       "rotulo": "até 2",
+       "valor": 35,
+       "texto": "35%",
+       "cor": "vermelho"
+      },
+      {
+       "rotulo": "2 a 4",
+       "valor": 30,
+       "texto": "30%",
+       "cor": "vermelho"
+      },
+      {
+       "rotulo": "4 a 6",
+       "valor": 25,
+       "texto": "25%",
+       "cor": "vermelho"
+      },
+      {
+       "rotulo": "6 a 8",
+       "valor": 20,
+       "texto": "20%",
+       "cor": "vermelho"
+      },
+      {
+       "rotulo": "8 a 10",
+       "valor": 15,
+       "texto": "15%",
+       "cor": "gold"
+      },
+      {
+       "rotulo": "+ de 10",
+       "valor": 10,
+       "texto": "10%",
+       "cor": "verde"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Começa em 35%",
+     "cor": "vermelho",
+     "x": 690,
+     "y": 470,
+     "em": 11
+    }
+   ]
+  },
+  {
+   "fala": "E vai caindo: *dez por cento*, só depois de *dez anos*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Imposto por anos aplicados"
+    },
+    {
+     "tipo": "barras",
+     "max": 38,
+     "largura": 900,
+     "altura": 480,
+     "y": 1080,
+     "itens": [
+      {
+       "rotulo": "até 2",
+       "valor": 35,
+       "texto": "35%",
+       "cor": "vermelho"
+      },
+      {
+       "rotulo": "2 a 4",
+       "valor": 30,
+       "texto": "30%",
+       "cor": "vermelho"
+      },
+      {
+       "rotulo": "4 a 6",
+       "valor": 25,
+       "texto": "25%",
+       "cor": "vermelho"
+      },
+      {
+       "rotulo": "6 a 8",
+       "valor": 20,
+       "texto": "20%",
+       "cor": "vermelho"
+      },
+      {
+       "rotulo": "8 a 10",
+       "valor": 15,
+       "texto": "15%",
+       "cor": "gold"
+      },
+      {
+       "rotulo": "+ de 10",
+       "valor": 10,
+       "texto": "10%",
+       "cor": "verde"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Só depois de 10 anos",
+     "cor": "verde",
+     "x": 690,
+     "y": 470,
+     "em": 6
+    }
+   ]
+  },
+  {
+   "fala": "Na prática: *dez mil reais* num VGBL, previdência com imposto *só no lucro*, rendendo dez por cento ao ano.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Na prática"
+    },
+    {
+     "tipo": "cards",
+     "y": 560,
+     "itens": [
+      {
+       "rotulo": "Aplicação",
+       "valor": "R$ 10 mil",
+       "nota": "de uma vez só",
+       "cor": "navy"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "VGBL: imposto só no lucro",
+     "cor": "verde",
+     "y": 860,
+     "tamanho": 60,
+     "em": 9
+    },
+    {
+     "tipo": "selo",
+     "texto": "Rende 10% ao ano",
+     "cor": "navy",
+     "y": 1050,
+     "tamanho": 60,
+     "em": 13
+    }
+   ]
+  },
+  {
+   "fala": "Sacou em *um ano*? Sobram *dez mil, seiscentos e cinquenta*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Sacou em 1 ano"
+    },
+    {
+     "tipo": "numero",
+     "de": 10000,
+     "ate": 10650,
+     "prefixo": "R$ ",
+     "rotulo": "previdência, já sem imposto",
+     "y": 620,
+     "em": 4
+    }
+   ]
+  },
+  {
+   "fala": "Numa renda fixa comum, *rendendo o mesmo*, sobrariam *cento e setenta e cinco* a mais.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Sacou em 1 ano"
+    },
+    {
+     "tipo": "cards",
+     "y": 620,
+     "itens": [
+      {
+       "rotulo": "Previdência",
+       "valor": "R$ 10.650",
+       "nota": "imposto de 35%",
+       "cor": "gold"
+      },
+      {
+       "rotulo": "Renda fixa",
+       "valor": "R$ 10.825",
+       "nota": "imposto de 17,5%",
+       "cor": "navy"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "+ R$ 175",
+     "cor": "verde",
+     "x": 780,
+     "y": 930,
+     "em": 8
+    }
+   ]
+  },
+  {
+   "fala": "E em *dezoito anos*, pra faculdade? *Cinquenta e um mil e trinta e nove*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Sacou em 18 anos"
+    },
+    {
+     "tipo": "numero",
+     "de": 10000,
+     "ate": 51039,
+     "prefixo": "R$ ",
+     "rotulo": "previdência, já sem imposto",
+     "y": 620,
+     "em": 6
+    },
+    {
+     "tipo": "steady",
+     "pose": "P28",
+     "altura": 340,
+     "base": 1190,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "A renda fixa fica *dois mil, duzentos e oitenta* atrás.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "18 anos: imposto de 10% x 15%"
+    },
+    {
+     "tipo": "barras",
+     "altura": 420,
+     "y": 1110,
+     "max": 56000,
+     "coroa": [
+      0
+     ],
+     "itens": [
+      {
+       "rotulo": "Previdência",
+       "valor": 51039,
+       "texto": "R$ 51.039",
+       "cor": "gold"
+      },
+      {
+       "rotulo": "Renda fixa",
+       "valor": 48759,
+       "texto": "R$ 48.759",
+       "cor": "navy"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "- R$ 2.280",
+     "cor": "vermelho",
+     "x": 790,
+     "y": 480,
+     "em": 4
+    }
+   ],
+   "pausa": 0.6
+  },
+  {
+   "fala": "A regra: antes de *oito anos*, ela paga *mais imposto* que a renda fixa.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A regra"
+    },
+    {
+     "tipo": "medidor",
+     "de": 0,
+     "ate": 18,
+     "marcas": [
+      0,
+      8,
+      10,
+      18
+     ],
+     "pct": false,
+     "inicio": 0,
+     "valor": 5,
+     "zonas": [
+      [
+       0,
+       8,
+       "vermelho"
+      ],
+      [
+       8,
+       10,
+       "gold"
+      ],
+      [
+       10,
+       18,
+       "verde"
+      ]
+     ],
+     "rotulo": "Anos aplicados",
+     "y": 420
+    },
+    {
+     "tipo": "selo",
+     "texto": "Paga mais",
+     "cor": "vermelho",
+     "x": 300,
+     "y": 1090,
+     "tamanho": 56,
+     "em": 8
+    }
+   ]
+  },
+  {
+   "fala": "Depois de *dez*, paga *menos*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A regra"
+    },
+    {
+     "tipo": "medidor",
+     "de": 0,
+     "ate": 18,
+     "marcas": [
+      0,
+      8,
+      10,
+      18
+     ],
+     "pct": false,
+     "inicio": 5,
+     "valor": 14,
+     "zonas": [
+      [
+       0,
+       8,
+       "vermelho"
+      ],
+      [
+       8,
+       10,
+       "gold"
+      ],
+      [
+       10,
+       18,
+       "verde"
+      ]
+     ],
+     "rotulo": "Anos aplicados",
+     "y": 420
+    },
+    {
+     "tipo": "selo",
+     "texto": "Paga mais",
+     "cor": "vermelho",
+     "x": 300,
+     "y": 1090,
+     "tamanho": 56,
+     "em": 8
+    },
+    {
+     "tipo": "selo",
+     "texto": "Paga menos",
+     "cor": "verde",
+     "x": 780,
+     "y": 1090,
+     "tamanho": 56,
+     "em": 3
+    }
+   ],
+   "min": 2.6
+  },
+  {
+   "fala": "A pegadinha é a *taxa do plano*: se tirar *zero vírgula três* ponto por ano, essa vantagem some.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A pegadinha",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P24",
+     "altura": 600,
+     "base": 1160,
+     "x": 330
+    },
+    {
+     "tipo": "selo",
+     "texto": "Taxa come a vantagem",
+     "x": 690,
+     "y": 470,
+     "tamanho": 62,
+     "em": 4
+    },
+    {
+     "tipo": "selo",
+     "texto": "- 0,3 ponto ao ano",
+     "cor": "vermelho",
+     "x": 790,
+     "y": 720,
+     "tamanho": 50,
+     "em": 9
+    }
+   ]
+  },
+  {
+   "fala": "E aí, previdência é só pra aposentar? Comenta *sim* ou *não*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Previdência é só pra aposentar?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Imposto A",
+       "valor": "R$ 350",
+       "nota": "de R$ 1.000 de lucro",
+       "cor": "vermelho"
+      },
+      {
+       "rotulo": "Imposto B",
+       "valor": "R$ 100",
+       "nota": "de R$ 1.000 de lucro",
+       "cor": "verde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money pra aprender mais.",
+   "visual": [
+    {
+     "tipo": "marca",
+     "y": 560
+    },
+    {
+     "tipo": "steady",
+     "pose": "P10",
+     "altura": 330,
+     "base": 1180
+    }
+   ]
+  }
+ ]
+}

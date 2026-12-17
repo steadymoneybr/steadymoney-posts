@@ -54,7 +54,7 @@ Cada cena tem `fala` (o que o narrador diz; vira a legenda na tela) e `visual` (
 |---|---|---|
 | `faixa` | `texto`, `cor` (navy, gold, verde, vermelho), `y` (230) | título da cena, no topo. Toda cena tem uma |
 | `cards` | `itens` [{`rotulo`, `valor`, `nota`, `cor`, `cor_valor`}], `meio` ("?", "x", "=", "≠"), `y` (600) | 2 a 4 opções lado a lado. Valor curto ("15%", "R$ 43", "ISENTA") |
-| `barras` | `itens` [{`rotulo`, `valor`, `texto`, `cor`}], `coroa` [índices], `max`, `altura`, `y` (base, 1120) | comparar resultados em reais; a coroa marca o vencedor |
+| `barras` | `itens` [{`rotulo`, `valor`, `texto`, `cor`}], `coroa` [índices], `max`, `altura`, `y` (base, 1120), `largura` (980) | comparar resultados em reais; a coroa marca o vencedor |
 | `medidor` | `de`, `ate`, `marcas`, `inicio`, `valor`, `zonas` [[a,b,cor]], `rotulo`, `y` (420) | "depende de quanto": ponto de empate, faixa boa/ruim |
 | `linhas` | `series` [{`rotulo`, `valores`, `cor`}], `rotulos_x`, `zero`, `y` (400) | evolução no tempo (dívida crescendo, inflação comendo) |
 | `numero` | `de`, `ate`, `prefixo`, `sufixo`, `casas`, `rotulo`, `y` (680) | valor que corre ("R$ 1.000 viram R$ 4.600") |
