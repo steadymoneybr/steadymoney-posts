@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Pagar taxa<br>pra sacar?",
+   "sub": "Seu saldo mostra R$ 15 mil.<br>Pra liberar, pedem R$ 1.800.",
+   "category": "golpe"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Golpe",
+   "big": "O golpe",
+   "sub": "Como ele começa",
+   "bullets": [
+    "Uma plataforma promete lucro rápido",
+    "Você deposita, por exemplo, R$ 3.000",
+    "Em poucos dias, a tela mostra R$ 15.000",
+    "Parece que deu certo. Mas é só a tela"
+   ],
+   "quote": "O saldo cresce.<br>Mas só na tela."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Golpe",
+   "big": "A taxa",
+   "sub": "Na hora de sacar, vem a cobrança",
+   "bullets": [
+    "\"Imposto\": 15% de R$ 12 mil = R$ 1.800",
+    "Depois, \"taxa de saque\": R$ 900",
+    "Depois, \"seguro\" ou \"liberação\"",
+    "Cada taxa paga puxa a próxima"
+   ],
+   "quote": "Pagou uma?<br>Vem outra."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Golpe",
+   "big": "R$ 5.700",
+   "sub": "Quanto você já perdeu",
+   "bullets": [
+    "R$ 3.000 de depósito",
+    "+ R$ 1.800 de \"imposto\"",
+    "+ R$ 900 de \"taxa de saque\"",
+    "Quanto você sacou: R$ 0"
+   ],
+   "quote": "Prometido: R$ 15 mil.<br>Sacado: nada."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Golpe",
+   "big": "Imposto real",
+   "sub": "Como funciona de verdade",
+   "bullets": [
+    "Renda fixa: descontado do próprio valor",
+    "Ações: você mesmo paga depois, no DARF",
+    "O DARF vai pra Receita, não pra empresa",
+    "Ninguém paga imposto pra liberar saque"
+   ],
+   "quote": "Pediu depósito pra liberar?<br>O saldo nunca existiu."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Golpe",
+   "big": "O que fazer",
+   "sub": "Antes e depois do golpe",
+   "bullets": [
+    "Confira a autorização na CVM ou no BC",
+    "Não deposite mais nada",
+    "Cuidado com quem promete recuperar",
+    "Guarde os prints e registre um B.O."
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>já te pediram dinheiro<br>pra liberar um saque?<br>Sim ou não?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Saldo na tela não é dinheiro",
+   "Pediu depósito pra sacar? Pare",
+   "Imposto não se paga à plataforma"
+  ]
+ }
+}

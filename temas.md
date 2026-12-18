@@ -48,7 +48,7 @@ Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `m
 | 40 | Golpe do robô de trader que "rende sozinho" | Multiplicar Dinheiro com Risco Baixo | golpe | publicado 2026-12-05 |
 | 41 | Empréstimo pessoal x consignado: o custo real | Finanças Compacto | confronto | publicado 2026-12-07 |
 | 42 | Ganhar mais resolve as dívidas? | Finanças Compacto | mito | publicado 2026-12-06 |
-| 43 | Golpe da taxa pra liberar saque | Como Comprar uma Ação na B3 | golpe | pendente |
+| 43 | Golpe da taxa pra liberar saque | Como Comprar uma Ação na B3 | golpe | publicado 2026-12-18 |
 | 44 | Juro nominal x juro real | Renda Fixa | confronto | publicado 2026-12-11 |
 | 45 | Quem investe pouco não precisa declarar no IR? | Finanças Intermediário | mito | pendente |
 | 46 | Golpe do airdrop e da cripto que "só sobe" | Criptomoedas | golpe | pendente |

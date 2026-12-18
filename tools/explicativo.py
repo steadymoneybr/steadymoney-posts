@@ -175,13 +175,14 @@ class Barras(El):
     def __init__(s, e):
         super().__init__(e); s.it = e['itens']; s.max = e.get('max') or max(abs(i['valor']) for i in s.it)
         s.base = e.get('y', 1120); s.alt = e.get('altura', 470); s.coroa = set(e.get('coroa', []))
+        s.atr = [0.1 * i for i in range(len(s.it))]   # atraso de cada coluna (s); item com 'em' entra junto com a palavra
     def sprite(s, p):
         lg = s.e.get('largura', 980); n = len(s.it); bw = min(220, int((lg - 160) / n)); gap = min(260, (lg - n * bw) / max(1, n - 1)) if n > 1 else 0
         x0 = (W - (n * bw + (n - 1) * gap)) / 2
         im = Image.new('RGBA', (W, s.alt + 260), (0, 0, 0, 0)); d = ImageDraw.Draw(im); b = s.alt + 150
         d.rounded_rectangle((40, b, W - 40, b + 14), 7, fill=NAVY + (255,))
         for i, c in enumerate(s.it):
-            q = ease((p * s.dur - 0.1 * i) / 0.7); h = max(30, s.alt * abs(c['valor']) / s.max * q)
+            q = ease((p * s.dur - s.atr[i]) / 0.7); h = max(30, s.alt * abs(c['valor']) / s.max * q)
             x = x0 + i * (bw + gap); col = cor(c.get('cor', 'navy'))
             d.rounded_rectangle((x + 10, b - h + 10, x + bw + 10, b), 14, fill=SOMBRA + (255,))
             d.rounded_rectangle((x, b - h, x + bw, b), 14, fill=col + (255,), outline=NAVY + (255,), width=4)
@@ -439,6 +440,10 @@ def montar(cenas):
             o.t0 = 0 if not o.novo else (k['ts'][min(em, len(k['ts']) - 1)] if isinstance(em, int) else float(em))
             if e['tipo'] == 'lista':
                 o.t_itens = [k['ts'][min(it.get('em', 0), len(k['ts']) - 1)] if o.novo else -9 for it in e['itens']]
+            if e['tipo'] == 'barras' and o.novo and any('em' in it for it in e['itens']):
+                o.atr = [max(0.0, k['ts'][min(it['em'], len(k['ts']) - 1)] - o.t0) if 'em' in it else 0.1 * n
+                         for n, it in enumerate(e['itens'])]
+                o.dur = max(o.dur, max(o.atr) + 0.8)
             els.append(o)
         k['els'] = els; ant = {key(e) for e in k['c'].get('visual', [])}
         k['blocos'] = blocos(k['ws'])

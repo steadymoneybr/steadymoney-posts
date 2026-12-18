@@ -1,0 +1,369 @@
+{
+ "titulo": "Paga pra sacar?",
+ "category": "golpe",
+ "tag": "Educação Financeira",
+ "cenas": [
+  {
+   "fala": "Seu saldo mostra *quinze mil reais*. Pra sacar, cobram *mil e oitocentos* de imposto. Você pagaria?",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Você paga pra sacar?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Seu saldo",
+       "valor": "R$ 15 mil",
+       "nota": "na tela",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Pra sacar",
+       "valor": "R$ 1.800",
+       "nota": "de \"imposto\"",
+       "cor": "vermelho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Parece justo: imposto existe mesmo. Mas tem uma *pegadinha*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Você paga pra sacar?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Seu saldo",
+       "valor": "R$ 15 mil",
+       "nota": "na tela",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Pra sacar",
+       "valor": "R$ 1.800",
+       "nota": "de \"imposto\"",
+       "cor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Pegadinha",
+     "y": 1010,
+     "em": 5
+    }
+   ]
+  },
+  {
+   "fala": "Funciona assim: você deposita *três mil reais* numa plataforma de *lucro rápido*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Como começa"
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 3000,
+     "prefixo": "R$ ",
+     "rotulo": "Você deposita",
+     "y": 560,
+     "em": 4
+    },
+    {
+     "tipo": "steady",
+     "pose": "P14",
+     "altura": 400,
+     "base": 1180,
+     "em": 8
+    }
+   ]
+  },
+  {
+   "fala": "Em poucos dias, a tela mostra *quinze mil*: *doze mil de lucro*. Mas isso só existe na tela.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Lucro rápido?"
+    },
+    {
+     "tipo": "numero",
+     "de": 3000,
+     "ate": 15000,
+     "prefixo": "R$ ",
+     "rotulo": "Saldo na tela",
+     "y": 560,
+     "em": 6
+    },
+    {
+     "tipo": "selo",
+     "texto": "Lucro: R$ 12 mil",
+     "cor": "navy",
+     "x": 330,
+     "y": 880,
+     "em": 8
+    },
+    {
+     "tipo": "selo",
+     "texto": "Só na tela",
+     "y": 1040,
+     "em": 14,
+     "x": 760
+    }
+   ]
+  },
+  {
+   "fala": "Na hora de sacar, vem a cobrança: *imposto*, depois *taxa de saque*, depois mais uma.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Na hora de sacar",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "\"Imposto\": 15% de R$ 12 mil = R$ 1.800",
+       "cor": "vermelho",
+       "em": 7
+      },
+      {
+       "texto": "\"Taxa de saque\": R$ 900",
+       "cor": "vermelho",
+       "em": 9
+      },
+      {
+       "texto": "\"Seguro\", \"liberação\"...",
+       "cor": "vermelho",
+       "em": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Na prática: três mil de depósito, *mil e oitocentos* de imposto e *novecentos* de taxa.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A conta do golpe"
+    },
+    {
+     "tipo": "barras",
+     "max": 3200,
+     "altura": 400,
+     "y": 1060,
+     "itens": [
+      {
+       "rotulo": "Depósito",
+       "valor": 3000,
+       "texto": "R$ 3.000",
+       "cor": "navy",
+       "em": 2
+      },
+      {
+       "rotulo": "\"Imposto\"",
+       "valor": 1800,
+       "texto": "R$ 1.800",
+       "cor": "vermelho",
+       "em": 6
+      },
+      {
+       "rotulo": "\"Taxa\"",
+       "valor": 900,
+       "texto": "R$ 900",
+       "cor": "vermelho",
+       "em": 12
+      }
+     ],
+     "largura": 900
+    }
+   ]
+  },
+  {
+   "fala": "Somando tudo, você perdeu *cinco mil e setecentos reais*. E sacou *zero*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A conta do golpe"
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 5700,
+     "prefixo": "R$ ",
+     "rotulo": "Você perdeu",
+     "y": 560,
+     "em": 4
+    },
+    {
+     "tipo": "selo",
+     "texto": "Sacado: R$ 0",
+     "cor": "vermelho",
+     "y": 1010,
+     "em": 10
+    }
+   ]
+  },
+  {
+   "fala": "Mas imposto de verdade sai *do próprio valor* ou é pago depois, na guia da Receita: o *DARF*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Imposto de verdade",
+     "cor": "verde"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Descontado do próprio valor",
+       "cor": "verde",
+       "em": 4
+      },
+      {
+       "texto": "Ou pago depois, no DARF",
+       "cor": "verde",
+       "em": 10
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P12",
+     "altura": 440,
+     "base": 1180
+    }
+   ]
+  },
+  {
+   "fala": "Ou seja: pediram dinheiro *antes* pra liberar o saque? Então o saldo *nunca existiu*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Sinal de golpe",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P31",
+     "altura": 600,
+     "base": 1160,
+     "x": 360
+    },
+    {
+     "tipo": "selo",
+     "texto": "Pagar antes?",
+     "x": 750,
+     "y": 700,
+     "em": 4
+    }
+   ]
+  },
+  {
+   "fala": "Mas atenção: depois aparece alguém prometendo *recuperar* o dinheiro. E cobra *outra taxa*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A segunda pegadinha",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P32",
+     "altura": 600,
+     "base": 1160,
+     "x": 360
+    },
+    {
+     "tipo": "selo",
+     "texto": "Golpe 2",
+     "x": 750,
+     "y": 700,
+     "em": 6
+    }
+   ]
+  },
+  {
+   "fala": "Antes de depositar, confira se a empresa é autorizada pela *CVM* ou pelo *Banco Central*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Antes de depositar"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P24",
+     "altura": 560,
+     "base": 1160,
+     "x": 360
+    },
+    {
+     "tipo": "selo",
+     "texto": "CVM ou BC",
+     "cor": "verde",
+     "x": 750,
+     "y": 700,
+     "em": 10
+    }
+   ]
+  },
+  {
+   "fala": "E aí, já te pediram dinheiro pra liberar um saque? Comenta *sim* ou *não*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Você paga pra sacar?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Seu saldo",
+       "valor": "R$ 15 mil",
+       "nota": "na tela",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Pra sacar",
+       "valor": "R$ 1.800",
+       "nota": "de \"imposto\"",
+       "cor": "vermelho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money pra aprender mais.",
+   "visual": [
+    {
+     "tipo": "marca",
+     "y": 560
+    },
+    {
+     "tipo": "steady",
+     "pose": "P10",
+     "altura": 330,
+     "base": 1180
+    }
+   ]
+  }
+ ]
+}
