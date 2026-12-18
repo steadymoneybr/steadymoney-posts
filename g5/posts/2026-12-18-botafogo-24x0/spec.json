@@ -1,0 +1,85 @@
+{
+ "formato": "curiosidade",
+ "pilar": "ABSURDO",
+ "tag": "Absurdo",
+ "vtag": "Absurdo",
+ "vfoot": "Maior goleada do Brasil",
+ "kicker": "Maior goleada do Brasil",
+ "hook": "24 a 0.<br>Num jogo<br>oficial.",
+ "hook_size": 210,
+ "lead": "Botafogo x Mangueira, Campeonato Carioca de 1909. Até hoje, nenhum placar do futebol brasileiro superou esse.",
+ "date": "18.12.2026",
+ "source": "Lance / Wikipedia",
+ "slides": [
+  {
+   "tag": "1 de 4 · O jogo",
+   "big": "24x0",
+   "title": "Botafogo x Mangueira",
+   "text": "Campeonato Carioca, 30 de maio de 1909. Jogo oficial, valendo pelo campeonato."
+  },
+  {
+   "tag": "2 de 4 · O artilheiro",
+   "big": "9",
+   "title": "gols de Gilbert Hime",
+   "text": "Sozinho, ele fez 9 gols na mesma partida. O Mangueira, um clube pequeno do Rio, não fez nenhum."
+  },
+  {
+   "tag": "3 de 4 · Compara",
+   "duelo": {
+    "a": "6",
+    "b": "24",
+    "na": "7 a 1 (2014)",
+    "nb": "24 a 0 (1909)"
+   },
+   "duelo_size": 230,
+   "title": "gols de diferença",
+   "text": "O 7 a 1 da Copa de 2014 teve 6 gols de diferença. Esse jogo teve 24."
+  },
+  {
+   "tag": "4 de 4 · O recorde",
+   "big": "117",
+   "title": "anos de recorde",
+   "text": "É a maior goleada da história do futebol brasileiro. Mais de um século depois, ninguém superou."
+  }
+ ],
+ "cta": "Sabia? Sim ou não?",
+ "beats": [
+  {
+   "big": "24 A 0.",
+   "small": "Num jogo oficial.",
+   "dur": 2.0,
+   "size": 300
+  },
+  {
+   "big": "BOTAFOGO<br>X MANGUEIRA",
+   "small": "Campeonato Carioca de 1909",
+   "dur": 2.0,
+   "size": 170
+  },
+  {
+   "big": "9 GOLS",
+   "small": "só de Gilbert Hime",
+   "dur": 1.8,
+   "size": 300
+  },
+  {
+   "label": "Gols de diferença",
+   "duelo": {
+    "a": "6",
+    "b": "24",
+    "na": "7 a 1 (2014)",
+    "nb": "24 a 0 (1909)"
+   },
+   "size": 300,
+   "small": "18 gols a mais",
+   "dur": 2.2
+  },
+  {
+   "big": "SABIA?",
+   "small": "Responde: sim ou não",
+   "dur": 2.0,
+   "size": 300
+  }
+ ],
+ "theme": "escuro"
+}
