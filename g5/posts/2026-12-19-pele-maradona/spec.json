@@ -1,0 +1,119 @@
+{
+ "formato": "curiosidade",
+ "pilar": "QUEM É MAIOR?",
+ "tag": "Duelo de craques",
+ "vtag": "Quem é maior?",
+ "vfoot": "Quem é maior?",
+ "kicker": "Quem é maior?",
+ "hook": "Pelé<br>ou<br>Maradona?",
+ "hook_size": 200,
+ "lead": "O Rei e o Diego, lado a lado, em quatro números. Quem decide é você.",
+ "date": "19.12.2026",
+ "source": "FIFA / Wikipedia / A Gazeta / CNN Brasil",
+ "slides": [
+  {
+   "tag": "1 de 4 · Títulos",
+   "duelo": {
+    "a": "3",
+    "b": "1",
+    "na": "Pelé",
+    "nb": "Maradona",
+    "sa": "1958, 1962 e 1970",
+    "sb": "1986"
+   },
+   "title": "Copas do Mundo ganhas",
+   "text": "Pelé é o único jogador com três títulos de Copa. Maradona levou a Argentina ao bi no México."
+  },
+  {
+   "tag": "2 de 4 · Copa do Mundo",
+   "duelo": {
+    "a": "12",
+    "b": "8",
+    "na": "Pelé",
+    "nb": "Maradona",
+    "sa": "em 14 jogos",
+    "sb": "em 21 jogos"
+   },
+   "title": "Gols em Copas",
+   "text": "Os dois jogaram quatro Copas. Pelé marcou mais, mesmo entrando em campo 7 vezes a menos."
+  },
+  {
+   "tag": "3 de 4 · Seleção",
+   "duelo": {
+    "a": "77",
+    "b": "34",
+    "na": "Pelé",
+    "nb": "Maradona",
+    "sa": "pelo Brasil",
+    "sb": "pela Argentina"
+   },
+   "title": "Gols pela seleção",
+   "text": "Contando só jogos oficiais. Os 77 de Pelé foram recorde da Seleção por mais de 50 anos."
+  },
+  {
+   "tag": "4 de 4 · Copa ganha",
+   "duelo": {
+    "a": "17",
+    "b": "25",
+    "na": "Pelé",
+    "nb": "Maradona",
+    "sa": "anos, em 1958",
+    "sb": "anos, em 1986"
+   },
+   "title": "Idade ao ganhar a 1ª Copa",
+   "text": "Pelé é o campeão do mundo mais jovem da história. Maradona ergueu a taça como capitão."
+  }
+ ],
+ "cta": "Pelé ou Maradona?",
+ "beats": [
+  {
+   "big": "PELÉ<br>OU<br>MARADONA?",
+   "small": "Quem é maior?",
+   "dur": 1.8,
+   "size": 200
+  },
+  {
+   "label": "Copas do Mundo ganhas",
+   "duelo": {
+    "a": "3",
+    "b": "1",
+    "na": "Pelé",
+    "nb": "Maradona",
+    "sa": "1958, 62 e 70",
+    "sb": "1986"
+   },
+   "dur": 2.1
+  },
+  {
+   "label": "Gols em Copas",
+   "duelo": {
+    "a": "12",
+    "b": "8",
+    "na": "Pelé",
+    "nb": "Maradona",
+    "sa": "em 14 jogos",
+    "sb": "em 21 jogos"
+   },
+   "dur": 2.1
+  },
+  {
+   "label": "Gols pela seleção",
+   "duelo": {
+    "a": "77",
+    "b": "34",
+    "na": "Pelé",
+    "nb": "Maradona",
+    "sa": "pelo Brasil",
+    "sb": "pela Argentina"
+   },
+   "dur": 2.1
+  },
+  {
+   "big": "PELÉ<br>OU<br>MARADONA?",
+   "small": "Comenta um nome só",
+   "dur": 1.9,
+   "size": 200
+  }
+ ],
+ "theme": "claro"
+}
