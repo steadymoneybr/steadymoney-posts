@@ -25,4 +25,10 @@ _(nenhuma entrada ainda)_
 
 ## Desempenho do mês
 
-_(nenhuma entrada ainda)_
+### 19/12/2026 (posts de 19/11 a 19/12: 14 Reels + 15 carrosséis; o explicativo animado só começou em 13/12, então quase tudo aqui é do formato antigo)
+- **Retenção fraca:** taxa de pulo nos 3 primeiros segundos com mediana de 85,8%; a maioria dos Reels teve 2 a 3 s de tempo médio assistido. O problema nº 1 é o começo do vídeo.
+- **Ganchos que funcionaram:** custo concreto e alto ligado a decisão real ("Imóvel de R$ 300 mil": 275 views, a melhor aba Reels), promessa absurda fácil de entender ("R$ 1.000 num robô de 1% ao dia"), golpe reconhecível com medo/urgência ("O banco ligou pedindo sua senha?", o que mais trouxe seguidores) e conta de dívida/juros simples ("Pegou R$ 10 mil a 3% ao mês"). Carrosséis no topo: "A ação caiu muito. Ficou barata?", golpe do "saldo de R$ 15 mil", "Mesmo lucro de R$ 2 mil: ação ou FII?", "ETF tem isenção dos R$ 20 mil?", "R$ 1.000 no cheque especial".
+- **Ganchos que falharam:** benefício abstrato que exige pensar ("Caiu R$ 2.400 de restituição": 10 views, 100% de pulo), sonho distante ("Viver de R$ 4 mil por mês") e o carrossel "Rotativo ou parcelado: 446% ou 194,7%?" (não saiu da base).
+- **Salvamentos/compartilhamentos quase zero:** 3 salvamentos no mês, todos em Reels; nenhum carrossel foi salvo. O "Salva esse post" não converte. Melhor combinado: "Poupança é o investimento mais seguro?" (1 salvamento, 2 compartilhamentos).
+- **Origem do alcance:** Stories responderam por 66,7% das views dos Reels e 83,5% das dos carrosséis; aba Reels 20,1%; Explorar ~2% (0% nos carrosséis). Todo post com views vindas de Stories passou de 129 views; os sem Stories ficaram entre 10 e 71. Forte associação (não prova causa) com o Vini compartilhar o post nos Stories.
+- **Para usar:** 1º segundo com movimento e o número/conflito já falado (nada de abrir com contexto); preferir custo concreto, golpe reconhecível, promessa absurda com conta e comparação de imposto em reais; evitar benefício abstrato e "sonho de renda"; trocar o CTA de salvar por um motivo concreto (ex.: "salva pra fazer a conta antes de assinar").
