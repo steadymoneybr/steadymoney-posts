@@ -21,7 +21,17 @@ O Vini pergunta ao Muse e encaminha as respostas ao Claude, que registra aqui. O
 
 ## Assuntos em alta
 
-_(nenhuma entrada ainda)_
+### 19/12/2026 (semana de 12 a 19/12; números citados pelo Muse precisam ser conferidos na web antes de usar)
+Prioridade (o Muse e o Claude concordam, cabem no explicativo com conta e pegadinha):
+1. **Imposto de 5% em LCI, LCA, CRI e CRA a partir de 2027 (pacote fiscal):** confronto "isenta hoje numa taxa fraca x tributada com taxa melhor", conta líquida em reais, pegadinha do prazo. Confirmar regra, alíquota e data na fonte oficial.
+2. **Produto que paga até 120% do CDI sem FGC (caso da cripto/corretora que viralizou):** mito/golpe-alerta: "120% do CDI é sempre melhor que 100%?", com taxa promocional, limite e ausência de FGC como pegadinha. Não citar a marca nem recomendar contra/a favor dela: falar do tipo de produto.
+3. **Onde deixar a 2ª parcela do 13º / reserva:** confronto Tesouro Selic (e o novo Tesouro Reserva, se confirmado) x poupança x caixinha de banco, quanto rende líquido em reais no mês. Sem dizer "o melhor é X": mostrar quando cada um faz sentido.
+Também em alta (usar com cuidado):
+4. **Golpe da falsa central / segurança do Pix** (o ataque à Caixa dominou a semana): golpe reconhecível, ótimo para "ALERTA DE GOLPE"; usar o caso real só com fatos confirmados em fonte, foco em como o golpe da falsa central funciona.
+5. **Renda fixa com a Selic alta:** "quanto R$ X rende por mês, já líquido?". Confirmar a Selic atual.
+6. **PGBL no fim do ano:** mito "PGBL sempre reduz imposto?", quem realmente se beneficia (só quem faz a declaração completa), conta da restituição.
+7. **Dividendo alto x dividendo sustentável (FIIs e ações em dezembro):** conceito/mito, sem citar tickers nem agenda de pagamentos.
+Evitar (fere as regras da marca): rankings de "melhores investimentos/ações/FIIs para 2027", agendas de dividendos com tickers, carteira pessoal com ativos e formatos de rosto na câmera ou entrevista de rua (o Vini não aparece). Lição de formato da semana: listas com número fechado no gancho e tom direto/opinativo performaram melhor que tutorial frio.
 
 ## Desempenho do mês
 
