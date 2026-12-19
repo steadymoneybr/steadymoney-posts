@@ -1,0 +1,82 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "FII com 20% vazio:<br>quanto cai?",
+   "sub": "Seu fundo paga R$ 90 por mês.<br>Com vacância, sobra R$ 72?",
+   "category": "conceito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Vacância",
+   "big": "Vacância",
+   "sub": "Imóvel sem inquilino",
+   "bullets": [
+    "É a parte do fundo que está vazia",
+    "Imóvel vazio não paga aluguel",
+    "Inadimplência: ocupado, mas sem pagar",
+    "No seu bolso, as duas dão no mesmo"
+   ],
+   "quote": "Aluguel que não entra<br>não vira rendimento."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Vacância",
+   "big": "R$ 90",
+   "sub": "O fundo lotado",
+   "bullets": [
+    "Exemplo hipotético: R$ 10 mil no fundo",
+    "Entram R$ 100 de aluguel por mês",
+    "O fundo tira R$ 10 de custos",
+    "Sobram R$ 90 pra você"
+   ],
+   "quote": "Esse é o ponto<br>de partida."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Vacância",
+   "big": "R$ 65",
+   "sub": "O fundo com 20% vazio",
+   "bullets": [
+    "O aluguel cai pra R$ 80",
+    "Os custos do fundo seguem em R$ 10",
+    "Imóvel vazio paga condomínio e IPTU: R$ 5",
+    "Sobram R$ 65, e não R$ 72"
+   ],
+   "quote": "Imóvel vazio<br>também custa."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Vacância",
+   "big": "−28%",
+   "sub": "O corte no rendimento",
+   "bullets": [
+    "20% de vacância no exemplo",
+    "O rendimento caiu de R$ 90 pra R$ 65",
+    "Corte de quase 30%",
+    "Os custos fixos pesam mais"
+   ],
+   "quote": "A queda é maior<br>que a vacância."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Vacância",
+   "big": "1 inquilino",
+   "sub": "A pegadinha",
+   "bullets": [
+    "Um inquilino só: de 0% a 100% vazio",
+    "Veja a vacância no relatório mensal",
+    "Olhe antes do rendimento"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>você olha a vacância<br>antes de comprar?"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Vacância: imóvel sem inquilino",
+   "Vazio ainda paga condomínio",
+   "No exemplo: 20% vazio, −28%"
+  ]
+ }
+}

@@ -1,0 +1,401 @@
+{
+ "titulo": "FII com 20% vazio: R$ 90 ou R$ 72?",
+ "category": "conceito",
+ "tag": "Educação Financeira",
+ "cenas": [
+  {
+   "fala": "Seu fundo imobiliário paga *noventa reais*. Com *vinte por cento* vazio, cai só pra setenta e dois?",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "FII vazio: quanto cai?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Lotado",
+       "valor": "R$ 90",
+       "nota": "por mês",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "20% vazio",
+       "valor": "R$ 72",
+       "nota": "por mês?",
+       "cor": "gold"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Parece lógico: vinte por cento a menos. Mas cai *mais*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "FII vazio: quanto cai?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Lotado",
+       "valor": "R$ 90",
+       "nota": "por mês",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "20% vazio",
+       "valor": "R$ 72",
+       "nota": "por mês?",
+       "cor": "gold"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Cai mais",
+     "cor": "vermelho",
+     "y": 1010,
+     "em": 8
+    }
+   ]
+  },
+  {
+   "fala": "Isso se chama *vacância*: a parte dos imóveis do fundo que está *sem inquilino*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "O que é vacância"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Imóvel vazio =\naluguel que não entra",
+     "tamanho": 78,
+     "y": 470,
+     "em": 3
+    },
+    {
+     "tipo": "steady",
+     "pose": "P03",
+     "altura": 480,
+     "base": 1180,
+     "em": 10
+    }
+   ]
+  },
+  {
+   "fala": "E tem a *inadimplência*: o inquilino está lá, mas não paga. Dá *no mesmo*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Vacância e inadimplência"
+    },
+    {
+     "tipo": "cards",
+     "meio": "=",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Vacância",
+       "valor": "VAZIO",
+       "nota": "sem inquilino",
+       "cor": "navy",
+       "cor_valor": "vermelho"
+      },
+      {
+       "rotulo": "Inadimplência",
+       "valor": "CALOTE",
+       "nota": "não paga",
+       "cor": "navy",
+       "cor_valor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Mesmo efeito",
+     "y": 1010,
+     "em": 11
+    }
+   ]
+  },
+  {
+   "fala": "Na prática: você tem *dez mil reais* num fundo hipotético. Lotado, entram *cem reais* de aluguel por mês.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 10 mil no fundo"
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 100,
+     "prefixo": "R$ ",
+     "rotulo": "de aluguel por mês",
+     "y": 560,
+     "em": 12
+    },
+    {
+     "tipo": "steady",
+     "pose": "P28",
+     "altura": 400,
+     "base": 1150
+    }
+   ]
+  },
+  {
+   "fala": "Tira *dez* de custos, como a taxa de administração, e te repassa *noventa*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Lotado"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Aluguel: R$ 100",
+       "cor": "verde"
+      },
+      {
+       "texto": "Custos do fundo: −R$ 10",
+       "cor": "vermelho",
+       "em": 1
+      },
+      {
+       "texto": "Pra você: R$ 90",
+       "cor": "verde",
+       "em": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vinte por cento vazio: o aluguel cai pra *oitenta*. E imóvel vazio ainda paga *condomínio e IPTU*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "20% vazio",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Aluguel: R$ 80",
+       "cor": "vermelho",
+       "em": 7
+      },
+      {
+       "texto": "Custos do fundo: −R$ 10",
+       "cor": "vermelho"
+      },
+      {
+       "texto": "Condomínio e IPTU: −R$ 5",
+       "cor": "vermelho",
+       "em": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Nesse exemplo, *cinco reais*. Aí, em vez de setenta e dois, sobram só *sessenta e cinco*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Quanto sobra pra você"
+    },
+    {
+     "tipo": "barras",
+     "max": 95,
+     "altura": 400,
+     "y": 1080,
+     "itens": [
+      {
+       "rotulo": "Lotado",
+       "valor": 90,
+       "texto": "R$ 90",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Conta rápida",
+       "valor": 72,
+       "texto": "R$ 72",
+       "cor": "gold",
+       "em": 8
+      },
+      {
+       "rotulo": "Na real",
+       "valor": 65,
+       "texto": "R$ 65",
+       "cor": "vermelho",
+       "em": 13
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Imóvel vazio: −R$ 5",
+     "cor": "vermelho",
+     "x": 640,
+     "y": 460,
+     "em": 2
+    }
+   ]
+  },
+  {
+   "fala": "Ou seja: vinte por cento de vacância cortou *quase trinta por cento* do seu rendimento.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Quanto sobra pra você"
+    },
+    {
+     "tipo": "barras",
+     "max": 95,
+     "altura": 400,
+     "y": 1080,
+     "itens": [
+      {
+       "rotulo": "Lotado",
+       "valor": 90,
+       "texto": "R$ 90",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Conta rápida",
+       "valor": 72,
+       "texto": "R$ 72",
+       "cor": "gold",
+       "em": 8
+      },
+      {
+       "rotulo": "Na real",
+       "valor": 65,
+       "texto": "R$ 65",
+       "cor": "vermelho",
+       "em": 13
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "−28%",
+     "cor": "vermelho",
+     "x": 780,
+     "y": 460,
+     "em": 8
+    }
+   ]
+  },
+  {
+   "fala": "Mas atenção: com *um inquilino só*, o fundo pode ficar *cem por cento vazio* de uma vez.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A pegadinha",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P31",
+     "altura": 600,
+     "base": 1160,
+     "x": 360
+    },
+    {
+     "tipo": "selo",
+     "texto": "1 inquilino",
+     "x": 790,
+     "y": 700,
+     "em": 3
+    },
+    {
+     "tipo": "selo",
+     "texto": "100% vazio",
+     "cor": "vermelho",
+     "x": 790,
+     "y": 930,
+     "em": 10
+    }
+   ]
+  },
+  {
+   "fala": "Por isso, antes de olhar quanto o fundo paga, veja a *vacância* no *relatório mensal*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Antes de olhar o rendimento"
+    },
+    {
+     "tipo": "steady",
+     "pose": "P24",
+     "altura": 560,
+     "base": 1160,
+     "x": 360
+    },
+    {
+     "tipo": "selo",
+     "texto": "Relatório mensal",
+     "cor": "verde",
+     "x": 740,
+     "y": 540,
+     "em": 13
+    }
+   ]
+  },
+  {
+   "fala": "E você, olha a vacância antes de comprar? Comenta *sim* ou *não*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "FII vazio: quanto cai?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "?",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Lotado",
+       "valor": "R$ 90",
+       "nota": "por mês",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "20% vazio",
+       "valor": "R$ 72",
+       "nota": "por mês?",
+       "cor": "gold"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money pra aprender mais.",
+   "visual": [
+    {
+     "tipo": "marca",
+     "y": 560
+    },
+    {
+     "tipo": "steady",
+     "pose": "P10",
+     "altura": 330,
+     "base": 1180
+    }
+   ]
+  }
+ ]
+}

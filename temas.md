@@ -34,7 +34,7 @@ Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `m
 | 26 | FGC: o que ele cobre (e o que não cobre) | Renda Fixa | mito | publicado 2026-11-16 |
 | 27 | Liquidez: o dinheiro precisa estar disponível? | Finanças Básico | conceito | publicado 2026-11-22 |
 | 28 | Home broker: os campos de uma ordem | Como Comprar uma Ação na B3 | conceito | pendente |
-| 29 | Vacância e inadimplência em FIIs | Fundos Imobiliários | conceito | pendente |
+| 29 | Vacância e inadimplência em FIIs | Fundos Imobiliários | conceito | publicado 2026-12-19 |
 | 30 | Planejamento sucessório: por que pensar nisso cedo | Finanças Avançado | conceito | pendente |
 | 31 | Golpe da falsa central de segurança do banco | Finanças Básico | golpe | publicado 2026-11-27 |
 | 32 | Rotativo x parcelamento da fatura | Finanças Básico | confronto | publicado 2026-11-28 |
