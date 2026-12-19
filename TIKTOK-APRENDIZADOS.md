@@ -2,6 +2,9 @@
 
 Atualizado pela análise semanal (toda segunda). Uma linha por aprendizado, com data e número que sustenta. O agente de TikTok (`TIKTOK.md`) lê antes de criar.
 
+## Linha de base dos Reels (19/11 a 19/12/2026, Insights via Muse, MUSE.md)
+- Taxa de pulo nos 3 primeiros segundos: mediana de 85,8%; tempo médio assistido de 2 a 3 s na maioria. Melhores: 57,1% (previdência, só 24 views), 78,5% (robô de 1% ao dia), 78,7% (banco pedindo senha), 80,8% (imóvel de R$ 300 mil, 275 views). Salvamentos: 3 no mês. Meta do formato de episódio (desde 19/12/2026): baixar a mediana de pulo para menos de 75% e subir o tempo médio para mais de 5 s.
+
 ## Linha de base (29/10 a 13/11/2026, dados do Metricool em 14/11)
 | Vídeo | Formato | Duração | Views | Curtidas |
 |---|---|---|---|---|
