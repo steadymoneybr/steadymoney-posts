@@ -37,7 +37,11 @@ Todos os vídeos do TikTok usam a trilha padrão aprovada pelo Vini (`assets/tri
 8. Quando ele responder "aprovado": `updateScheduledPost` com `draft: false` nos dois posts (mantendo todo o resto). Depois do horário de publicação, se tiver como, confira com `getScheduledPosts` se algum status ficou `ERROR` e avise o Vini se ficou. Se pedir ajuste: ajuste, gere de novo, suba e atualize os posts (continuam rascunho até aprovar).
 9. Marque o tema como `publicado AAAA-MM-DD` em `temas.md` e faça commit/push.
 
-## VÍDEO DO DIA: EXPLICATIVO ANIMADO (Vini, 13/12/2026 — prevalece sobre as duas seções de vídeo abaixo)
+## VÍDEO DO DIA: EPISÓDIO ANIMADO (Vini, 19/12/2026 — prevalece sobre tudo abaixo sobre vídeo)
+
+Todo vídeo do dia é um episódio curto com história, conforme o `EPISODIO.md` (narrativa, gancho, elenco, pacote do dia, checklist) e o `ELENCO.md` (bíblia visual). O gerador continua o `tools/explicativo.py` (parte técnica no `EXPLICATIVO.md`). Pacote do dia: `roteiro.json` com `ficha`, `legenda.txt`, `comentario.txt` (primeiro comentário do Instagram, via `firstCommentText`), vídeo, capa, story e 1 linha na `SERIE.md`. Fila de temas: critérios no topo do `temas.md`.
+
+## VÍDEO DO DIA: EXPLICATIVO ANIMADO (Vini, 13/12/2026 — técnica ainda válida; narrativa substituída pelo EPISODIO.md)
 
 Todo vídeo do dia (TikTok e Reel) segue o `EXPLICATIVO.md`: `posts/AAAA-MM-DD-slug/roteiro.json` → `python3 tools/explicativo.py <roteiro.json> <pasta>/video.mp4 --check` (conferir os checks e a `capa-video.jpg`) → sem `--check` (com a `ELEVENLABS_API_KEY` no mesmo comando) → `python3 tools/capa_inicio.py <pasta>/capa-video.jpg <pasta>/video.mp4`. O `explicativo.py` já gera a `capa-video.jpg` (não rode o `video.py --capa`). Acabou a alternância slides/Steady; o `spec.json` continua existindo (carrossel do dia de carrossel e story). **A legenda de todo post do dia segue o padrão novo da seção "Legenda" do `EXPLICATIVO.md`**, que substitui o "Padrão da legenda" do fim deste arquivo e a regra de legenda curta.
 

@@ -1,0 +1,119 @@
+# EPISÓDIO ANIMADO — skill de criação de vídeo da Steady Money (desde 19/12/2026)
+
+**Decidido pelo Vini em 19/12/2026.** Todo vídeo do dia (Reel + TikTok) passa a ser um **episódio curto com história**: um personagem com dinheiro em jogo, uma decisão que parece óbvia, a pegadinha revelada, a conta mostrada com o dinheiro mudando de lugar na tela e uma regra prática no fim. Mantém a assinatura da página (pergunta com número → conta → pegadinha → resumo → comentário) e o gerador de sempre (`tools/explicativo.py`); o que muda é a forma de contar.
+
+Este arquivo **manda na narrativa** (estrutura, gancho, personagens, pegadinha, final). O `EXPLICATIVO.md` continua mandando na **parte técnica** (campos do `roteiro.json`, tipos de elemento, sincronia, legenda do post). Se os dois discordarem sobre estrutura ou duração, vale este arquivo.
+
+## 1. Por que mudamos (dados reais, MUSE.md, 19/12/2026)
+
+- 85,8% de taxa de pulo nos 3 primeiros segundos (mediana) e 2 a 3 s assistidos em média: o começo não segura.
+- Quase zero salvamento e compartilhamento de gente de fora (o "1 compartilhamento" de quase todo post é o repost do Vini no story pessoal).
+- O que funcionou: custo concreto e alto, golpe reconhecível, promessa absurda que a conta desmonta, comparação de imposto em reais.
+- O que falhou: benefício abstrato que exige pensar (restituição), sonho distante (viver de renda), tema de dívida que não conversa com quem investe.
+- Referências de mecanismo (nunca copiar personagem, bordão, roteiro, paleta ou identidade): **@financeirodicas** (personagem + situação concreta virando conta + uma pegadinha + regra prática; o golpe do Pix devolvido passou de 500 mil views) e **@financasnoesquema** (mistério cotidiano no 1º segundo, antagonista recorrente, caso real ou lei como prova, pergunta de experiência no fim).
+
+## 2. Público e temas
+
+- **Público principal: quem já começou a investir.** Orçamento, salário e dívida só entram quando competem com uma decisão de investimento ou são a própria pegadinha.
+- As dores que viram episódio: taxa que ninguém vê, rentabilidade comparada do jeito errado, imposto, liquidez, garantia (FGC) e risco, dividendo confundido com lucro, promessa de retorno alto, golpe bancário, pirâmide e falsa central, decisão boa no produto ou prazo errado.
+- Temas fortes: renda fixa (Tesouro, CDB, LCI/LCA), FGC, fundos e taxas, FIIs, ações, ETFs, previdência, IR, golpes contra investidor.
+
+## 3. Estrutura do episódio (50 a 75 s, 11 a 15 cenas)
+
+| Tempo | Bloco | O que acontece | Na tela |
+|---|---|---|---|
+| 0–3 s | **Conflito com número** | 1ª fala = perigo, perda, contradição ou promessa absurda, com o número. Nada de "você sabia", contexto, definição ou nome de produto antes do problema. | Faixa + o número grande (cards/celular/numero) + personagem já em risco (`anim: treme` ou pose de susto). Essa tela vira a capa. |
+| 3–10 s | **Situação reconhecível** | Quem é o personagem, quanto dinheiro tem em jogo, qual decisão precisa tomar. | Personagem + valor (balão, numero ou cards). |
+| 10–25 s | **Decisão aparentemente óbvia** | Ele faz o que muita gente faria. A "voz da tentação" (antagonista, anúncio, ligação, amigo) reforça a escolha errada com uma lógica sedutora. | `celular` (anúncio/ligação/notificação), `balao` vermelho do antagonista, `dinheiro` indo pro lado errado. |
+| 25–40 s | **A pegadinha** | Revela a taxa, o imposto, o prazo, a garantia, o risco ou a regra escondida. Pausa visual curta antes (`min` na cena). | `selo` PEGADINHA, personagem detetive/assustado, tela nova. |
+| 40–55 s | **Conta visual** | Mesmo valor e mesmo prazo nos dois lados, com premissa falada (taxa, prazo, bruto ou líquido). O dinheiro entra, sai, é taxado, fica preso ou é devolvido. | `barras` com coroa, `numero` correndo, `dinheiro` mudando de lugar, cards "arrisca x ganha". |
+| 55–68 s | **Regra prática** | Uma frase que dá pra lembrar e salvar + checklist de até 3 itens. | `lista` (✓) + personagem com P09 (ideia). |
+| 68–75 s | **Conversa + marca** | Pergunta de experiência real de quem investe, respondida com 1 palavra, voltando à tela do gancho (loop). Depois `marca`. | Mesma tela da cena 1 (loop), depois `marca` + personagem acenando. |
+
+Regras narrativas (todas obrigatórias):
+1. **Um episódio, uma decisão, uma pegadinha.** Se tiver duas pegadinhas, é dois episódios.
+2. **Nunca começar por definição.** O produto só é explicado depois que o problema apareceu.
+3. **Toda ideia abstrata vira objeto, movimento ou número na tela.** "Imposto" é o dinheiro sendo mordido/saindo; "liquidez" é o dinheiro preso (cadeado, ampulheta); "garantia" é escudo; "risco" é nota pegando fogo.
+4. **Alguém perde, quase perde ou deixa de ganhar algo concreto**, em reais.
+5. **O antagonista vende uma lógica sedutora** ("mais é melhor, né?", "isenção é sempre vantagem"), não é só "o vilão".
+6. **O final responde à pergunta do gancho.** Cliffhanger só depois de entregar a lição.
+7. **Uma frase compartilhável** (a que alguém manda pro pai ou pro amigo: "Banco não liga pedindo pra você mover dinheiro") e **uma regra salvável** (checklist, número de corte, "acima de X, Y ganha").
+8. **Funciona sem som** (legenda + números na tela contam a história) **e pra quem nunca viu a série**.
+9. **Pergunta final pede experiência**, não opinião genérica: "Já colocou dinheiro em algo só pela taxa? Comenta SIM ou NÃO", "Você confere o FGC antes de investir? SIM ou NÃO".
+10. **Comentário de 1 palavra** continua (facilita o algoritmo), mas sempre ligado à experiência.
+
+## 4. Gancho (0–3 s)
+
+Modelos de estrutura (escreva os seus, não copie de outras páginas):
+- Promessa com número + desconfiança: "R$ 10 mil a 120% do CDI. Por que alguém pagaria tão caro pelo seu dinheiro?"
+- Contradição: "Seu CDB rende mais que a LCI. Depois do imposto, continua rendendo?"
+- Perda escondida: "Você ganhou R$ 1.000 na previdência. O imposto leva R$ 350 ou R$ 100?"
+- Golpe reconhecível: "A central do banco ligou pra proteger seu investimento. É aí que o golpe começa."
+- Promessa absurda com conta: "O robô promete 1% ao dia. Em um ano, R$ 1.000 viram quanto?"
+- Armadilha de prazo: "Você travou a taxa por 5 anos. E se precisar do dinheiro no segundo ano?"
+Regras: 1ª fala com até ~16 palavras, número dito nas primeiras 6 palavras sempre que der, pergunta em laço aberto (não entrega a resposta), personagem e número aparecendo **no 1º quadro** (nada entra com atraso na cena 1: sem `em` nos elementos principais da cena 1).
+
+## 5. Elenco (bíblia visual)
+
+O elenco oficial está em `ELENCO.md`. Enquanto o Vini não aprovar uma das opções, use **só o Steady** (`assets/steady/`, 37 poses + objetos) como protagonista/investidor comum, e represente o antagonista pela "voz da tentação": `celular` (anúncio, ligação, notificação, mensagem) e `balao` vermelho. Depois da aprovação, as poses novas entram em `assets/elenco/<quem>/` e passam a ser usadas com `{"tipo": "personagem", "quem": "<quem>", "pose": "..."}`.
+- Nunca mude roupa, rosto, proporção, paleta ou cenário-base do elenco aprovado.
+- Personagem nunca cobre número, faixa ou legenda; dois personagens na mesma cena: um em x≈250–300, outro em x≈780–820 (use `virar` para olharem um pro outro).
+- Poses e objetos do Steady: `assets/steady/README-roteiro.md`. Objetos (O01–O27) também entram como `personagem` com `quem: "steady"` (ex.: O26 nota pegando fogo, O17 cadeado, O20 ampulheta, O24 calculadora).
+
+## 6. Elementos de história do gerador (novos em 19/12/2026)
+
+Além dos tipos do `EXPLICATIVO.md`:
+
+| tipo | campos | uso |
+|---|---|---|
+| `personagem` | `quem` ("steady" ou pasta em `assets/elenco/`), `pose`, `x`, `base`, `altura`, `virar`, `anim` ("respira" padrão, "treme" susto, "pula" surpresa/alegria, "parado") | qualquer personagem ou objeto do banco de imagens; entra pelo lado mais próximo |
+| `balao` | `texto` (aceita `\n`, até ~3 linhas curtas), `x`, `y` (centro), `ponta` ("esquerda", "direita", "baixo", "nenhuma"), `px`, `cor` ("branco" fala normal, "vermelho" antagonista/tentação, "navy", "gold"), `tamanho`, `largura` | fala de personagem ou pensamento |
+| `celular` | `modo` ("anuncio", "notificacao", "ligacao", "extrato"), `titulo` (nome genérico inventado, nunca marca real), `destaque` (linha grande, ex. "120% DO CDI", "-R$ 10.000"), `cor_destaque`, `linhas` [até 3], `botao`, `x`, `y`, `altura` | a tentação chegando: anúncio, ligação da "central", Pix, extrato |
+| `dinheiro` | `de` [x,y], `para` [x,y], `n` (padrão 7), `img` ("O03" nota, "O01" moeda, "O02" pilha), `tamanho`, `some` (true) | o dinheiro mudando de lugar: indo pro golpista, saindo pro imposto, voltando pelo FGC |
+
+`{"tipo": "steady", "pose": ...}` continua funcionando (= personagem do Steady). Piloto de referência deste formato: `posts/_piloto-episodio/` (roteiro.json, legenda.txt, comentario.txt e video.mp4).
+
+## 7. Conta e precisão (obrigatório, junto com a seção 1 do REVISAO.md)
+
+- Conferir na web a regra vigente antes de roteirizar (Selic, CDI, IPCA, IR, FGC, regras de previdência, isenções, pacotes fiscais). Fonte primária quando der: Banco Central, Receita, Tesouro, CVM, B3, FGC, lei.
+- Toda conta em python, com premissas explícitas no vídeo e na legenda: valor inicial, prazo, taxa usada, imposto, taxas, bruto ou líquido. Nunca comparar bruto de um lado com líquido do outro sem avisar.
+- CDI, Selic e inflação futuras não são certeza: diga "com o CDI de hoje" / "se a taxa ficar igual".
+- Simulação é simulação: "exemplo hipotético" na legenda.
+- Golpe: mostrar o mecanismo só até onde a vítima precisa para reconhecer e evitar; nunca o passo a passo para aplicar.
+- Caso real: sem nomear empresa ou pessoa quando não for essencial; quando citar, diferenciar investigação, acusação, liquidação e condenação, com fonte.
+- Nenhuma marca real em anúncio, celular, extrato ou balão (use nomes inventados e genéricos: "Rende Fácil", "Central do Banco").
+- Regras da marca (CLAUDE.md) valem sem exceção: sem recomendar ativo/produto/instituição, sem promessa de rendimento, sem apostas, sem citar cursos ou "link na bio" até o Vini avisar.
+
+## 8. Pacote do dia (o que o criador entrega na pasta do post)
+
+1. `roteiro.json` no formato acima (o `titulo` é a pergunta do gancho).
+2. **Ficha** no topo do `roteiro.json` (campo `"ficha"`): `decisao`, `pegadinha`, `valor_exemplo`, `quem_perde`, `conta_visual`, `regra`, `frase_compartilhavel`, `pergunta_final`, `fontes` (lista de URLs com data). O revisor confere tudo por ela.
+3. `legenda.txt` no padrão da seção "Legenda" do `EXPLICATIVO.md` (o "💡 A pergunta certa" vira a regra prática; o "Salva esse post pra…" traz um motivo concreto ligado à regra, ex.: "Salva pra conferir antes de investir em taxa alta 📎").
+4. `comentario.txt`: o primeiro comentário do Instagram (vai em `firstCommentText` no post do Reel/carrossel), com a pergunta de experiência reformulada + um detalhe extra que não coube no vídeo, em 1 ou 2 linhas. Ex.: "Você confere o FGC antes de investir? 👇 Dica: o limite é por CPF e por conglomerado, não por produto."
+5. `tiktokData.title` curto (até ~60 caracteres) com o número do gancho.
+6. Story-resumo (como hoje, `tools/story.py`), com o 1º ponto sendo a frase compartilhável.
+7. Linha nova em `SERIE.md` (episódio, data, tema, personagem, valor em jogo, pegadinha, regra, gancho deixado). O desempenho é preenchido pela análise semanal.
+
+## 9. Checklist do criador (antes de mandar pro revisor)
+
+- [ ] O conflito e o número aparecem em até 3 s, no 1º quadro?
+- [ ] A pegadinha é uma só e está explícita?
+- [ ] A conta compara opções equivalentes (mesmo valor, mesmo prazo) com premissas ditas?
+- [ ] Imposto, taxa, prazo, liquidez e garantia foram considerados?
+- [ ] Alguma frase promete rendimento ou soa como recomendação? (tem que ser não)
+- [ ] Toda ideia abstrata virou objeto/movimento/número?
+- [ ] Tem frase compartilhável e regra salvável?
+- [ ] A pergunta final pede experiência real com resposta de 1 palavra?
+- [ ] Funciona sem som e pra quem nunca viu a série?
+- [ ] Personagens consistentes com o `ELENCO.md`, sem cobrir número/legenda?
+- [ ] 50 a 75 s, com áudio, capa da categoria no 1º quadro?
+
+## 10. Série e continuidade
+
+- Cada episódio fecha sua pegadinha; personagens e cenário criam reconhecimento.
+- Arcos curtos numerados quando fizer sentido ("Pegadinha 1 de 5" na faixa da cena 1). A cada 5 episódios de um arco, um episódio de **consequência** (o personagem paga, recupera ou aprende com uma decisão anterior).
+- `SERIE.md` é a planilha de continuidade.
+
+## 11. Como revisar um vídeo pronto ("melhora esse vídeo")
+
+Quando o Vini pedir para melhorar um roteiro ou vídeo, aponte e já entregue a versão corrigida: onde a atenção cai; frase a cortar; número que precisa vir antes; cena que só ilustra em vez de contar; conta que ficou abstrata; personagem inconsistente; legenda competindo com a imagem; qual é a frase compartilhável; qual é a regra salvável; qual pergunta final gera comentário de experiência.

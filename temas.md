@@ -2,6 +2,14 @@
 
 Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `mito`, `golpe` ou `conceito` (ver "Categorias de capa" no CLAUDE.md). Ordem alterna as trilhas. Base de conteúdo entre parênteses.
 
+## Critérios da fila (Vini, 19/12/2026 — vale para escolher o tema do dia e para criar temas novos)
+O tema bom é um **episódio** (ver `EPISODIO.md`): tem **conflito, número concreto, uma pegadinha clara, uma regra prática** e potencial de retenção, compartilhamento, salvamento e seguidor. Ordem de prioridade na escolha do dia:
+1. Tema que bate com um assunto em alta das últimas 2 semanas no `MUSE.md`.
+2. Formato que mais performou (MUSE.md "Desempenho do mês"): custo concreto e alto, golpe reconhecível, promessa absurda que a conta desmonta, comparação de imposto em reais.
+3. Público de quem já investe (renda fixa, FGC, fundos e taxas, FIIs, ações, ETFs, previdência, IR, golpe contra investidor). Salário/orçamento/dívida só se competir com uma decisão de investimento.
+4. Evitar: benefício abstrato que exige pensar, "sonho" distante (viver de renda), tema técnico sem dor (campos de ordem, "o que é X em 3 slides"), rankings de ativos e qualquer coisa que soe como recomendação.
+Ao criar tema novo, escreva no título o **gancho com o número** (ex.: "Vendeu R$ 19 mil em ações sem IR. E se vender mais R$ 2 mil?") e evite pegadinha já usada (confira a `SERIE.md`).
+
 | # | Tema | Curso-base | Categoria | Status |
 |---|------|-----------|-----------|--------|
 | 0 | Regra 50/30/20 | Finanças Básico | conceito | publicado 2026-07-31 |
@@ -61,3 +69,13 @@ Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `m
 | 53 | Aluguel x financiamento: a conta além da parcela | Finanças Avançado | confronto | publicado 2026-12-09 |
 | 54 | Restituição do IR é dinheiro extra? | Finanças Básico | mito | publicado 2026-12-15 |
 | 55 | Cheque especial: o dinheiro mais caro do banco | Finanças Compacto | conceito | publicado 2026-12-14 |
+| 56 | 120% do CDI: por que alguém pagaria tão caro pelo seu dinheiro? (quem garante? FGC) — episódio piloto pronto em posts/_piloto-episodio/ | Renda Fixa | mito | pendente |
+| 57 | Vendeu R$ 19 mil em ações sem IR. E se vender mais R$ 2 mil? (isenção de R$ 20 mil por mês) | Como Comprar uma Ação na B3 | mito | pendente |
+| 58 | LCI/LCA com IR em 2027: correr pra garantir isenção ou esperar taxa melhor? (confirmar a regra vigente antes) | Renda Fixa | confronto | pendente |
+| 59 | FII pagou 1,2% no mês: renda ou parte do seu próprio dinheiro de volta? (amortização x rendimento) | Fundos Imobiliários | mito | pendente |
+| 60 | Onde deixar o 13º: Tesouro Selic, caixinha ou poupança? Quanto cada um rende no mês, líquido | Renda Fixa | confronto | pendente |
+| 61 | PGBL no fim do ano: desconto no IR de verdade ou só pra quem faz a declaração completa? | Previdência Privada | mito | pendente |
+| 62 | Comprar a ação antes do dividendo dá lucro? (data-com e o preço que cai no dia seguinte) | Como Comprar uma Ação na B3 | mito | pendente |
+| 63 | Fundo de renda fixa com taxa de 2% ao ano x Tesouro Selic: quem entrega mais em 5 anos? | Finanças Intermediário | confronto | pendente |
+| 64 | Resgatou o CDB com 20 dias: o IOF levou quanto do rendimento? (liquidez diária x IOF) | Renda Fixa | mito | pendente |
+| 65 | Vendeu o imóvel com lucro: reinvestir em 180 dias zera o imposto? (confirmar regra vigente) | Finanças Avançado | mito | pendente |

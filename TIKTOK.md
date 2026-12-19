@@ -41,7 +41,16 @@ Você **não substitui** as regras do `CLAUDE.md`. Regras da marca, categorias d
 - **Repost puro (sem gancho e narração novos) está proibido**: 4 reposts puros fizeram 77–116 views. Repost só refeito com gancho + narração, de tema que já passou de 300 views.
 - **Comentário:** o pedido de 1 palavra no meio do vídeo foi testado de 24 a 29/11 e deu 0 comentários em 6 vídeos. Volte a **um pedido só, no fim** (pergunta de 1 palavra ligada ao gancho); use a cena 3 ou 4 para entregar a informação mais valiosa, não para pedir comentário.
 
-## FORMATO PRINCIPAL desde 13/12/2026: vídeo EXPLICATIVO ANIMADO (`roteiro.json`, `tools/explicativo.py`)
+## FORMATO PRINCIPAL desde 19/12/2026: EPISÓDIO ANIMADO (`EPISODIO.md`)
+O explicativo virou episódio com história (personagem, voz da tentação, uma pegadinha, conta visual, regra prática, pergunta de experiência), 50 a 75 s. Seu papel na rotina continua o mesmo, com foco no que os dados mostraram (85,8% pulando nos 3 primeiros segundos):
+- Escreva 3 ganchos seguindo a seção 4 do `EPISODIO.md` (perigo, perda, contradição ou promessa absurda **com o número nas primeiras palavras**), escolha o mais forte e confira que número e personagem estão no 1º quadro.
+- Confira que existe a frase compartilhável e a regra salvável, e que a pergunta final pede experiência com resposta de 1 palavra. Se faltar, ajuste as `fala`.
+- Ritmo: algo novo entrando a cada 2–4 s; cena da pegadinha com pausa curta antes (`min`).
+- Use o `MUSE.md` (ganchos e formatos fortes/fracos) e a `SERIE.md` (o que já foi feito, para não repetir pegadinha).
+- Não mude números nem a conta. Sugira o `tiktokData.title` (até ~60 caracteres, com o número do gancho).
+Na análise semanal: além do TikTok, puxe os Reels do Instagram (taxa de pulo, tempo médio, compartilhamentos, salvamentos, seguidores) e preencha a coluna "Desempenho" da `SERIE.md`.
+
+## FORMATO ANTERIOR (13/12 a 18/12/2026): vídeo EXPLICATIVO ANIMADO (`roteiro.json`, `tools/explicativo.py`)
 Decisão do Vini: todo vídeo do dia (TikTok e Reel) passa a ser no formato do `EXPLICATIVO.md`, inspirado no Reel de ~270 mil views do @ciclosdabolsa. Ele **substitui a alternância slides/Steady e os formatos novos de 09/12** (o Steady continua aparecendo, mas como personagem dentro do explicativo). As seções abaixo sobre `spec.json`/`steady.json` ficam só como referência histórica.
 Seu papel na rotina: o criador escreve o `roteiro.json`; você lê, escreve 3 ganchos (cena 1 = pergunta com dois números, laço aberto), escolhe o melhor, confere o ritmo (cada cena com até ~18 palavras, algo novo entrando a cada 2–4 s, vídeo de 40 a 60 s), ajusta as `fala`, os `*destaques*` e os `em` direto no arquivo e sugere o `tiktokData.title`. Não mude números nem a conta (isso é do criador e do revisor).
 Na análise semanal, compare o explicativo com a média antiga (slides 130–230, Steady 215–362 views por vídeo) e registre no TIKTOK-APRENDIZADOS.md o que segurou ou derrubou a retenção (gancho, tema, duração).

@@ -292,18 +292,6 @@ class Lista(El):
     def sprite(s, p): return None
 
 
-class Steady(El):
-    """Mascote: pose (ex. "P10"), x (centro, padrão 540), base (y do pé, padrão 1180), altura (padrão 520)."""
-    def __init__(s, e):
-        super().__init__(e)
-        import steady as st
-        img = st.cut(e['pose'] if e['pose'].endswith('.png') else e['pose'] + '.png')
-        k = e.get('altura', 520) / img.height
-        s.img = img.resize((int(img.width * k), int(img.height * k)), Image.LANCZOS)
-    def sprite(s, p):
-        return s.img, int(s.e.get('x', 540) - s.img.width / 2), int(s.e.get('base', 1180) - s.img.height)
-
-
 class Selo(El):
     """Carimbo inclinado: texto, cor, x, y."""
     def __init__(s, e):
@@ -331,7 +319,7 @@ class Marca(El):
 
 
 TIPOS = {'faixa': Faixa, 'texto': Texto, 'cards': Cards, 'barras': Barras, 'medidor': Medidor, 'linhas': Linhas,
-         'numero': Numero, 'lista': Lista, 'steady': Steady, 'selo': Selo, 'marca': Marca}
+         'numero': Numero, 'lista': Lista, 'selo': Selo, 'marca': Marca}
 
 
 # ---------- fala, palavras e tempos ----------
@@ -401,6 +389,126 @@ def legenda_img(bl):
 
 
 # ---------- montagem ----------
+
+# ---------------------------------------------------------------- elenco e história (Vini, 19/12/2026)
+_corte = {}
+def recorte(path):
+    """Recorte por chroma verde (mesma regra do steady.py) de qualquer imagem do elenco."""
+    if path in _corte: return _corte[path]
+    import numpy as np
+    im = np.array(Image.open(path).convert('RGB')).astype(float)
+    r, g, b = im[..., 0], im[..., 1], im[..., 2]
+    a = np.clip(1 - ((g - np.maximum(r, b)) - 35) / 70, 0, 1); a[a < 0.25] = 0
+    g2 = np.minimum(g, np.maximum(r, b) + 8)
+    img = Image.fromarray(np.dstack([r, g2, b, a * 255]).astype(np.uint8), 'RGBA')
+    al = img.split()[3].filter(ImageFilter.MinFilter(3)).filter(ImageFilter.MaxFilter(5))
+    img.putalpha(Image.fromarray(np.minimum(np.array(img.split()[3]), np.array(al))))
+    img = img.crop(img.getbbox()); _corte[path] = img
+    return img
+
+
+def imagem_elenco(quem, pose):
+    """steady → assets/steady/<pose>.png; outros → assets/elenco/<quem>/<pose>.png (fundo verde chroma)."""
+    nome = pose if pose.endswith('.png') else pose + '.png'
+    pasta = os.path.join(ROOT, 'assets', 'steady') if quem in (None, '', 'steady') else os.path.join(ROOT, 'assets', 'elenco', quem)
+    return recorte(os.path.join(pasta, nome))
+
+
+class Personagem(El):
+    """Personagem do elenco: quem ("steady" ou pasta em assets/elenco/), pose, x, base, altura, virar (espelha),
+    anim: "respira" (padrão), "treme" (susto), "pula" (alegria/surpresa), "parado"."""
+    def __init__(s, e):
+        super().__init__(e)
+        img = imagem_elenco(e.get('quem', 'steady'), e['pose'])
+        if e.get('virar'): img = img.transpose(Image.FLIP_LEFT_RIGHT)
+        k = e.get('altura', 520) / img.height
+        s.img = img.resize((int(img.width * k), int(img.height * k)), Image.LANCZOS)
+    def sprite(s, p):
+        return s.img, int(s.e.get('x', 540) - s.img.width / 2), int(s.e.get('base', 1180) - s.img.height)
+
+
+class Steady(Personagem):
+    """Compatível com roteiros antigos: {"tipo": "steady", "pose": "P10"} = personagem quem=steady."""
+    def __init__(s, e): super().__init__(dict(e, quem='steady'))
+
+
+class Balao(El):
+    """Balão de fala: texto (aceita \\n), x, y (centro), ponta: "esquerda" | "direita" | "baixo" | "nenhuma",
+    px (posição da ponta em x, opcional), cor: "branco" (fala normal), "vermelho" (vilão/alerta), "navy", "gold"."""
+    def __init__(s, e):
+        super().__init__(e)
+        c = e.get('cor', 'branco'); fill = cor(c, WHITE); tc = NAVY if c in ('branco', 'creme', 'gold', 'dourado') else WHITE
+        size = e.get('tamanho', 56); linhas = e['texto'].split('\n'); f = A(size); maxw = e.get('largura', 760)
+        while max(tw(l, f) for l in linhas) > maxw and size > 30: size -= 3; f = A(size)
+        bw = int(max(tw(l, f) for l in linhas) + 80); bh = int(len(linhas) * size * 1.18 + 56); tail = 60
+        im = Image.new('RGBA', (bw + 24, bh + tail + 24), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        ponta = e.get('ponta', 'baixo')
+        px = e.get('px'); px = (bw * (0.25 if ponta == 'esquerda' else 0.75 if ponta == 'direita' else 0.5)) if px is None else px
+        tri = [(px - 34, bh - 6), (px + 34, bh - 6), (px + (-46 if ponta == 'esquerda' else 46 if ponta == 'direita' else 0), bh + tail)]
+        for off, col in ((12, SOMBRA), (0, NAVY)):
+            d.rounded_rectangle((off, off, bw + off, bh + off), 40, fill=col + (255,))
+            if ponta != 'nenhuma': d.polygon([(x + off, y + off) for x, y in tri], fill=col + (255,))
+        d.rounded_rectangle((5, 5, bw - 5, bh - 5), 36, fill=fill + (255,))
+        if ponta != 'nenhuma': d.polygon([(x, y - 9) for x, y in tri[:2]] + [(tri[2][0] * 0.94 + px * 0.06, tri[2][1] - 12)], fill=fill + (255,))
+        for i, l in enumerate(linhas):
+            centro_txt(d, bw / 2, 28 + size * 0.62 + i * size * 1.18, l.upper(), f, tc + (255,))
+        s.img = im
+    def sprite(s, p): return s.at(s.img, s.e.get('x', 540), s.e.get('y', 600))
+
+
+class Celular(El):
+    """Tela de celular: modo "anuncio" | "notificacao" | "ligacao" | "extrato"; titulo (app/remetente), linhas [...],
+    destaque (linha grande, ex. "120% do CDI" ou "-R$ 10.000"), cor_destaque, x, y (centro), altura (padrão 760)."""
+    def __init__(s, e):
+        super().__init__(e)
+        Wp, Hp = 470, 860; im = Image.new('RGBA', (Wp + 16, Hp + 16), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((14, 14, Wp + 14, Hp + 14), 64, fill=SOMBRA + (255,))
+        d.rounded_rectangle((0, 0, Wp, Hp), 64, fill=NAVY + (255,))
+        d.rounded_rectangle((18, 18, Wp - 18, Hp - 18), 50, fill=CREME + (255,))
+        d.rounded_rectangle((Wp / 2 - 60, 34, Wp / 2 + 60, 58), 12, fill=NAVY + (255,))
+        modo = e.get('modo', 'notificacao'); y = 110
+        if modo == 'ligacao':
+            centro_txt(d, Wp / 2, 150, 'LIGAÇÃO', DB(30), (138, 143, 150, 255))
+            centro_txt(d, Wp / 2, 230, e.get('titulo', 'Central do Banco').upper(), fit(e.get('titulo', '').upper(), A, 52, 28, 400), NAVY + (255,))
+            for n, l in enumerate(e.get('linhas', [])):
+                centro_txt(d, Wp / 2, 300 + n * 48, l, fit(l, DB, 32, 20, 400), INK + (255,))
+            for cx, c, ic in ((Wp / 2 - 105, (181, 71, 58), '✕'), (Wp / 2 + 105, (62, 124, 89), '✆')):
+                d.ellipse((cx - 62, 640, cx + 62, 764), fill=c + (255,)); centro_txt(d, cx, 702, ic, DB(60), WHITE + (255,))
+        else:
+            head = {'anuncio': 'PATROCINADO', 'notificacao': 'AGORA', 'extrato': 'EXTRATO'}.get(modo, '')
+            d.rounded_rectangle((40, y, Wp - 40, y + 64), 20, fill=WHITE + (255,), outline=LINE + (255,), width=3)
+            d.text((64, y + 32), e.get('titulo', '').upper(), font=fit(e.get('titulo', '').upper(), DB, 30, 16, 210), fill=NAVY + (255,), anchor='lm')
+            d.text((Wp - 60, y + 32), head, font=DB(17), fill=(138, 143, 150, 255), anchor='rm')
+            y += 100
+            if e.get('destaque'):
+                cd = cor(e.get('cor_destaque', 'verde'))
+                d.rounded_rectangle((40, y, Wp - 40, y + 220), 28, fill=WHITE + (255,), outline=cd + (255,), width=6)
+                centro_txt(d, Wp / 2, y + 112, e['destaque'], fit(e['destaque'], A, 104, 40, 360), cd + (255,))
+                y += 250
+            for l in e.get('linhas', []):
+                f = fit(l, DB, 32, 20, 370)
+                d.rounded_rectangle((40, y, Wp - 40, y + 70), 18, fill=WHITE + (255,))
+                d.text((62, y + 35), l, font=f, fill=INK + (255,), anchor='lm'); y += 84
+            if modo == 'anuncio':
+                d.rounded_rectangle((70, Hp - 150, Wp - 70, Hp - 70), 40, fill=(62, 124, 89, 255))
+                centro_txt(d, Wp / 2, Hp - 110, e.get('botao', 'INVESTIR AGORA'), DB(34), WHITE + (255,))
+        k = e.get('altura', 760) / im.height
+        s.img = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
+    def sprite(s, p): return s.at(s.img, s.e.get('x', 540), s.e.get('y', 700))
+
+
+class Dinheiro(El):
+    """Dinheiro mudando de lugar: notas (O03) ou moedas (O01) voando em arco de "de" [x,y] para "para" [x,y].
+    n (padrão 7), img ("O03" | "O01" | "O02"), tamanho (largura de cada nota, padrão 150), some (true = somem ao chegar)."""
+    def __init__(s, e):
+        super().__init__(e); im = imagem_elenco('steady', e.get('img', 'O03'))
+        k = e.get('tamanho', 150) / im.width; s.base = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
+        s.dur = 0.55 + 0.16 * e.get('n', 7)
+    def sprite(s, p): return None
+
+
+TIPOS.update({'personagem': Personagem, 'steady': Steady, 'balao': Balao, 'celular': Celular, 'dinheiro': Dinheiro})
+
 def key(e): return json.dumps({k: v for k, v in e.items() if k != 'em'}, sort_keys=True, ensure_ascii=False)
 
 
@@ -472,9 +580,11 @@ def entrada(o, q):
     """Movimento de entrada por tipo: (dx, dy, escala, alpha). q = 0..1."""
     b, e = back(q), ease(q)
     if isinstance(o, Faixa): return 0, -170 * (1 - b), 1, e
-    if isinstance(o, Steady):
+    if isinstance(o, (Steady, Personagem)):
         lado = -1 if o.e.get('x', 540) < 540 else 1
         return lado * 620 * (1 - b), 0, 1, 1
+    if isinstance(o, Balao): return 0, 30 * (1 - b), 0.3 + 0.7 * b, min(1, q * 2.5)
+    if isinstance(o, Celular): return 0, 900 * (1 - b), 1, 1
     if isinstance(o, Selo): return 0, 0, 1 + 0.9 * (1 - e), min(1, q * 3)
     if isinstance(o, (Barras, Linhas, Medidor)): return 0, 120 * (1 - e), 0.92 + 0.08 * e, e
     if isinstance(o, Cards): return 0, 0, 1, 1
@@ -498,6 +608,17 @@ def visual(fundo_mov, k, t, T):
                 bb = 5 * math.sin(2 * math.pi * (0.42 * T + o.fase + n * 0.18))
                 put(fr, im, W / 2 + dx, y + 60 + bb + sdy, ssc, qs); y += 135
             continue
+        if isinstance(o, Dinheiro):
+            if not o.novo: continue
+            (x0, y0), (x1, y1) = o.e.get('de', [300, 700]), o.e.get('para', [800, 700]); n = o.e.get('n', 7)
+            for m in range(n):
+                q = (t - o.t0 - m * 0.16) / 0.55
+                if q < 0 or (q > 1 and o.e.get('some', True)): continue
+                qq = ease(min(1.0, q)); cx = x0 + (x1 - x0) * qq; cy = y0 + (y1 - y0) * qq - 260 * math.sin(math.pi * qq)
+                cy += (m % 3 - 1) * 18 if q >= 1 else 0
+                put(fr, o.base, cx + (m % 2) * 14, cy + sdy, ssc * (0.85 + 0.15 * math.sin(math.pi * qq)), qs,
+                    (-25 + 50 * qq + m * 9) if q < 1 else (m * 7 - 10))
+            continue
         q = (t - o.t0) / o.dur if o.novo else 9.0
         if q < 0: continue
         im, x, y = sprite(o, q)
@@ -505,8 +626,13 @@ def visual(fundo_mov, k, t, T):
         qe = (t - o.t0) / ENT if o.novo else 9.0
         dx, dy, sc, al = entrada(o, min(1.0, qe)) if qe < 1 else (0, 0, 1, 1)
         rot = 0
-        if isinstance(o, Steady):
+        if isinstance(o, (Steady, Personagem)):
+            an = o.e.get('anim', 'respira'); ta = t - o.t0 - ENT if o.novo else t
             rot = 2.5 * math.sin(2 * math.pi * (0.55 * T + o.fase)); bob *= 1.4
+            if an == 'treme' and 0 <= ta < 0.9: dx += 16 * math.sin(2 * math.pi * 11 * ta) * (1 - ta / 0.9)
+            if an == 'pula' and 0 <= ta < 0.7: dy -= 110 * math.sin(math.pi * ta / 0.7)
+            if an == 'parado': rot, bob = 0, bob * 0.3
+        if isinstance(o, Balao) and qe >= 1: bob *= 0.6
         if isinstance(o, Selo) and qe >= 1:
             sc *= 1 + 0.035 * math.sin(2 * math.pi * (0.9 * T + o.fase))
         if isinstance(o, (Barras, Linhas, Medidor)): bob *= 0.4
