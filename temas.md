@@ -71,7 +71,7 @@ Ao criar tema novo, escreva no título o **gancho com o número** (ex.: "Vendeu 
 | 55 | Cheque especial: o dinheiro mais caro do banco | Finanças Compacto | conceito | publicado 2026-12-14 |
 | 56 | 120% do CDI: por que alguém pagaria tão caro pelo seu dinheiro? (quem garante? FGC) — episódio piloto pronto em posts/_piloto-episodio/ | Renda Fixa | mito | reservado para 21/12/2026 (PLANO.md) |
 | 57 | Vendeu R$ 19 mil em ações sem IR. E se vender mais R$ 2 mil? (isenção de R$ 20 mil por mês) | Como Comprar uma Ação na B3 | mito | pendente |
-| 58 | LCI/LCA com IR em 2027: correr pra garantir isenção ou esperar taxa melhor? (confirmar a regra vigente antes) | Renda Fixa | confronto | pendente |
+| 58 | LCI/LCA com IR em 2027: correr pra garantir isenção ou esperar taxa melhor? (confirmar a regra vigente antes) | Renda Fixa | confronto | rascunho 2026-12-20 (aguardando aprovação) |
 | 59 | FII pagou 1,2% no mês: renda ou parte do seu próprio dinheiro de volta? (amortização x rendimento) | Fundos Imobiliários | mito | pendente |
 | 60 | Onde deixar o 13º: Tesouro Selic, caixinha ou poupança? Quanto cada um rende no mês, líquido | Renda Fixa | confronto | pendente |
 | 61 | PGBL no fim do ano: desconto no IR de verdade ou só pra quem faz a declaração completa? | Previdência Privada | mito | pendente |

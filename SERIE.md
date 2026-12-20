@@ -5,3 +5,4 @@ O criador (Bruno) acrescenta 1 linha por episódio no dia da publicação. O Thi
 | # | Data | Tema | Arco | Personagens | Valor em jogo | Pegadinha | Regra ensinada | Gancho deixado | Desempenho |
 |---|------|------|------|-------------|---------------|-----------|----------------|----------------|------------|
 | piloto | — | 120% do CDI: quem garante? | — | Steady + anúncio "Rende Fácil" | R$ 10 mil | Taxa alta é preço do risco; sem FGC ninguém devolve | Tem FGC e até quanto? Quem é o emissor? A taxa é promocional? | — | (não publicado) |
+| 2026-12-20 | 2026-12-20 | LCI isenta a 88% ou com IR a 94%? (IR de 5% em LCI/LCA a partir de 2027) | carrossel + explicativo (TikTok) | Steady | R$ 10 mil por 2 anos | Correr pela isenção: a nova com IR a 94% rende R$ 58 a mais que a isenta a 88% | Divida a taxa isenta por 0,95; a nova acima disso ganha | — | |

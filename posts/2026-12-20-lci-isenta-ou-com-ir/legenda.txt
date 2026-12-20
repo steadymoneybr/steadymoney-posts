@@ -1,0 +1,30 @@
+📊 LCI isenta a 88% do CDI ou LCI nova, com IR, a 94%? A resposta: depende da taxa, não só da isenção. Neste post eu te mostro a conta. 👇
+
+Com o IR de 5% chegando em 2027, muita gente vai correr pra garantir uma LCI isenta até 31/12, em qualquer taxa. Mas isenção não é tudo: o que vai pro seu bolso é o rendimento depois do imposto. 🧠
+
+🟢 ISENTA (EMITIDA ATÉ 31/12/2026)
+A Lei 15.588, sancionada em 15/12/2026, manteve a isenção pra LCI, LCA, CRI e CRA emitidos e pagos até 31/12/2026. Eles seguem isentos até o vencimento, inclusive se forem vendidos no mercado secundário. No exemplo: 88% do CDI, sem imposto.
+
+🟡 COM IR DE 5% (EMITIDA A PARTIR DE 2027)
+Os títulos novos pagam 5% de IR sobre o rendimento, retido na fonte. Com o imposto, o banco tende a precisar pagar mais pra atrair o investidor. No exemplo: 94% do CDI, com 5% de IR.
+
+🧮 A CONTA (exemplo hipotético com R$ 10 mil, por 2 anos, com o CDI de hoje, 13,65% ao ano, mantido no período; rendimento líquido):
+• Isenta a 88% → R$ 2.526 de rendimento
+• Com IR a 94% → R$ 2.720 antes do IR; os 5% levam R$ 136 e sobram R$ 2.584 ✅ rende R$ 58 a mais
+• ⚖️ Empate perto de 92% do CDI nesse prazo (regra de bolso: 88 ÷ 0,95 ≈ 92,6%, com uma folguinha)
+
+💡 A pergunta certa, então, não é "ainda dá tempo de pegar uma isenta?". É: a taxa da isenta dividida por 0,95 é maior que a da nova? Ex.: 88 ÷ 0,95 ≈ 92,6%. Se a nova paga mais que isso, ela rende mais; se paga bem menos, a isenta ganha (perto do corte, a diferença é de centavos: o empate exato nesse prazo fica em 92,1%).
+
+⚠️ A PEGADINHA: correr só pela isenção
+Travar uma taxa baixa por anos só pra não pagar os 5% pode deixar o seu dinheiro preso até o vencimento, rendendo menos. Antes de aplicar, confira a taxa, o prazo e a carência. E atenção à renovação automática em 2027: ela pode contar como aplicação nova e cair na regra dos 5% (a Receita ainda vai detalhar).
+
+📌 RESUMINDO
+🟢 Isenta: ganha quando a taxa dela ÷ 0,95 fica bem acima da taxa da nova.
+🟡 Com IR de 5%: ganha quando paga mais que esse empate.
+✅ A LCI que você já tem continua isenta até vencer.
+
+💬 Comenta aqui: você já tem LCI ou LCA na carteira? SIM ou NÃO?
+
+Salva esse post pra fazer a conta do ÷ 0,95 antes de aplicar numa LCI ou LCA 📎
+
+#EducaçãoFinanceira #RendaFixa #LCI #ImpostoDeRenda #DicasFinanceiras

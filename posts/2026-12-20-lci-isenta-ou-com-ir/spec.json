@@ -1,0 +1,82 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Isenta a 88%<br>x<br>Com IR a 94%",
+   "sub": "LCI e LCA novas pagam 5% de IR<br>a partir de 2027. Qual rende mais?",
+   "category": "confronto"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — LCI com IR",
+   "big": "5%",
+   "sub": "A regra nova",
+   "bullets": [
+    "Lei sancionada em 15/12/2026",
+    "Vale pra LCI, LCA, CRI e CRA",
+    "5% de IR sobre o rendimento",
+    "Só pras emitidas a partir de 2027"
+   ],
+   "quote": "A isenção acabou<br>só para as novas."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — LCI com IR",
+   "big": "31 dez",
+   "sub": "Quem continua isento",
+   "bullets": [
+    "Emitida e paga até 31/12/2026",
+    "Segue isenta até o vencimento",
+    "Vale até no mercado secundário",
+    "Não precisa resgatar nada"
+   ],
+   "quote": "O que você já tem<br>não muda."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — LCI com IR",
+   "big": "+R$ 58",
+   "sub": "A nova a 94% rende mais",
+   "bullets": [
+    "Exemplo: R$ 10 mil por 2 anos",
+    "CDI de hoje: 13,65% ao ano",
+    "Isenta a 88%: rende R$ 2.526",
+    "Nova a 94%, já sem os 5%: R$ 2.584"
+   ],
+   "quote": "Mesmo pagando IR,<br>rendeu mais."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — LCI com IR",
+   "big": "÷ 0,95",
+   "sub": "A regra de bolso",
+   "bullets": [
+    "Pegue a taxa da LCI isenta",
+    "Divida por 0,95: 88 ÷ 0,95 ≈ 92,6%",
+    "A nova paga mais que isso? Ganha",
+    "Bem abaixo disso? A isenta ganha"
+   ],
+   "quote": "Compare sempre<br>depois do imposto."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — LCI com IR",
+   "big": "Pegadinha",
+   "sub": "Correr só pela isenção",
+   "bullets": [
+    "Taxa baixa travada por anos rende menos",
+    "E o dinheiro fica preso até vencer",
+    "Antes: taxa ÷ 0,95, prazo e carência"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>você já tem LCI ou LCA<br>na carteira? SIM ou NÃO"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Isenção não é tudo",
+   "LCI nova paga 5% de IR em 2027",
+   "Compare: taxa isenta ÷ 0,95"
+  ]
+ }
+}

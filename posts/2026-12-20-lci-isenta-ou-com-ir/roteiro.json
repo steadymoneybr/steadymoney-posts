@@ -1,0 +1,472 @@
+{
+  "titulo": "LCI isenta a 88% ou com IR a 94%?",
+  "category": "confronto",
+  "tag": "Educação Financeira",
+  "ficha": {
+    "formato": "explicativo",
+    "decisao": "Correr pra garantir uma LCI isenta a 88% do CDI até 31/12/2026 ou esperar uma LCI nova, com IR de 5%, a 94% do CDI",
+    "pegadinha": "Isenção não vale mais que a taxa: correr pra travar uma taxa baixa por anos só pela isenção pode render menos que a nova com imposto",
+    "valor_exemplo": "R$ 10 mil por 2 anos, CDI de 13,65% ao ano (Selic 13,75%, Copom 09/12/2026) mantido no período; rendimento líquido; nova paga 5% de IR na fonte",
+    "quem_perde": "Quem trava R$ 10 mil numa isenta a 88% deixa de ganhar R$ 58 em 2 anos frente à nova a 94%",
+    "conta_visual": "Número correndo: isenta R$ 2.526; nova R$ 2.720 bruto, IR de 5% leva R$ 136; barras líquidas R$ 2.526 x R$ 2.584 (+R$ 58); medidor com empate ≈ 92% do CDI",
+    "regra": "Divida a taxa da LCI isenta por 0,95. A nova acima disso rende mais (88 ÷ 0,95 ≈ 92,6%; empate exato em 2 anos ≈ 92,1%)",
+    "frase_compartilhavel": "Isenção não é tudo: compare sempre depois do imposto.",
+    "pergunta_final": "Você já tem LCI ou LCA na carteira? SIM ou NÃO",
+    "fontes": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm (Lei 15.588, de 15/12/2026, DOU 16/12/2026; consultado em 20/12/2026)",
+      "https://www.letsmoney.com.br/noticias/lei-15588-ir-lci-lca-cide-digital-csll-bancos/ (IR de 5% na fonte em LCI, LCA, CRI, CRA e LIG emitidas a partir de 01/01/2027; sancionada sem vetos)",
+      "https://rotadajurisprudencia.com.br/2026/12/sancionada-sem-vetos-lei-no-15-588-2026-institui-a-cide-digital-eleva-a-csll-dos-bancos-e-tributa-investimentos/ (emitidos e integralizados até 31/12/2026 mantêm a regra antiga, inclusive no mercado secundário)",
+      "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/ (Selic 13,75%, 09/12/2026)",
+      "https://brapi.dev/mercado/indicadores/cdi (CDI 13,65% a.a. em 17/12/2026)"
+    ]
+  },
+  "cenas": [
+    {
+      "fala": "*Oitenta e oito* por cento isenta, ou *noventa e quatro*, com imposto: qual LCI rende mais?",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "LCI vai ter IR em 2027"
+        },
+        {
+          "tipo": "cards",
+          "meio": "?",
+          "y": 640,
+          "itens": [
+            {
+              "rotulo": "ISENTA",
+              "valor": "88%",
+              "nota": "do CDI",
+              "cor": "verde"
+            },
+            {
+              "rotulo": "COM IR 5%",
+              "valor": "94%",
+              "nota": "do CDI",
+              "cor": "navy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fala": "Muita gente vai correr pela isenção. Mas tem uma *pegadinha*.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "LCI vai ter IR em 2027"
+        },
+        {
+          "tipo": "cards",
+          "meio": "?",
+          "y": 640,
+          "itens": [
+            {
+              "rotulo": "ISENTA",
+              "valor": "88%",
+              "nota": "do CDI",
+              "cor": "verde"
+            },
+            {
+              "rotulo": "COM IR 5%",
+              "valor": "94%",
+              "nota": "do CDI",
+              "cor": "navy"
+            }
+          ]
+        },
+        {
+          "tipo": "selo",
+          "texto": "Pegadinha",
+          "y": 1010,
+          "em": 9,
+          "x": 760
+        },
+        {
+          "tipo": "steady",
+          "pose": "P22",
+          "x": 260,
+          "base": 1190,
+          "altura": 300,
+          "em": 3
+        }
+      ]
+    },
+    {
+      "fala": "Lei nova: LCI e LCA emitidas a partir de 2027 pagam *cinco por cento* de IR.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "A regra nova"
+        },
+        {
+          "tipo": "cards",
+          "y": 640,
+          "itens": [
+            {
+              "rotulo": "Até 31/12/2026",
+              "valor": "ISENTA",
+              "cor": "verde",
+              "cor_valor": "verde"
+            },
+            {
+              "rotulo": "A partir de 2027",
+              "valor": "IR 5%",
+              "cor": "navy",
+              "cor_valor": "vermelho"
+            }
+          ]
+        },
+        {
+          "tipo": "selo",
+          "texto": "−5% no rendimento",
+          "cor": "vermelho",
+          "x": 620,
+          "y": 1000,
+          "em": 11
+        }
+      ]
+    },
+    {
+      "fala": "As que você já tem seguem *isentas* até o vencimento. Só as *novas* pagam.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Quem continua isento"
+        },
+        {
+          "tipo": "lista",
+          "y": 420,
+          "itens": [
+            {
+              "texto": "Emitida e paga até 31/12: isenta",
+              "cor": "verde",
+              "em": 4
+            },
+            {
+              "texto": "Isenta até o vencimento",
+              "cor": "verde",
+              "em": 7
+            },
+            {
+              "texto": "Emitida em 2027: paga 5%",
+              "cor": "vermelho",
+              "em": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fala": "Num exemplo: se a nova pagar *noventa e quatro* por cento, qual rende mais?",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Isenção x taxa"
+        },
+        {
+          "tipo": "steady",
+          "pose": "P29",
+          "altura": 560,
+          "base": 1150,
+          "x": 300
+        },
+        {
+          "tipo": "selo",
+          "texto": "88% x 94%",
+          "x": 760,
+          "y": 700,
+          "em": 6
+        }
+      ]
+    },
+    {
+      "fala": "*Dez mil reais*, dois anos, CDI de hoje mantido: *treze vírgula sessenta e cinco* por cento.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "R$ 10 mil por 2 anos"
+        },
+        {
+          "tipo": "steady",
+          "pose": "P28",
+          "altura": 560,
+          "base": 1150
+        },
+        {
+          "tipo": "texto",
+          "texto": "CDI 13,65% ao ano",
+          "tamanho": 64,
+          "cor": "gold",
+          "y": 440,
+          "em": 5
+        }
+      ]
+    },
+    {
+      "fala": "A isenta, sem imposto, rende *dois mil, quinhentos e vinte e seis reais*.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Rendimento em 2 anos"
+        },
+        {
+          "tipo": "numero",
+          "de": 0,
+          "ate": 2526,
+          "prefixo": "R$ ",
+          "casas": 0,
+          "rotulo": "Isenta a 88%",
+          "y": 620,
+          "em": 0
+        },
+        {
+          "tipo": "steady",
+          "pose": "P27",
+          "altura": 360,
+          "base": 1200,
+          "x": 540,
+          "em": 4
+        }
+      ]
+    },
+    {
+      "fala": "A nova rende *dois mil, setecentos e vinte*. Mas o imposto leva *cento e trinta e seis*.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Rendimento em 2 anos"
+        },
+        {
+          "tipo": "numero",
+          "de": 0,
+          "ate": 2720,
+          "prefixo": "R$ ",
+          "casas": 0,
+          "rotulo": "Nova a 94%, antes do IR",
+          "y": 620,
+          "em": 0
+        },
+        {
+          "tipo": "selo",
+          "texto": "−R$ 136 de IR",
+          "cor": "vermelho",
+          "x": 820,
+          "y": 880,
+          "em": 10
+        },
+        {
+          "tipo": "steady",
+          "pose": "P20",
+          "altura": 360,
+          "base": 1200,
+          "x": 330,
+          "em": 9
+        },
+        {
+          "tipo": "dinheiro",
+          "de": [
+            540,
+            800
+          ],
+          "para": [
+            540,
+            1100
+          ],
+          "img": "O03",
+          "some": true,
+          "em": 10
+        }
+      ]
+    },
+    {
+      "fala": "Mesmo com imposto, sobram *dois mil, quinhentos e oitenta e quatro*: *cinquenta e oito* a mais.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Isenção não é tudo",
+          "cor": "gold"
+        },
+        {
+          "tipo": "barras",
+          "max": 2700,
+          "altura": 400,
+          "y": 1060,
+          "coroa": [
+            1
+          ],
+          "itens": [
+            {
+              "rotulo": "Isenta 88%",
+              "valor": 2526,
+              "texto": "R$ 2.526",
+              "cor": "verde"
+            },
+            {
+              "rotulo": "Com IR 94%",
+              "valor": 2584,
+              "texto": "R$ 2.584",
+              "cor": "navy",
+              "em": 4
+            }
+          ]
+        },
+        {
+          "tipo": "selo",
+          "texto": "Nova: +R$ 58",
+          "cor": "verde",
+          "x": 800,
+          "y": 410,
+          "em": 11
+        }
+      ]
+    },
+    {
+      "fala": "O empate fica perto de *noventa e dois por cento*. Abaixo disso, a isenta ganha.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Onde fica o empate?"
+        },
+        {
+          "tipo": "medidor",
+          "de": 84,
+          "ate": 100,
+          "marcas": [
+            84,
+            88,
+            92,
+            96,
+            100
+          ],
+          "inicio": 84,
+          "valor": 92,
+          "y": 420,
+          "zonas": [
+            [
+              84,
+              92,
+              "verde"
+            ],
+            [
+              92,
+              100,
+              "navy"
+            ]
+          ],
+          "rotulo": "Empate ≈ 92%"
+        }
+      ]
+    },
+    {
+      "fala": "Divide a taxa isenta por *zero vírgula noventa e cinco*. Passou disso? A nova ganha com folga.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Regra de bolso",
+          "cor": "gold"
+        },
+        {
+          "tipo": "texto",
+          "texto": "88 ÷ 0,95 ≈ 92,6%",
+          "tamanho": 110,
+          "cor": "navy",
+          "y": 560,
+          "em": 1
+        },
+        {
+          "tipo": "texto",
+          "texto": "Passou disso? A nova ganha",
+          "tamanho": 76,
+          "cor": "gold",
+          "y": 820,
+          "em": 10
+        },
+        {
+          "tipo": "steady",
+          "pose": "P09",
+          "x": 540,
+          "base": 1190,
+          "altura": 300,
+          "em": 5
+        }
+      ]
+    },
+    {
+      "fala": "Cuidado: travar taxa *baixa* por anos só pela isenção deixa o dinheiro *preso*.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Antes de correr",
+          "cor": "vermelho"
+        },
+        {
+          "tipo": "steady",
+          "pose": "P31",
+          "altura": 600,
+          "base": 1160,
+          "x": 360
+        },
+        {
+          "tipo": "selo",
+          "texto": "Dinheiro preso",
+          "x": 730,
+          "y": 560,
+          "em": 12
+        },
+        {
+          "tipo": "personagem",
+          "quem": "steady",
+          "pose": "O17",
+          "x": 800,
+          "base": 1100,
+          "altura": 300,
+          "em": 3
+        }
+      ]
+    },
+    {
+      "fala": "Você já tem LCI ou LCA na carteira? Comenta *SIM* ou *NÃO*.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "LCI vai ter IR em 2027"
+        },
+        {
+          "tipo": "cards",
+          "meio": "?",
+          "y": 640,
+          "itens": [
+            {
+              "rotulo": "ISENTA",
+              "valor": "88%",
+              "nota": "do CDI",
+              "cor": "verde"
+            },
+            {
+              "rotulo": "COM IR 5%",
+              "valor": "94%",
+              "nota": "do CDI",
+              "cor": "navy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fala": "Segue a Steady Money pra aprender mais.",
+      "visual": [
+        {
+          "tipo": "marca",
+          "y": 560
+        },
+        {
+          "tipo": "steady",
+          "pose": "P10",
+          "altura": 330,
+          "base": 1180
+        }
+      ]
+    }
+  ]
+}
