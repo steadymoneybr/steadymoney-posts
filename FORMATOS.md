@@ -15,7 +15,7 @@
 | **lista** — lista rápida numerada | Reel + TikTok | 30–50 s | "3 ciladas da caixinha", "4 sinais de golpe no Pix", "3 taxas que você paga sem ver". Número fechado no gancho (formato forte de descoberta em dez/2026, MUSE.md). | Seção 2 abaixo |
 | **carrossel** — 6 slides | Instagram (o vídeo do dia vai só pro TikTok) | — | Conteúdo pra salvar e consultar: checklist, tabela, comparação com vários números, passo a passo de conferência. | CLAUDE.md (capa + 5 slides) com a capa sendo o gancho com número e o slide 6 a regra salvável |
 
-Valem para **todos** os formatos (aprendizados de 19/12/2026, MUSE.md): conflito com número nos 3 primeiros segundos (ou na capa do carrossel), uma pegadinha clara, regra salvável no fim, pergunta de experiência com resposta de 1 palavra, `comentario.txt` como primeiro comentário do Instagram, conta em python com fontes, público de quem já investe e as regras da marca. A `ficha` no `roteiro.json` vale para todo vídeo (no carrossel, escreva a ficha no `spec.json`).
+Valem para **todos** os formatos o padrão profissional e os gatilhos do `GATILHOS.md` (Vini, 19/12/2026: nível extremamente profissional) e estes aprendizados (19/12/2026, MUSE.md): conflito com número nos 3 primeiros segundos (ou na capa do carrossel), uma pegadinha clara, regra salvável no fim, pergunta de experiência com resposta de 1 palavra, `comentario.txt` como primeiro comentário do Instagram, conta em python com fontes, público de quem já investe e as regras da marca. A `ficha` no `roteiro.json` vale para todo vídeo (no carrossel, escreva a ficha no `spec.json`).
 
 ## 2. Formato "lista" (lista rápida numerada)
 

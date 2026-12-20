@@ -44,6 +44,9 @@ Regras narrativas (todas obrigatórias):
 
 ## 4. Gancho (0–3 s)
 
+Banco de gatilhos atualizado e padrão profissional: `GATILHOS.md` (vale acima destes modelos).
+
+
 Modelos de estrutura (escreva os seus, não copie de outras páginas):
 - Promessa com número + desconfiança: "R$ 10 mil a 120% do CDI. Por que alguém pagaria tão caro pelo seu dinheiro?"
 - Contradição: "Seu CDB rende mais que a LCI. Depois do imposto, continua rendendo?"
@@ -70,6 +73,8 @@ Além dos tipos do `EXPLICATIVO.md`:
 | `balao` | `texto` (aceita `\n`, até ~3 linhas curtas), `x`, `y` (centro), `ponta` ("esquerda", "direita", "baixo", "nenhuma"), `px`, `cor` ("branco" fala normal, "vermelho" antagonista/tentação, "navy", "gold"), `tamanho`, `largura` | fala de personagem ou pensamento |
 | `celular` | `modo` ("anuncio", "notificacao", "ligacao", "extrato"), `titulo` (nome genérico inventado, nunca marca real), `destaque` (linha grande, ex. "120% DO CDI", "-R$ 10.000"), `cor_destaque`, `linhas` [até 3], `botao`, `x`, `y`, `altura` | a tentação chegando: anúncio, ligação da "central", Pix, extrato |
 | `dinheiro` | `de` [x,y], `para` [x,y], `n` (padrão 7), `img` ("O03" nota, "O01" moeda, "O02" pilha), `tamanho`, `some` (true) | o dinheiro mudando de lugar: indo pro golpista, saindo pro imposto, voltando pelo FGC |
+
+Efeitos sonoros (19/12/2026): o gerador sincroniza sozinho whoosh (faixa, celular), pop (balão, cards, selo, reação de personagem), tick (itens de lista, número, barras), moeda (dinheiro, fim do número) e impacto (selo PEGADINHA ou vermelho), sintetizados em `tools/sfx.py` (sem direitos autorais). Desligar só com `"sfx": false` no topo do roteiro.
 
 `{"tipo": "steady", "pose": ...}` continua funcionando (= personagem do Steady). Piloto de referência deste formato: `posts/_piloto-episodio/` (roteiro.json, legenda.txt, comentario.txt e video.mp4).
 

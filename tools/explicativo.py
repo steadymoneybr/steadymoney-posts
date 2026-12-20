@@ -737,7 +737,43 @@ def render(rot_path, out, check=False):
                         '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-shortest',
                         '-movflags', '+faststart', out], check=True)
     os.remove(mudo)
+    if rot.get('sfx', True):
+        efeitos(cenas, out, T)
     print(f'{out}: {T:.1f} s')
+
+
+def eventos_sfx(cenas):
+    """Efeitos sonoros sincronizados com o que entra na tela (19/12/2026): whoosh na faixa/celular,
+    pop em balão/cards/selo, tick nos itens de lista, moeda no dinheiro e no fim do número, impacto na pegadinha."""
+    ev, T = [], 0.0
+    for k in cenas:
+        for o in k.get('els', []):
+            if not getattr(o, 'novo', False): continue
+            tp = o.e.get('tipo'); t0 = T + o.t0
+            if tp == 'faixa': ev.append((t0, 'whoosh'))
+            elif tp == 'celular': ev.append((t0, 'swipe'))
+            elif tp == 'selo':
+                txt = str(o.e.get('texto', '')).lower()
+                ev.append((t0 + 0.1, 'hit' if ('pegadinha' in txt or o.e.get('cor') == 'vermelho') else 'pop'))
+            elif tp in ('balao', 'cards'): ev.append((t0 + 0.05, 'pop'))
+            elif tp == 'lista': ev += [(T + ti + 0.05, 'tick') for ti in getattr(o, 't_itens', []) if ti >= 0]
+            elif tp == 'dinheiro': ev += [(t0 + 0.5, 'coin')]
+            elif tp == 'numero': ev += [(t0, 'tick'), (t0 + getattr(o, 'dur', 1.2), 'coin')]
+            elif tp == 'barras': ev.append((t0 + 0.3, 'tick'))
+            elif tp == 'personagem' and o.e.get('anim') in ('treme', 'pula'): ev.append((t0 + ENT, 'pop'))
+        T += int(round(k['dur'] * FPS)) / FPS
+    return ev
+
+
+def efeitos(cenas, out, total):
+    import sfx
+    wav = tempfile.mktemp(suffix='.wav'); tmp = tempfile.mktemp(suffix='.mp4')
+    sfx.gerar(eventos_sfx(cenas), total, wav)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', out, '-i', wav, '-filter_complex',
+                    '[1:a]aresample=44100,volume=0.32[s];[0:a][s]amix=inputs=2:normalize=0:duration=first[a]',
+                    '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k',
+                    '-movflags', '+faststart', tmp], check=True)
+    os.replace(tmp, out); os.remove(wav)
 
 
 if __name__ == '__main__':

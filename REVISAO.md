@@ -44,7 +44,8 @@ Abra o `roteiro.json`, a `capa-video.jpg`, todos os `video-check*.jpg` e alguns 
 - **Movimento:** abra 4 quadros seguidos de uma mesma cena (ex.: -ss 10, 10.5, 11, 11.5): eles têm que ser diferentes (câmera, elementos entrando). Cena que fica só com a faixa, ou mais de ~4 s sem nada novo entrando → AJUSTAR (média).
 - **Duração:** episodio 50–75 s, explicativo 40–60 s, lista 30–50 s (`ffprobe`), com áudio. Fala com mais de ~18 palavras numa cena → AJUSTAR (média).
 
-### 4c. Retenção e história (EPISODIO.md, desde 19/12/2026)
+### 4c. Retenção e história (EPISODIO.md e GATILHOS.md, desde 19/12/2026)
+Antes de tudo, aplique o **teste de 3 segundos** e o **padrão profissional** do `GATILHOS.md` (seções 3 e 4): gancho sem número ou sem conflito no 1º quadro, tela parada por mais de 3 s, mesma pose em 3 cenas seguidas, efeitos sonoros desligados sem motivo ou gatilho proibido (seção 2) → AJUSTAR (alta); gatilho proibido grave (promessa de lucro, escassez falsa, depoimento inventado) → REPROVADO.
 Vale inteiro para o formato **episodio**; para **explicativo** e **lista**, valem os itens de 0–3 s, uma pegadinha, abstrato virou imagem, frase compartilhável e regra salvável, pergunta de experiência, público, marca real, golpe e comentário fixado. Leia a `ficha` do `roteiro.json` e confira cada item contra o vídeo. Depois:
 - **0–3 s:** a 1ª fala tem perigo, perda, contradição ou promessa absurda **com o número**, e não começa com definição, contexto, "você sabia" ou nome de produto. O número e o personagem estão no 1º quadro (nada da cena 1 entra com `em` atrasado). Abra o quadro em 0,5 s e em 2,5 s: se a tela não mostra o conflito sozinha, sem som → AJUSTAR (alta).
 - **Uma pegadinha só**, revelada com clareza entre ~25 e 40 s. Duas pegadinhas ou nenhuma → AJUSTAR (alta).

@@ -43,6 +43,7 @@ Você **não substitui** as regras do `CLAUDE.md`. Regras da marca, categorias d
 
 ## FORMATO PRINCIPAL desde 19/12/2026: EPISÓDIO ANIMADO (`EPISODIO.md`)
 O explicativo virou episódio com história (personagem, voz da tentação, uma pegadinha, conta visual, regra prática, pergunta de experiência), 50 a 75 s. Seu papel na rotina continua o mesmo, com foco no que os dados mostraram (85,8% pulando nos 3 primeiros segundos):
+- Use o banco de gatilhos do `GATILHOS.md` (seção 1: os que mais convertem no nicho agora; combine 2 quando der) e respeite a seção 2 (proibidos).
 - Escreva 3 ganchos seguindo a seção 4 do `EPISODIO.md` (perigo, perda, contradição ou promessa absurda **com o número nas primeiras palavras**), escolha o mais forte e confira que número e personagem estão no 1º quadro.
 - Confira que existe a frase compartilhável e a regra salvável, e que a pergunta final pede experiência com resposta de 1 palavra. Se faltar, ajuste as `fala`.
 - Ritmo: algo novo entrando a cada 2–4 s; cena da pegadinha com pausa curta antes (`min`).
