@@ -29,6 +29,8 @@ python3 tools/capa_inicio.py posts/AAAA-MM-DD-slug/capa-video.jpg posts/AAAA-MM-
 O `explicativo.py` já deixa o vídeo contínuo, sem nada para configurar: câmera sempre andando (zoom e deriva lentos) com um "soco" de zoom em cada cena nova, fundo com pontinhos descendo, todo elemento "respirando" (flutua de leve; o Steady balança; o selo pulsa), entradas com movimento (faixa cai do topo, Steady entra pelo lado, carimbo bate, lista desliza da esquerda, gráficos sobem e crescem) e saída animada de tudo que não continua na cena seguinte.
 O que depende do roteiro: **nunca deixe a tela parada esperando a fala**. Toda cena tem pelo menos uma coisa nova entrando (use `em` para escalonar 2 ou 3 entradas na mesma cena) e nenhuma cena fica só com a faixa. Cena com mais de ~4 s sem nada novo → divida em duas.
 
+**Desde 20/12/2026** o gerador também faz câmera que vai até o assunto, continuidade de objetos (`id`), cenários ilustrados, luz, tremor de impacto, legenda karaokê/palavra a palavra e 10 elementos novos (titulo, contador, etiqueta, destaque, setas, particulas, calculadora, topo, cartao, botao). Tudo documentado na seção 6b do `EPISODIO.md`, que vale para os três formatos.
+
 ## Roteiro (`roteiro.json`)
 
 ```json

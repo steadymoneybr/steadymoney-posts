@@ -57,6 +57,7 @@ Vale inteiro para o formato **episodio**; para **explicativo** e **lista**, vale
 - **Elenco:** personagens iguais ao `ELENCO.md` (sem pose estranha, sem cobrir número, faixa ou legenda). Nenhuma marca real em anúncio, celular, extrato ou balão (nomes inventados) → se tiver marca real, AJUSTAR (alta).
 - **Golpe/caso real:** mecanismo só até a vítima reconhecer; caso real sem acusação indevida e com fonte na ficha. Se ensina a aplicar o golpe ou acusa sem base → REPROVADO.
 - **Comentário fixado:** `comentario.txt` existe, tem a pergunta de experiência e não contradiz o vídeo.
+- **Confecção (seção 6b do EPISODIO.md, desde 20/12/2026):** abre no meio da ação com "você" e o número? Tem pelo menos um "só que…" antes da pegadinha? Algo muda na tela a cada 1–2 s (câmera, objeto acendendo, número correndo)? Objeto que continua entre cenas desliza (mesmo `id`) em vez de sumir e reaparecer? Partícula, seta ou etiqueta cobrindo número/legenda → AJUSTAR (média).
 - **Teste final do episódio:** funciona sem som? funciona pra quem nunca viu a série? a capa promete exatamente o que o vídeo entrega?
 
 ### 5. Técnico

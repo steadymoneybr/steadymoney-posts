@@ -76,6 +76,45 @@ Além dos tipos do `EXPLICATIVO.md`:
 
 Efeitos sonoros (19/12/2026): o gerador sincroniza sozinho whoosh (faixa, celular), pop (balão, cards, selo, reação de personagem), tick (itens de lista, número, barras), moeda (dinheiro, fim do número) e impacto (selo PEGADINHA ou vermelho), sintetizados em `tools/sfx.py` (sem direitos autorais). Desligar só com `"sfx": false` no topo do roteiro.
 
+## 6b. Confecção estilo desenho animado (Vini, 20/12/2026 — vale para episodio, explicativo e lista)
+
+Estudo de 9 Reels de referência (animações com 20 a 200 mil curtidas: fazenda de patos, telhado por dentro, Pix de R$ 48 mil que "não era meu", "Quer ter paz financeira?" com calculadora, navio de aço). O que copiar é **como o vídeo é contado e montado**; o visual continua o da Steady Money (creme, azul-marinho, dourado, Steady).
+
+**Narrativa**
+- **Abre no meio da ação, falando com "você"**, com o número já na tela: "Caiu um Pix de R$ 4.800 na sua conta…", "Você roubou dez milhões…", "Se você cavar…". Nada de título, saudação ou contexto antes.
+- **Cadeia de "só que…"**: problema → solução → novo problema (2 ou 3 voltas). Cada "só que" reabre a curiosidade; a pegadinha é o último "só que". Ex.: "Parece o certo a fazer. Só que essa outra chave é do golpista." → "E ele ainda pede o dinheiro de volta pelo banco."
+- **Laço aberto na tela**: pergunta fixa no topo + lista numerada que vai se preenchendo (`topo`), ou contador que sobe/desce (`contador`). A pessoa vê o que falta e fica.
+- **Interface como personagem**: botão de app que trava (`botao` com `trava_em`), saldo que muda (`contador`), cartão "CAIO, 24 ANOS" (`cartao`), carimbo ("NÃO ERA MEU", `selo`).
+- **Série**: "Parte 1" na faixa quando o assunto rende mais de um vídeo.
+
+**Montagem (o que deixa fluido)**
+- **Algo muda a cada 1–2 s** (não 3–4): elemento entrando, câmera chegando perto, número correndo, objeto acendendo.
+- **Câmera que vai até o assunto** (`camera` na cena): chega perto do celular, do número, do objeto, vindo suavemente de onde estava; troca de assunto com `corte` ("zoom" atravessa, "lateral" chicoteia com borrão).
+- **Um objeto só, que muda de lugar/tamanho** entre cenas (mesmo `id`): o saldo sobe no canto, o celular encolhe pro lado. Não some e reaparece.
+- **Objeto mencionado acende** (`destaque`) e ganha **etiqueta presa nele** (`etiqueta` com `alvo`), como "• 3 TONELADAS" e "• GOTEIRA".
+- **Movimento secundário** sempre ligado: moedas caindo, brilhos, gotas, poeira (`particulas`), setas batendo (`setas`), personagem respirando com sombra no chão, achatando e esticando ao entrar.
+- **Impacto tem tremor** de câmera + som (selo vermelho, botão travando, `"impacto": true` em qualquer elemento).
+- **Cenário de verdade** quando é história (`cenario`: sala, noite, rua, escritorio) + `luz` (quente, noite, alerta pulsando vermelho na pegadinha). Explicação técnica/conta pode voltar ao papel creme.
+- **Legenda curta**: `"legenda": {"estilo": "karaoke"}` (trecho inteiro com a palavra falada em dourado, como a fazenda) ou `{"palavras": 1}` (palavra por palavra, como o telhado). Termo técnico entre `*asteriscos*`.
+
+**Elementos novos do gerador** (`tools/explicativo.py`)
+
+| tipo | campos | uso |
+|---|---|---|
+| `titulo` | `texto` (aceita `\n`), `cor` (gold), `y`, `tamanho`, `inclina` | título-objeto grande, letras quicando ("PIX POR ENGANO?") |
+| `contador` | `de`, `ate`, `prefixo`, `sufixo`, `rotulo`, `x`, `y`, `tamanho`, `caixa` (true = pílula verde de saldo) | saldo/valor subindo ou descendo; use `id` pra ele mudar entre cenas |
+| `etiqueta` | `texto`, `x`, `y`, `cor` do ponto (vermelho), `alvo` [x,y] | pílula presa no objeto, com linha até ele |
+| `destaque` | `x`, `y`, `largura`, `altura`, `cor`, `forma` ("retangulo"/"circulo") | contorno brilhando no que a fala menciona |
+| `setas` | `n`, `direcao` (baixo/cima/esquerda/direita), `x0`, `x1`, `y`, `cor`, `tamanho` | peso, pressão, dinheiro escorrendo |
+| `particulas` | `efeito` (brilho, moedas, gotas, poeira), `x`, `y`, `raio`, `n` | movimento secundário; ponha antes dos números na lista `visual` (fica atrás) |
+| `calculadora` | `conta` ("3.000 x 93"), `resultado`, `resultado_em`, `x`, `y`, `altura` | a conta sendo digitada e o resultado em verde |
+| `topo` | `pergunta`, `itens`, `total`, `em_itens`, `id` | pergunta fixa + lista 1..N que se preenche ao longo do vídeo |
+| `cartao` | `nome`, `sub`, `x`, `y` | apresenta o personagem ("MARINA, 31 ANOS") |
+| `botao` | `texto`, `cor`, `trava_em`, `x`, `y` | botão de app; com `trava_em` fica cinza com cadeado e X vermelho |
+
+Campos novos da **cena**: `cenario`, `luz`, `camera` {`zoom`, `x`, `y`, `tempo`}, `corte` ("soco" padrão, "suave", "zoom", "lateral"), `legenda_y`. Campo novo do **roteiro**: `legenda` {`estilo`: "blocos" | "karaoke", `palavras`: 1–3}. Qualquer elemento aceita `id` (continuidade) e `impacto` (tremor).
+Piloto de referência: `posts/_piloto-desenho/` (Pix por engano, 31 s; não publicar).
+
 `{"tipo": "steady", "pose": ...}` continua funcionando (= personagem do Steady). Piloto de referência deste formato: `posts/_piloto-episodio/` (roteiro.json, legenda.txt, comentario.txt e video.mp4).
 
 ## 7. Conta e precisão (obrigatório, junto com a seção 1 do REVISAO.md)

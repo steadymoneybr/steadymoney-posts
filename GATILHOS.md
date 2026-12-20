@@ -21,6 +21,8 @@ Fontes: MUSE.md (desempenho do @steadymoneybr de 19/11 a 19/12 e assuntos em alt
 
 Combine 2 gatilhos no gancho sempre que der (ex.: promessa absurda + perda em reais; golpe + identificação).
 
+**Atualização 20/12/2026 (referências de animação enviadas pelo Vini, detalhes na seção 6b do EPISODIO.md):** os vídeos que mais seguram no nicho de animação abrem **no meio da ação falando com "você"** ("Caiu um Pix de R$ 4.800 na sua conta…"), encadeiam **2–3 "só que…"** (problema → solução → novo problema), mantêm um **laço aberto visível** (pergunta fixa + lista 1..N, saldo que muda) e trocam algo na tela **a cada 1–2 s**.
+
 ## 2. Gatilhos proibidos (mesmo que deem view)
 
 Promessa de lucro ou enriquecimento, escassez ou urgência falsa ("só hoje", "últimas vagas"), depoimento ou print inventado, medo exagerado sem base em fato, acusação contra pessoa ou empresa sem fonte, marca real ridicularizada, clickbait que o vídeo não entrega (a capa promete exatamente o que o vídeo mostra), CTA de palavra-chave para receber algo (não temos o que entregar e não citamos curso antes de o Vini liberar).
@@ -33,7 +35,7 @@ Promessa de lucro ou enriquecimento, escassez ou urgência falsa ("só hoje", "�
 - Capa = o gancho, com no máximo 5 palavras fortes na faixa.
 
 **Fluência e ritmo**
-- Algo novo na tela a cada 2–3 s (elemento entrando, número correndo, dinheiro voando, troca de pose); tela parada por mais de 3 s é erro.
+- Algo novo na tela a cada 1–2 s (elemento entrando, câmera chegando perto, número correndo, objeto acendendo, dinheiro voando, troca de pose); tela parada por mais de 3 s é erro. Técnicas de confecção na seção 6b do EPISODIO.md (câmera que vai até o assunto, objeto com `id` que muda de lugar, etiqueta presa no objeto, partículas, cenário e luz).
 - Uma frase por cena, legenda de 2 a 4 palavras por vez, palavra-chave em dourado; corte seco entre cenas, sem respiro morto.
 - Personagens com reação coerente com a fala (`treme` no susto, `pula` na descoberta) e poses variando; nunca a mesma pose em 3 cenas seguidas.
 - **Efeitos sonoros sincronizados** (o gerador já aplica: whoosh na faixa e no celular, pop em balão/cards, tick nos itens, moeda no dinheiro e no número, impacto na pegadinha). Não desligar (`"sfx": false`) sem motivo.

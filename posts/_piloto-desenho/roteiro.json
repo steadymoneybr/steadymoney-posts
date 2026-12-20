@@ -1,0 +1,330 @@
+{
+  "titulo": "Caiu um Pix de R$ 4.800 que não é seu?",
+  "category": "golpe",
+  "tag": "Educação Financeira",
+  "legenda": {
+    "estilo": "karaoke",
+    "palavras": 3
+  },
+  "ficha": {
+    "formato": "episodio (piloto da confecção estilo desenho animado, 20/12/2026; não publicar)",
+    "pegadinha": "Devolver para a chave que o golpista manda: ele ainda pede o estorno pelo banco e você paga duas vezes",
+    "regra": "Pix por engano: devolva só pelo botão Devolver do próprio Pix no app; nunca para outra chave; desconfie de pressa"
+  },
+  "cenas": [
+    {
+      "fala": "Caiu um Pix de *quatro mil e oitocentos reais* na sua conta. E você não conhece quem mandou.",
+      "cenario": "sala",
+      "luz": "quente",
+      "corte": "suave",
+      "visual": [
+        {
+          "tipo": "particulas",
+          "x": 700,
+          "y": 900,
+          "raio": 300,
+          "n": 8,
+          "em": 0,
+          "efeito": "moedas"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "PIX POR\nENGANO?",
+          "y": 300,
+          "cor": "gold"
+        },
+        {
+          "tipo": "contador",
+          "id": "saldo",
+          "de": 1200,
+          "ate": 6000,
+          "prefixo": "R$ ",
+          "rotulo": "seu saldo",
+          "x": 700,
+          "y": 700,
+          "tamanho": 96,
+          "em": 0
+        },
+        {
+          "tipo": "personagem",
+          "pose": "P14",
+          "x": 300,
+          "base": 1160,
+          "altura": 560,
+          "anim": "pula",
+          "em": 0
+        }
+      ]
+    },
+    {
+      "fala": "Minutos depois, o celular toca: *mandei errado*, devolve pra essa outra chave?",
+      "cenario": "sala",
+      "luz": "quente",
+      "camera": {
+        "zoom": 1.15,
+        "x": 720,
+        "y": 800
+      },
+      "visual": [
+        {
+          "tipo": "celular",
+          "modo": "ligacao",
+          "titulo": "Número desconhecido",
+          "linhas": [
+            "Mandei errado!"
+          ],
+          "x": 720,
+          "y": 760,
+          "altura": 720,
+          "id": "cel"
+        },
+        {
+          "tipo": "personagem",
+          "pose": "P32",
+          "x": 260,
+          "base": 1160,
+          "altura": 520
+        },
+        {
+          "tipo": "balao",
+          "texto": "Devolve pra\nessa outra chave?",
+          "cor": "vermelho",
+          "x": 600,
+          "y": 470,
+          "ponta": "baixo",
+          "em": 6
+        }
+      ]
+    },
+    {
+      "fala": "Parece o certo a fazer. *Só que* essa outra chave é do golpista.",
+      "cenario": "sala",
+      "luz": "quente",
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "personagem",
+          "pose": "P29",
+          "x": 260,
+          "base": 1160,
+          "altura": 520
+        },
+        {
+          "tipo": "celular",
+          "id": "cel",
+          "modo": "ligacao",
+          "titulo": "Número desconhecido",
+          "linhas": [
+            "Mandei errado!"
+          ],
+          "x": 830,
+          "y": 860,
+          "altura": 460
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "Outra chave",
+          "x": 620,
+          "y": 560,
+          "alvo": [
+            790,
+            700
+          ],
+          "em": 5
+        },
+        {
+          "tipo": "dinheiro",
+          "de": [
+            320,
+            820
+          ],
+          "para": [
+            830,
+            860
+          ],
+          "n": 7,
+          "em": 7
+        },
+        {
+          "tipo": "contador",
+          "id": "saldo",
+          "de": 6000,
+          "ate": 1200,
+          "prefixo": "R$ ",
+          "rotulo": "seu saldo",
+          "x": 640,
+          "y": 330,
+          "tamanho": 80,
+          "em": 7
+        }
+      ]
+    },
+    {
+      "fala": "E ele ainda pede o dinheiro de volta pelo banco. Você paga *duas vezes*.",
+      "cenario": "noite",
+      "luz": "alerta",
+      "corte": "zoom",
+      "visual": [
+        {
+          "tipo": "personagem",
+          "pose": "P36",
+          "x": 540,
+          "base": 1180,
+          "altura": 600,
+          "anim": "treme"
+        },
+        {
+          "tipo": "setas",
+          "n": 5,
+          "direcao": "baixo",
+          "x0": 220,
+          "x1": 860,
+          "y": 470,
+          "em": 6
+        },
+        {
+          "tipo": "selo",
+          "texto": "Pegadinha",
+          "x": 540,
+          "y": 300,
+          "em": 11
+        }
+      ]
+    },
+    {
+      "fala": "O certo é um só: usar o botão *Devolver* do próprio Pix, no app do banco.",
+      "cenario": "sala",
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "botao",
+          "texto": "Outra chave",
+          "cor": "vermelho",
+          "x": 540,
+          "y": 420,
+          "trava_em": 3
+        },
+        {
+          "tipo": "botao",
+          "texto": "Devolver no app",
+          "cor": "verde",
+          "x": 540,
+          "y": 700,
+          "em": 7
+        },
+        {
+          "tipo": "destaque",
+          "x": 540,
+          "y": 700,
+          "largura": 640,
+          "altura": 170,
+          "em": 8
+        },
+        {
+          "tipo": "personagem",
+          "pose": "P09",
+          "x": 860,
+          "base": 1180,
+          "altura": 380,
+          "em": 2
+        }
+      ]
+    },
+    {
+      "fala": "Guarda a regra:",
+      "camera": {
+        "zoom": 1.0
+      },
+      "visual": [
+        {
+          "tipo": "topo",
+          "id": "regra",
+          "pergunta": "Pix por engano?",
+          "itens": [],
+          "total": 3,
+          "y": 200
+        },
+        {
+          "tipo": "personagem",
+          "pose": "P31",
+          "x": 540,
+          "base": 1180,
+          "altura": 520
+        }
+      ]
+    },
+    {
+      "fala": "Nunca devolva pra *outra chave*. Use o *Devolver* do app. E desconfie de *pressa*.",
+      "visual": [
+        {
+          "tipo": "topo",
+          "id": "regra",
+          "pergunta": "Pix por engano?",
+          "itens": [
+            "Nunca pra outra chave",
+            "Devolver do app",
+            "Desconfie de pressa"
+          ],
+          "total": 3,
+          "y": 200,
+          "em_itens": [
+            0,
+            5,
+            11
+          ]
+        },
+        {
+          "tipo": "personagem",
+          "pose": "P10",
+          "x": 540,
+          "base": 1180,
+          "altura": 520
+        },
+        {
+          "tipo": "particulas",
+          "x": 540,
+          "y": 900,
+          "raio": 360,
+          "n": 12,
+          "efeito": "brilho"
+        }
+      ]
+    },
+    {
+      "fala": "Já caiu Pix estranho na sua conta? Comenta *SIM* ou *NÃO*.",
+      "cenario": "sala",
+      "luz": "quente",
+      "corte": "zoom",
+      "visual": [
+        {
+          "tipo": "titulo",
+          "texto": "PIX POR\nENGANO?",
+          "y": 330,
+          "cor": "gold"
+        },
+        {
+          "tipo": "personagem",
+          "pose": "P14",
+          "x": 540,
+          "base": 1160,
+          "altura": 560
+        }
+      ]
+    },
+    {
+      "fala": "Segue a Steady Money pra aprender mais.",
+      "visual": [
+        {
+          "tipo": "marca",
+          "y": 560
+        },
+        {
+          "tipo": "steady",
+          "pose": "P10",
+          "altura": 330,
+          "base": 1180
+        }
+      ]
+    }
+  ]
+}

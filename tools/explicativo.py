@@ -509,6 +509,360 @@ class Dinheiro(El):
 
 TIPOS.update({'personagem': Personagem, 'steady': Steady, 'balao': Balao, 'celular': Celular, 'dinheiro': Dinheiro})
 
+
+# ---------------------------------------------------------------- confecção estilo "desenho animado" (Vini, 20/12/2026)
+# Referências: Reels de animação 3D/2D com 20–200 mil curtidas (fazenda, telhado, Pix de R$ 48 mil, "paz financeira").
+# Elementos com vivo=True recebem o.tl (tempo local desde a entrada) e o.T (tempo global) e não são guardados em cache.
+
+def contorno_txt(d, xy, t, f, fill, stroke=8, sc=NAVY, anchor='mm'):
+    d.text(xy, t, font=f, fill=fill + (255,) if len(fill) == 3 else fill, anchor=anchor, stroke_width=stroke,
+           stroke_fill=sc + (255,) if len(sc) == 3 else sc)
+
+
+class Etiqueta(El):
+    """Pílula presa num objeto (como "• 3 TONELADAS" nas referências): texto, x, y, cor do ponto (vermelho padrão),
+    alvo [x, y] opcional (linha fina até o ponto do objeto)."""
+    vivo = True
+    def __init__(s, e):
+        super().__init__(e); t = e['texto'].upper(); f = A(e.get('tamanho', 44))
+        w = int(tw(t, f) + 96); h = int(f.size * 1.55)
+        im = Image.new('RGBA', (w + 8, h + 8), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((6, 7, w + 5, h + 6), h // 2, fill=(0, 0, 0, 60))
+        d.rounded_rectangle((0, 0, w - 1, h - 1), h // 2, fill=WHITE + (255,), outline=NAVY + (255,), width=4)
+        r = h * 0.17; cx0 = 34
+        d.ellipse((cx0 - r, h / 2 - r, cx0 + r, h / 2 + r), fill=cor(e.get('cor', 'vermelho')) + (255,))
+        d.text((58, h / 2 + 2), t, font=f, fill=NAVY + (255,), anchor='lm')
+        s.img = im; s.r = r; s.h = h
+    def sprite(s, p):
+        e = s.e; x, y = e.get('x', 540), e.get('y', 600)
+        if not e.get('alvo'): return s.at(s.img, x, y)
+        ax, ay = e['alvo']; x0, y0 = min(x - s.img.width / 2, ax) - 20, min(y - s.img.height / 2, ay) - 20
+        x1, y1 = max(x + s.img.width / 2, ax) + 20, max(y + s.img.height / 2, ay) + 20
+        im = Image.new('RGBA', (int(x1 - x0), int(y1 - y0)), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        q = ease(p * 2)
+        d.line((x - x0, y - y0, x - x0 + (ax - x) * q, y - y0 + (ay - y) * q), fill=NAVY + (255,), width=5)
+        if q >= 1:
+            pul = 1 + 0.25 * math.sin(2 * math.pi * 1.6 * getattr(s, 'T', 0))
+            rr = 13 * pul; d.ellipse((ax - x0 - rr, ay - y0 - rr, ax - x0 + rr, ay - y0 + rr), fill=cor(e.get('cor', 'vermelho')) + (255,), outline=WHITE + (255,), width=4)
+        im.alpha_composite(s.img, (int(x - s.img.width / 2 - x0), int(y - s.img.height / 2 - y0)))
+        return im, int(x0), int(y0)
+
+
+class Setas(El):
+    """Setas que "empurram" (como o peso de 3 toneladas sobre o telhado): n, direcao ("baixo", "cima", "esquerda",
+    "direita"), x0, x1 (faixa onde ficam), y, cor (vermelho), tamanho. Ficam batendo sem parar."""
+    vivo = True
+    def __init__(s, e): super().__init__(e); s.dur = 0.6
+    def sprite(s, p):
+        e = s.e; n = e.get('n', 6); x0, x1, y = e.get('x0', 140), e.get('x1', 940), e.get('y', 600)
+        L = e.get('tamanho', 120); c = cor(e.get('cor', 'vermelho')); dr = e.get('direcao', 'baixo')
+        im = Image.new('RGBA', (W, L * 2 + 80), (0, 0, 0, 0)); d = ImageDraw.Draw(im); T = getattr(s, 'T', 0)
+        for i in range(n):
+            q = ease(p * 2.2 - i * 0.12)
+            if q <= 0: continue
+            cx = x0 + (x1 - x0) * (i / max(1, n - 1)); fase = 2 * math.pi * (1.3 * T + i * 0.17)
+            off = (14 * math.sin(fase)) + (1 - q) * -L
+            yy = L * 0.5 + 40 + off + (i % 2) * 26
+            if dr in ('baixo', 'cima'):
+                sgn = 1 if dr == 'baixo' else -1
+                a, b = yy - sgn * L / 2, yy + sgn * L / 2
+                d.line((cx, a, cx, b - sgn * 26), fill=c + (int(255 * q),), width=12)
+                d.polygon([(cx - 26, b - sgn * 34), (cx + 26, b - sgn * 34), (cx, b)], fill=c + (int(255 * q),))
+            else:
+                sgn = 1 if dr == 'direita' else -1
+                a, b = cx - sgn * L / 2, cx + sgn * L / 2
+                d.line((a, yy, b - sgn * 26, yy), fill=c + (int(255 * q),), width=12)
+                d.polygon([(b - sgn * 34, yy - 26), (b - sgn * 34, yy + 26), (b, yy)], fill=c + (int(255 * q),))
+        return im, 0, int(y - L * 0.5 - 40)
+
+
+class Calculadora(El):
+    """Calculadora que digita a conta e mostra o resultado (referência: "3.000 × 93 = 279.000"):
+    conta ("3.000 x 93"), resultado ("279.000"), resultado_em (índice da palavra em que o resultado aparece;
+    sem ele, aparece no meio da cena), x, y, altura (padrão 760)."""
+    vivo = True
+    def __init__(s, e):
+        super().__init__(e); s.dur = 1.0
+        Wc, Hc = 560, 760; base = Image.new('RGBA', (Wc + 20, Hc + 20), (0, 0, 0, 0)); d = ImageDraw.Draw(base)
+        d.rounded_rectangle((16, 16, Wc + 16, Hc + 16), 56, fill=SOMBRA + (255,))
+        d.rounded_rectangle((0, 0, Wc, Hc), 56, fill=NAVY + (255,))
+        d.rounded_rectangle((34, 34, Wc - 34, 230), 26, fill=(218, 232, 214, 255), outline=(12, 22, 36, 255), width=6)
+        for r in range(4):
+            for c in range(4):
+                x = 42 + c * 124; y = 270 + r * 118
+                d.rounded_rectangle((x, y, x + 104, y + 96), 18, fill=((GOLD_L if c == 3 else (52, 70, 98)) + (255,)))
+        s.base = base; s.Wc = Wc
+    def sprite(s, p):
+        e = s.e; tl = getattr(s, 'tl', 99); im = s.base.copy(); d = ImageDraw.Draw(im)
+        tres = getattr(s, 't_res', 1.1)
+        if tl < tres:
+            conta = e.get('conta', ''); n = max(1, int(len(conta) * min(1.0, tl / max(0.3, tres * 0.75))))
+            t = conta[:n] + ('|' if int(tl * 4) % 2 == 0 else '')
+            f = fit(conta, A, 104, 40, s.Wc - 110); d.text((s.Wc - 60, 133), t, font=f, fill=NAVY + (255,), anchor='rm')
+            if n < len(conta):    # tecla apertada
+                k = n % 16; x = 42 + (k % 4) * 124; y = 270 + (k // 4) * 118
+                d.rounded_rectangle((x, y, x + 104, y + 96), 18, fill=(255, 255, 255, 200))
+        else:
+            q = ease((tl - tres) / 0.35); res = e.get('resultado', '')
+            if q < 1:
+                d.rounded_rectangle((34, 34, s.Wc - 34, 230), 26, fill=(int(218 + 37 * (1 - q)), 255, int(214 + 41 * (1 - q)), 255))
+            f = fit(res, A, 124, 40, s.Wc - 110)
+            d.text((s.Wc - 60, 133), res, font=f, fill=(46, 140, 82, 255), anchor='rm')
+        k = e.get('altura', 760) / im.height
+        im = im.resize((int(im.width * k), int(im.height * k)), Image.BILINEAR)
+        return s.at(im, e.get('x', 540), e.get('y', 760))
+
+
+class Topo(El):
+    """Pergunta fixa no topo + lista de progresso (laço aberto que segura até o fim, como "Quer ter paz financeira?
+    1. R$ 279.000 2. … 5."): pergunta, itens [textos já revelados], total (nº de linhas, padrão 5),
+    em_itens [índice da palavra em que cada item NOVO entra]. Repita com o mesmo "id" nas cenas seguintes
+    acrescentando itens: só os itens novos entram (com pop), cada um na sua palavra."""
+    vivo = True
+    def sprite(s, p):
+        e = s.e; im = Image.new('RGBA', (W, 640), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        perg = e.get('pergunta', ''); f = fit(perg.upper(), A, 96, 40, 960)
+        contorno_txt(d, (W / 2, 70), perg.upper(), f, NAVY, 0)
+        itens = e.get('itens', []); tot = e.get('total', 5); novos_de = getattr(s, 'novos_de', 0); tl = getattr(s, 'tl', 99)
+        for i in range(tot):
+            y = 180 + i * 92
+            d.text((80, y), f'{i + 1}.', font=A(66), fill=NAVY + (255,), anchor='lm')
+            if i < len(itens):
+                tis = getattr(s, 't_itens', None); j = i - novos_de
+                q = 1.0 if i < novos_de else (ease((getattr(s, 'tcena', 99) - tis[j]) / 0.35) if tis and j < len(tis) else ease(tl / 0.35))
+                if q <= 0: continue
+                t = itens[i].upper(); fi = fit(t, A, 66, 30, 820)
+                lay = Image.new('RGBA', (900, 90), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
+                dl.text((10, 45), t, font=fi, fill=(46, 140, 82, 255), anchor='lm')
+                if q < 1:
+                    k = 0.6 + 0.4 * back(q); lay = lay.resize((int(900 * k), int(90 * k)), Image.BILINEAR)
+                im.alpha_composite(lay, (150, int(y - lay.height / 2)))
+        return im, 0, int(e.get('y', 150) - 40)
+
+
+class Cartao(El):
+    """Cartão de personagem que apresenta quem é ("CAIO, 24 ANOS"): nome, sub, x, y. Desliza da esquerda."""
+    def __init__(s, e):
+        super().__init__(e); fn = A(84); fs = A(42); nome = e['nome'].upper(); sub = e.get('sub', '').upper()
+        w = int(max(tw(nome, fn), tw(sub, fs)) + 90); h = 190 if sub else 130
+        im, d = adesivo(w, h, NAVY, NAVY, 18, 0, 10)
+        d.rectangle((0, 0, 16, h - 1), fill=GOLD_L + (255,))
+        d.text((46, 74), nome, font=fn, fill=CREME + (255,), anchor='lm')
+        if sub: d.text((48, 148), sub, font=fs, fill=GOLD_L + (255,), anchor='lm')
+        s.img = im
+    def sprite(s, p): return s.img, int(s.e.get('x', 60)), int(s.e.get('y', 1000))
+
+
+class Botao(El):
+    """Botão de app que a pessoa vê e não consegue usar (referência: "DEVOLVER" que trava com um X):
+    texto, cor (verde), trava_em (índice da palavra em que ele trava: fica cinza com cadeado + X vermelho), x, y."""
+    vivo = True
+    def __init__(s, e):
+        super().__init__(e); f = A(e.get('tamanho', 62)); t = e['texto'].upper()
+        s.w = int(tw(t, f) + 160); s.h = int(f.size * 1.9); s.f = f; s.t = t
+    def sprite(s, p):
+        e = s.e; tl = getattr(s, 'tl', 99); trava = getattr(s, 't_trava', None)
+        q = 0 if trava is None else ease((tl - trava) / 0.25)
+        im = Image.new('RGBA', (s.w + 120, s.h + 120), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        c0 = cor(e.get('cor', 'verde')); c1 = (150, 155, 162)
+        c = tuple(int(a + (b - a) * q) for a, b in zip(c0, c1))
+        press = 6 if trava is not None and 0 < tl - trava < 0.15 else 0
+        d.rounded_rectangle((40, 50 + 10, 40 + s.w, 50 + s.h + 10), s.h // 2, fill=SOMBRA + (255,))
+        d.rounded_rectangle((40, 50 + press, 40 + s.w, 50 + s.h + press), s.h // 2, fill=c + (255,), outline=NAVY + (255,), width=5)
+        tx = 40 + s.w / 2 + (24 if q > 0.5 else 0)
+        d.text((tx, 50 + s.h / 2 + press + 2), s.t, font=s.f, fill=WHITE + (255,), anchor='mm')
+        if q > 0.5:   # cadeado
+            lx, ly = 40 + 70, 50 + s.h / 2 + press
+            d.rounded_rectangle((lx - 22, ly - 6, lx + 22, ly + 30), 6, fill=WHITE + (255,))
+            d.arc((lx - 15, ly - 32, lx + 15, ly + 4), 180, 360, fill=WHITE + (255,), width=7)
+        if q > 0:
+            k = back(q); r = 52 * k; cx, cy = 40 + s.w + 10, 50 + 8
+            d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(181, 71, 58, 255), outline=WHITE + (255,), width=6)
+            if k > 0.5:
+                a = r * 0.45
+                d.line((cx - a, cy - a, cx + a, cy + a), fill=WHITE + (255,), width=10)
+                d.line((cx - a, cy + a, cx + a, cy - a), fill=WHITE + (255,), width=10)
+        return s.at(im, e.get('x', 540), e.get('y', 1100))
+
+
+class Titulo(El):
+    """Título-objeto grande e "fofo" (como "FAZENDA DE OVOS DE PATO"): letras entram uma a uma quicando,
+    preenchimento dourado ou branco com contorno grosso azul-marinho, leve inclinação. texto (aceita \\n), cor, y, tamanho."""
+    def __init__(s, e):
+        super().__init__(e); s.linhas = e['texto'].upper().split('\n'); size = e.get('tamanho', 120)
+        while max(tw(l, A(size)) for l in s.linhas) > 900 and size > 50: size -= 4
+        s.f = A(size); s.size = size; n = sum(len(l) for l in s.linhas); s.dur = 0.35 + 0.035 * n
+    def sprite(s, p):
+        e = s.e; f = s.f; size = s.size; c = cor(e.get('cor', 'gold'))
+        h = int(len(s.linhas) * size * 1.15 + 80); im = Image.new('RGBA', (W, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        k = 0; tdur = p * s.dur
+        for li, l in enumerate(s.linhas):
+            x = (W - tw(l, f)) / 2; y = 50 + size * 0.55 + li * size * 1.15
+            for ch in l:
+                q = (tdur - 0.035 * k) / 0.3; k += 1
+                cw = tw(ch, f)
+                if q > 0 and ch != ' ':
+                    b = back(min(1.0, q)); yy = y - 70 * (1 - b)
+                    d.text((x + cw / 2 + 8, yy + 9), ch, font=f, fill=(0, 0, 0, 70), anchor='mm', stroke_width=10, stroke_fill=(0, 0, 0, 70))
+                    d.text((x + cw / 2, yy), ch, font=f, fill=c + (255,), anchor='mm', stroke_width=10, stroke_fill=NAVY + (255,))
+                x += cw
+        im = im.rotate(e.get('inclina', 3), resample=Image.BICUBIC, expand=False)
+        return im, 0, int(e.get('y', 300) - h / 2)
+
+
+class Contador(El):
+    """Contador que sobe (como "COCÔ ×348" ou o saldo "R$ 40.263 → R$ 48.000"): de, ate, prefixo, sufixo, rotulo,
+    x, y, tamanho, cor (navy), caixa (true = dentro de pílula verde, como o saldo de app)."""
+    def __init__(s, e): super().__init__(e); s.dur = e.get('duracao', 1.4)
+    def sprite(s, p):
+        e = s.e; v = e.get('de', 0) + (e['ate'] - e.get('de', 0)) * ease(p)
+        t = f"{e.get('prefixo', '')}{brl(v, e.get('casas', 0))}{e.get('sufixo', '')}"
+        tf = f"{e.get('prefixo', '')}{brl(e['ate'], e.get('casas', 0))}{e.get('sufixo', '')}"
+        f = A(e.get('tamanho', 110)); w = int(tw(tf, f) + 90); h = int(f.size * 1.5) + (60 if e.get('rotulo') else 0)
+        im = Image.new('RGBA', (w + 20, h + 20), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        if e.get('caixa', True):
+            d.rounded_rectangle((10, 12, w + 10, h + 12), 30, fill=(0, 0, 0, 60))
+            d.rounded_rectangle((0, 0, w, h), 30, fill=(32, 92, 62, 255), outline=NAVY + (255,), width=5)
+            d.text((w / 2, f.size * 0.78), t, font=f, fill=WHITE + (255,), anchor='mm')
+        else:
+            d.text((w / 2, f.size * 0.78), t, font=f, fill=cor(e.get('cor', 'gold')) + (255,), anchor='mm', stroke_width=9, stroke_fill=NAVY + (255,))
+        if e.get('rotulo'):
+            d.text((w / 2, h - 34), e['rotulo'].upper(), font=A(40), fill=(GOLD_L if e.get('caixa', True) else NAVY) + (255,), anchor='mm')
+        return s.at(im, e.get('x', 540), e.get('y', 300))
+
+
+class Particulas(El):
+    """Movimento secundário contínuo: efeito "brilho" (estrelinhas em volta de x,y), "moedas" (caindo do alto até y),
+    "gotas" (pingando), "poeira" (saindo do chão); x, y, raio, n."""
+    vivo = True
+    def __init__(s, e):
+        super().__init__(e); import random; s.r = random.Random(hash(json.dumps(e, sort_keys=True)) % 10000)
+        s.pts = [(s.r.random(), s.r.random(), s.r.random()) for _ in range(e.get('n', 14))]
+        if e.get('efeito') == 'moedas':
+            m = imagem_elenco('steady', 'O01'); k = 70 / m.width; s.moeda = m.resize((int(m.width * k), int(m.height * k)), Image.LANCZOS)
+    def sprite(s, p):
+        e = s.e; T = getattr(s, 'T', 0); tl = getattr(s, 'tl', 99); tipo = e.get('efeito', 'brilho')
+        im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        x, y = e.get('x', 540), e.get('y', 700); R = e.get('raio', 300); a0 = min(1.0, tl / 0.3)
+        for i, (u, v, w) in enumerate(s.pts):
+            if tipo == 'brilho':
+                fase = (T * 0.9 + w) % 1.0; al = math.sin(math.pi * fase) * a0
+                px, py = x + (u - 0.5) * 2 * R, y + (v - 0.5) * 2 * R * 0.7; r = 10 + 16 * math.sin(math.pi * fase)
+                c = GOLD_L + (int(255 * al),)
+                d.polygon([(px, py - r), (px + r * 0.28, py - r * 0.28), (px + r, py), (px + r * 0.28, py + r * 0.28),
+                           (px, py + r), (px - r * 0.28, py + r * 0.28), (px - r, py), (px - r * 0.28, py - r * 0.28)], fill=c)
+            elif tipo == 'moedas':
+                fase = (T * (0.45 + 0.3 * w) + v) % 1.0; px = x + (u - 0.5) * 2 * R; py = -80 + fase * (y + 120)
+                mm = s.moeda.rotate(360 * fase * (1 if i % 2 else -1), resample=Image.BICUBIC, expand=True)
+                if a0 < 1: mm.putalpha(mm.getchannel('A').point(lambda vv: int(vv * a0)))
+                im.alpha_composite(mm, (int(px - mm.width / 2), int(py - mm.height / 2)))
+            elif tipo == 'gotas':
+                fase = (T * (0.8 + 0.5 * w) + v) % 1.0; px = x + (u - 0.5) * 2 * R; py = y + fase * 260
+                al = (1 - fase) * a0; d.ellipse((px - 11, py - 15, px + 11, py + 15), fill=(84, 160, 214, int(230 * al)))
+            else:  # poeira
+                fase = (T * (0.6 + 0.4 * w) + v) % 1.0; px = x + (u - 0.5) * 2 * R * (0.4 + fase); py = y - fase * 140
+                r = 10 + 26 * fase; d.ellipse((px - r, py - r, px + r, py + r), fill=(170, 150, 120, int(150 * (1 - fase) * a0)))
+        return im, 0, 0
+
+
+class Destaque(El):
+    """Brilho pulsando em volta de uma área (o objeto de que a fala está falando "acende", como as ripas amarelas
+    do telhado): x, y, largura, altura, cor (gold), forma ("retangulo" | "circulo")."""
+    vivo = True
+    def sprite(s, p):
+        e = s.e; T = getattr(s, 'T', 0); w, h = e.get('largura', 400), e.get('altura', 200); c = cor(e.get('cor', 'gold'))
+        pul = 0.5 + 0.5 * math.sin(2 * math.pi * 1.4 * T); m = 40
+        im = Image.new('RGBA', (w + 2 * m, h + 2 * m), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        box = (m, m, m + w, m + h)
+        fn = d.ellipse if e.get('forma') == 'circulo' else (lambda b, **k: d.rounded_rectangle(b, 30, **k))
+        fn(box, outline=c + (int(110 + 120 * pul),), width=int(10 + 8 * pul))
+        glow = im.filter(ImageFilter.GaussianBlur(14)); glow.alpha_composite(im)
+        return glow, int(e.get('x', 540) - w / 2 - m), int(e.get('y', 700) - h / 2 - m)
+
+
+TIPOS.update({'etiqueta': Etiqueta, 'setas': Setas, 'calculadora': Calculadora, 'topo': Topo, 'cartao': Cartao,
+              'botao': Botao, 'titulo': Titulo, 'contador': Contador, 'particulas': Particulas, 'destaque': Destaque})
+
+
+# ---------- cenários (fundo ilustrado da cena inteira, no lugar do papel) ----------
+_cen = {}
+def gradiente(c0, c1, h=H):
+    import numpy as np
+    t = np.linspace(0, 1, h)[:, None]
+    a = (np.array(c0)[None, None, :] * (1 - t[..., None]) + np.array(c1)[None, None, :] * t[..., None])
+    return Image.fromarray(np.repeat(a, W, axis=1).astype('uint8'), 'RGB')
+
+
+def cenario_img(nome):
+    """'sala' (parede, janela de noite, abajur aceso, piso), 'noite' (céu azul-marinho, lua, prédios), 'rua'
+    (céu claro, nuvens, casinhas, calçada), 'escritorio' (parede, quadro de gráfico, mesa). Chão em y≈1180."""
+    if nome in _cen: return _cen[nome]
+    import random; rnd = random.Random(3)
+    if nome == 'sala':
+        im = gradiente((236, 222, 196), (214, 196, 166)); d = ImageDraw.Draw(im, 'RGBA')
+        d.rectangle((0, 1150, W, H), fill=(150, 104, 70)); d.rectangle((0, 1140, W, 1160), fill=(118, 80, 52))
+        for x in range(-40, W, 180): d.line((x, 1160, x + 60, H), fill=(132, 90, 60), width=4)
+        d.rounded_rectangle((90, 330, 430, 760), 16, fill=(32, 46, 78), outline=(240, 232, 214), width=16)
+        d.line((260, 330, 260, 760), fill=(240, 232, 214), width=10); d.line((90, 545, 430, 545), fill=(240, 232, 214), width=10)
+        d.ellipse((300, 380, 380, 460), fill=(246, 230, 170))
+        for _ in range(9): sx, sy = rnd.randint(110, 410), rnd.randint(350, 740); d.ellipse((sx - 3, sy - 3, sx + 3, sy + 3), fill=(255, 255, 255, 200))
+        d.rectangle((70, 760, 450, 784), fill=(240, 232, 214))
+        d.rounded_rectangle((640, 380, 900, 560), 10, fill=(250, 246, 236), outline=(118, 80, 52), width=12)
+        d.polygon([(660, 540), (740, 450), (800, 510), (840, 470), (880, 540)], fill=(98, 150, 110))
+        d.ellipse((815, 410, 855, 450), fill=(226, 182, 84))
+        glow = Image.new('L', (W, H), 0); ImageDraw.Draw(glow).ellipse((700, 640, 1180, 1120), fill=120)
+        glow = glow.filter(ImageFilter.GaussianBlur(90)); im = Image.composite(Image.new('RGB', (W, H), (255, 214, 140)), im, glow)
+        d = ImageDraw.Draw(im, 'RGBA'); d.polygon([(880, 760), (1000, 760), (1030, 860), (850, 860)], fill=(226, 182, 84))
+        d.rectangle((935, 860, 945, 1140), fill=(80, 60, 40)); d.ellipse((880, 1125, 1000, 1150), fill=(80, 60, 40))
+    elif nome == 'noite':
+        im = gradiente((16, 26, 48), (40, 58, 92)); d = ImageDraw.Draw(im, 'RGBA')
+        for _ in range(70): sx, sy = rnd.randint(0, W), rnd.randint(80, 900); r = rnd.choice((2, 2, 3, 4)); d.ellipse((sx - r, sy - r, sx + r, sy + r), fill=(255, 255, 255, rnd.randint(120, 230)))
+        d.ellipse((760, 230, 900, 370), fill=(246, 236, 196)); d.ellipse((800, 210, 930, 340), fill=(16, 26, 48, 0))
+        x = -20
+        while x < W:
+            bw, bh = rnd.randint(110, 200), rnd.randint(280, 560); d.rectangle((x, 1160 - bh, x + bw, 1160), fill=(24, 36, 60))
+            for wy in range(1160 - bh + 30, 1140, 56):
+                for wx in range(x + 18, x + bw - 30, 44):
+                    if rnd.random() < 0.45: d.rectangle((wx, wy, wx + 20, wy + 28), fill=(246, 214, 130, 220))
+            x += bw + rnd.randint(8, 30)
+        d.rectangle((0, 1160, W, H), fill=(30, 40, 58))
+    elif nome == 'rua':
+        im = gradiente((150, 200, 236), (226, 240, 246)); d = ImageDraw.Draw(im, 'RGBA')
+        for cx, cy in ((180, 260), (720, 180), (930, 380)):
+            for dx, r in ((-60, 56), (0, 78), (64, 58)): d.ellipse((cx + dx - r, cy - r, cx + dx + r, cy + r), fill=(255, 255, 255, 235))
+        cols = [(214, 120, 96), (98, 150, 110), (226, 182, 84), (110, 140, 190)]; x = -30
+        for i in range(6):
+            bw = 210; top = 760 + (i % 2) * 60; c = cols[i % 4]
+            d.rectangle((x, top, x + bw, 1150), fill=(250, 246, 236), outline=(200, 190, 170), width=4)
+            d.polygon([(x - 18, top), (x + bw / 2, top - 120), (x + bw + 18, top)], fill=c)
+            d.rectangle((x + 80, 1020, x + 130, 1150), fill=(118, 80, 52))
+            d.rectangle((x + 30, top + 60, x + 80, top + 120), fill=(150, 200, 236)); d.rectangle((x + 130, top + 60, x + 180, top + 120), fill=(150, 200, 236))
+            x += bw + 10
+        d.rectangle((0, 1150, W, 1200), fill=(200, 196, 186)); d.rectangle((0, 1200, W, H), fill=(84, 90, 100))
+        for x in range(0, W, 200): d.rectangle((x + 40, 1420, x + 140, 1436), fill=(240, 240, 240))
+    else:  # escritorio
+        im = gradiente((226, 230, 236), (200, 206, 216)); d = ImageDraw.Draw(im, 'RGBA')
+        d.rounded_rectangle((120, 300, 960, 760), 18, fill=(250, 250, 250), outline=(27, 42, 65), width=10)
+        pts = [(180, 690), (320, 620), (450, 650), (600, 520), (750, 560), (900, 380)]
+        d.line(pts, fill=(62, 124, 89), width=14, joint='curve')
+        d.rectangle((0, 1050, W, 1110), fill=(118, 80, 52)); d.rectangle((0, 1110, W, H), fill=(170, 176, 186))
+    _cen[nome] = im
+    return im
+
+
+def luz(fr, nome, T):
+    """Iluminação da cena: 'noite' (azulada + vinheta), 'alerta' (vinheta vermelha pulsando), 'quente' (abajur)."""
+    if not nome: return fr
+    import numpy as np
+    a = np.asarray(fr.convert('RGB')).astype(np.float32)
+    yy, xx = np.ogrid[:H, :W]; r = np.sqrt(((xx - W / 2) / (W * 0.62)) ** 2 + ((yy - H * 0.42) / (H * 0.62)) ** 2)
+    vin = np.clip(r - 0.55, 0, 1)[..., None]
+    if nome == 'noite': a = a * (1 - 0.55 * vin) * np.array([0.86, 0.9, 1.04])
+    elif nome == 'alerta':
+        k = 0.35 + 0.25 * math.sin(2 * math.pi * 1.5 * T); a = a * (1 - k * vin) + np.array([200, 30, 30]) * (k * vin)
+    elif nome == 'quente': a = a * (1 - 0.4 * vin) * np.array([1.05, 0.98, 0.88])
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
 def key(e): return json.dumps({k: v for k, v in e.items() if k != 'em'}, sort_keys=True, ensure_ascii=False)
 
 
@@ -535,40 +889,63 @@ def preparar(rot, pasta):
 ENT, SAI = 0.45, 0.30     # entrada e saída dos elementos (s)
 
 
+LEG = {'palavras': 3, 'estilo': 'blocos'}   # trocado pelo "legenda" do roteiro em render()
+
+
 def montar(cenas):
     """Cria os objetos de cada cena, marca o que continua da cena anterior (não anima de novo)
-    e o que sai antes da próxima cena (anima a saída)."""
-    ant = set()
+    e o que sai antes da próxima cena (anima a saída). Elementos com o mesmo "id" em cenas seguidas não saem
+    nem entram de novo: deslizam da posição/tamanho antigos para os novos (continuidade, como um objeto só)."""
+    ant = set(); ant_id = {}
     for i, k in enumerate(cenas):
-        prox = {key(e) for e in cenas[i + 1]['c'].get('visual', [])} if i + 1 < len(cenas) else set()
-        els = []
+        prox_vis = cenas[i + 1]['c'].get('visual', []) if i + 1 < len(cenas) else []
+        prox = {key(e) for e in prox_vis}; prox_ids = {e['id'] for e in prox_vis if e.get('id')}
+        els = []; ids_aqui = {}
+        tsi = lambda n: k['ts'][min(n, len(k['ts']) - 1)] if isinstance(n, int) else float(n)
         for j, e in enumerate(k['c'].get('visual', [])):
             o = TIPOS[e['tipo']](e); em = e.get('em', 0); kk = key(e)
             o.novo = kk not in ant; o.sai = kk not in prox and i + 1 < len(cenas); o.fase = (hash(kk) % 100) / 100
-            o.t0 = 0 if not o.novo else (k['ts'][min(em, len(k['ts']) - 1)] if isinstance(em, int) else float(em))
+            o.antigo = None
+            if e.get('id'):
+                ids_aqui[e['id']] = o
+                if e['id'] in prox_ids: o.sai = False
+                if e['id'] in ant_id and o.novo:
+                    o.antigo = ant_id[e['id']]; o.novo = False
+                    if isinstance(o, Topo): o.novos_de = len(o.antigo.e.get('itens', [])); o.t_novo = tsi(em)
+            if isinstance(o, Topo) and o.antigo is None: o.novos_de = 0; o.t_novo = tsi(em)
+            if isinstance(o, Topo) and e.get('em_itens'): o.t_itens = [tsi(n) for n in e['em_itens']]
+            if isinstance(o, Calculadora) and 'resultado_em' in e: o.t_res_abs = tsi(e['resultado_em'])
+            if isinstance(o, Botao) and 'trava_em' in e: o.t_trava_abs = tsi(e['trava_em'])
+            o.t0 = 0 if not o.novo else tsi(em)
             if e['tipo'] == 'lista':
                 o.t_itens = [k['ts'][min(it.get('em', 0), len(k['ts']) - 1)] if o.novo else -9 for it in e['itens']]
             if e['tipo'] == 'barras' and o.novo and any('em' in it for it in e['itens']):
                 o.atr = [max(0.0, k['ts'][min(it['em'], len(k['ts']) - 1)] - o.t0) if 'em' in it else 0.1 * n
                          for n, it in enumerate(e['itens'])]
                 o.dur = max(o.dur, max(o.atr) + 0.8)
+            if isinstance(o, Calculadora): o.t_res = (getattr(o, 't_res_abs', None) or (o.t0 + k['dur'] * 0.5)) - o.t0
+            if isinstance(o, Botao) and hasattr(o, 't_trava_abs'): o.t_trava = o.t_trava_abs - o.t0
             els.append(o)
-        k['els'] = els; ant = {key(e) for e in k['c'].get('visual', [])}
-        k['blocos'] = blocos(k['ws'])
+        k['els'] = els; ant = {key(e) for e in k['c'].get('visual', [])}; ant_id = ids_aqui
+        k['blocos'] = blocos(k['ws'], maxw=LEG['palavras'], maxc=17 if LEG['palavras'] >= 3 else 14)
 
 
 _cache = {}
 def sprite(o, p):
-    if p >= 1 and id(o) in _cache: return _cache[id(o)]
+    vivo = getattr(o, 'vivo', False)
+    if p >= 1 and not vivo and id(o) in _cache: return _cache[id(o)]
     r = o.sprite(min(1.0, p))
-    if p >= 1: _cache[id(o)] = r
+    if p >= 1 and not vivo: _cache[id(o)] = r
     return r
 
 
-def put(fr, im, cx, cy, sc=1.0, alpha=1.0, rot=0.0):
+def put(fr, im, cx, cy, sc=1.0, alpha=1.0, rot=0.0, sx=1.0, sy=1.0):
+    """sx/sy: "squash & stretch" (achata ao cair, estica ao subir), multiplicam a escala em cada eixo."""
     if alpha <= 0.01 or sc <= 0.02: return
     if rot: im = im.rotate(rot, resample=Image.BICUBIC, expand=True)
-    if abs(sc - 1) > 0.004: im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))), Image.BILINEAR)
+    kx, ky = sc * sx, sc * sy
+    if abs(kx - 1) > 0.004 or abs(ky - 1) > 0.004:
+        im = im.resize((max(1, int(im.width * kx)), max(1, int(im.height * ky))), Image.BILINEAR)
     if alpha < 0.99:
         a = im.getchannel('A').point(lambda v: int(v * alpha)); im = im.copy(); im.putalpha(a)
     x, y = int(cx - im.width / 2), int(cy - im.height / 2)
@@ -588,7 +965,19 @@ def entrada(o, q):
     if isinstance(o, Selo): return 0, 0, 1 + 0.9 * (1 - e), min(1, q * 3)
     if isinstance(o, (Barras, Linhas, Medidor)): return 0, 120 * (1 - e), 0.92 + 0.08 * e, e
     if isinstance(o, Cards): return 0, 0, 1, 1
+    if isinstance(o, (Titulo, Topo, Setas, Particulas)): return 0, 0, 1, 1      # animam por dentro
+    if isinstance(o, Cartao): return -700 * (1 - b), 0, 1, 1
+    if isinstance(o, Calculadora): return 0, 700 * (1 - b), 1, 1
+    if isinstance(o, (Etiqueta, Botao, Contador)): return 0, 0, 0.2 + 0.8 * b, min(1, q * 3)
+    if isinstance(o, Destaque): return 0, 0, 1.15 - 0.15 * e, e
     return 0, 140 * (1 - b), 0.75 + 0.25 * b, e
+
+
+def squash(q):
+    """Achata e estica na entrada (desenho animado): devolve (sx, sy). q = 0..1 da entrada."""
+    if q >= 1 or q <= 0: return 1.0, 1.0
+    a = 0.16 * math.sin(math.pi * min(1.0, q * 1.6)) * (1 - q)
+    return 1 + a, 1 - a
 
 
 def visual(fundo_mov, k, t, T):
@@ -619,13 +1008,28 @@ def visual(fundo_mov, k, t, T):
                 put(fr, o.base, cx + (m % 2) * 14, cy + sdy, ssc * (0.85 + 0.15 * math.sin(math.pi * qq)), qs,
                     (-25 + 50 * qq + m * 9) if q < 1 else (m * 7 - 10))
             continue
+        o.T = T; o.tcena = t
+        if isinstance(o, Topo) and not o.novo: o.tl = t - getattr(o, 't_novo', 0)
+        else: o.tl = (t - o.t0) if o.novo else (t + 9.0 if o.antigo is None else t)
         q = (t - o.t0) / o.dur if o.novo else 9.0
         if q < 0: continue
         im, x, y = sprite(o, q)
         cx, cy = x + im.width / 2, y + im.height / 2
         qe = (t - o.t0) / ENT if o.novo else 9.0
         dx, dy, sc, al = entrada(o, min(1.0, qe)) if qe < 1 else (0, 0, 1, 1)
+        sx, sy = squash(qe) if (o.novo and not isinstance(o, (Lista, Topo, Titulo, Setas, Particulas, Destaque, Faixa))) else (1.0, 1.0)
+        # continuidade: mesmo "id" na cena anterior → desliza da posição/tamanho antigos (0,55 s)
+        if o.antigo is not None and getattr(o.antigo, 'ult', None):
+            m = ease(min(1.0, t / 0.55))
+            if m < 1:
+                ax, ay, aw = o.antigo.ult; k_ = (aw / max(1, im.width)) if aw else 1
+                dx += (ax - cx) * (1 - m); dy += (ay - cy) * (1 - m); sc *= k_ + (1 - k_) * m
         rot = 0
+        if isinstance(o, (Steady, Personagem)) and not o.e.get('pose', '').startswith('O'):
+            # sombra no chão: o personagem "pisa" no cenário
+            base_y = o.e.get('base', 1180) + sdy; sw = im.width * 0.62
+            sh = Image.new('RGBA', (int(sw), 44), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((0, 0, sw - 1, 43), fill=(0, 0, 0, 55))
+            put(fr, sh, cx + dx, base_y - 6, 1.0 - 0.04 * math.sin(2 * math.pi * (0.42 * T + o.fase)), al * qs)
         if isinstance(o, (Steady, Personagem)):
             an = o.e.get('anim', 'respira'); ta = t - o.t0 - ENT if o.novo else t
             rot = 2.5 * math.sin(2 * math.pi * (0.55 * T + o.fase)); bob *= 1.4
@@ -636,20 +1040,49 @@ def visual(fundo_mov, k, t, T):
         if isinstance(o, Selo) and qe >= 1:
             sc *= 1 + 0.035 * math.sin(2 * math.pi * (0.9 * T + o.fase))
         if isinstance(o, (Barras, Linhas, Medidor)): bob *= 0.4
-        put(fr, im, cx + dx, cy + dy + bob + sdy, sc * ssc, al * qs, rot)
+        if isinstance(o, (Topo, Setas, Particulas, Destaque, Cartao, Etiqueta)): bob *= 0.25
+        if isinstance(o, (Steady, Personagem)) and qe >= 1:      # respiração com squash leve (não só balanço)
+            br = 0.012 * math.sin(2 * math.pi * (0.55 * T + o.fase)); sx *= 1 - br; sy *= 1 + br
+        if isinstance(o, (Steady, Personagem)): dy += im.height * sc * (1 - sy) / 2     # pés no chão ao achatar
+        o.ult = (cx + dx, cy + dy + bob + sdy, im.width * sc * ssc)
+        put(fr, im, cx + dx, cy + dy + bob + sdy, sc * ssc, al * qs, rot, sx, sy)
     return fr
 
 
+def cam_cena(c):
+    cm = c.get('camera') or {}
+    return (cm.get('zoom', 1.0), cm.get('x', W / 2), cm.get('y', 760))
+
+
 def camera(fr, k, t, T):
-    """Câmera sempre andando (zoom e deriva lentos) + 'soco' de zoom no começo de cada cena."""
+    """Câmera sempre andando (zoom e deriva lentos) + 'soco' de zoom no começo de cada cena.
+    Desde 20/12/2026: "camera" da cena {zoom, x, y} = a câmera chega perto daquele ponto, vindo suavemente de onde
+    a cena anterior estava (como as referências que "entram" no telhado); "corte": "zoom" (atravessa com zoom
+    rápido) | "lateral" (chicote para o lado, com borrão) | "suave" (sem soco); tremor curto em todo impacto."""
     import cv2, numpy as np
-    s = 1.035 + 0.025 * math.sin(2 * math.pi * T / 9.0)
-    s += 0.045 * (1 - ease(min(1.0, t / 0.45)))
+    c = k['c']; z1, x1, y1 = cam_cena(c); z0, x0, y0 = k.get('cam_prev', (z1, x1, y1))
+    m = ease(min(1.0, t / c.get('camera', {}).get('tempo', 0.9))) if (z0, x0, y0) != (z1, x1, y1) else 1.0
+    z = z0 + (z1 - z0) * m; px = x0 + (x1 - x0) * m; py = y0 + (y1 - y0) * m
+    corte = c.get('corte', 'soco')
+    s = z * (1.035 + 0.025 * math.sin(2 * math.pi * T / 9.0))
+    if corte == 'soco': s += 0.045 * (1 - ease(min(1.0, t / 0.45)))
+    if corte == 'zoom': s *= 1 + 0.6 * (1 - ease(min(1.0, t / 0.35)))
     ox, oy = 14 * math.sin(2 * math.pi * T / 13.0), 10 * math.sin(2 * math.pi * T / 11.0)
-    cx, cy = W / 2, 760
-    M = np.float32([[s, 0, (1 - s) * cx + ox], [0, s, (1 - s) * cy + oy]])
+    if corte == 'lateral': ox += W * 0.55 * (1 - ease(min(1.0, t / 0.3)))
+    for ti in k.get('tremores', []):
+        u = t - ti
+        if 0 <= u < 0.35: a_ = 18 * (1 - u / 0.35); ox += a_ * math.sin(2 * math.pi * 23 * u); oy += a_ * math.cos(2 * math.pi * 19 * u)
+    # zoom em torno do ponto de interesse, que vai para o centro da tela conforme o zoom cresce
+    tx = (W / 2 - px) * (1 - 1 / max(z, 1e-3)) if z > 1 else 0; ty = (760 - py) * (1 - 1 / max(z, 1e-3)) if z > 1 else 0
+    cx, cy = px, py
+    M = np.float32([[s, 0, (1 - s) * cx + ox + tx * s], [0, s, (1 - s) * cy + oy + ty * s]])
     a = np.asarray(fr.convert('RGB'))
-    return Image.fromarray(cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT))
+    out = cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    if corte == 'lateral' and t < 0.3:
+        kb = int(3 + 60 * (1 - t / 0.3)); out = cv2.blur(out, (kb, 1))
+    if corte == 'zoom' and t < 0.25:
+        out = cv2.addWeighted(out, 0.7, cv2.GaussianBlur(out, (0, 0), 6), 0.3, 0)
+    return Image.fromarray(out)
 
 
 def fundo_movel(bg):
@@ -667,21 +1100,54 @@ def fundo_movel(bg):
     return f
 
 
+def legenda_karaoke(bl, atual):
+    """Trecho inteiro na tela com a palavra falada agora em amarelo e levemente maior (como a fazenda de patos)."""
+    toks = [(w.upper().rstrip(':;'), h) for _, (w, h) in bl]
+    size = 96; f = A(size)
+    while size > 56 and tw(' '.join(t for t, _ in toks), f) > 980: size -= 4; f = A(size)
+    sp = tw(' ', f); tot = sum(tw(t, f) for t, _ in toks) + sp * (len(toks) - 1)
+    im = Image.new('RGBA', (int(tot + 60), int(size * 2.0)), (0, 0, 0, 0)); d = ImageDraw.Draw(im); x = 30
+    for j, (t, h) in enumerate(toks):
+        on = j == atual
+        ff = A(int(size * 1.08)) if on else f
+        d.text((x + tw(t, f) / 2, size * 1.0), t, font=ff, fill=(GOLD_L if (on or h) else WHITE) + (255,), anchor='mm',
+               stroke_width=9, stroke_fill=NAVY + (255,))
+        x += tw(t, f) + sp
+    return im
+
+
 def legenda(fr, k, t):
     ativo = None
     for b in k['blocos']:
         if k['ts'][b[0][0]] <= t: ativo = b
     if ativo:
+        cap_y = k['c'].get('legenda_y', LEG.get('y', CAP_Y))
+        if LEG['estilo'] == 'karaoke':
+            atual = max([j for j, (i, _) in enumerate(ativo) if k['ts'][i] <= t] or [0])
+            im = legenda_karaoke(ativo, atual); q = (t - k['ts'][ativo[0][0]]) / 0.12
+            put(fr, im, W / 2, cap_y, 1.08 - 0.08 * ease(q) if q < 1 else 1.0)
+            return fr
         im = legenda_img(ativo); q = (t - k['ts'][ativo[0][0]]) / 0.14
         sc = 1.14 - 0.14 * ease(q) if q < 1 else 1.0
-        put(fr, im, W / 2, CAP_Y + (18 * (1 - ease(q)) if q < 1 else 0), sc)
+        put(fr, im, W / 2, cap_y + (18 * (1 - ease(q)) if q < 1 else 0), sc)
     return fr
+
+
+_fms = {}
+def fundo_cena(bg, k, fm):
+    """Papel creme (padrão) ou cenário ilustrado da cena ("cenario": sala | noite | rua | escritorio)."""
+    nome = k['c'].get('cenario')
+    if not nome: return fm
+    if nome not in _fms:
+        base = cenario_img(nome).convert('RGBA'); _fms[nome] = lambda T, b=base: b.copy()
+    return _fms[nome]
 
 
 def quadro(bg, k, t, legenda_on=True, T=None, fm=None):
     T = t if T is None else T
-    fm = fm or fundo_movel(bg)
-    fr = camera(visual(fm, k, t, T), k, t, T).convert('RGBA')
+    fm = fundo_cena(bg, k, fm or fundo_movel(bg))
+    fr = camera(visual(fm, k, t, T), k, t, T)
+    fr = luz(fr, k['c'].get('luz'), T).convert('RGBA')
     if legenda_on: legenda(fr, k, t)
     return fr.convert('RGB')
 
@@ -704,7 +1170,16 @@ def capa(bg, k, rot, path):
 
 def render(rot_path, out, check=False):
     rot = json.load(open(rot_path, encoding='utf-8')); pasta = os.path.dirname(os.path.abspath(rot_path))
+    lg = rot.get('legenda') or {}
+    LEG.update({'palavras': lg.get('palavras', 3), 'estilo': lg.get('estilo', 'blocos'), 'y': lg.get('y', CAP_Y)})
     cenas, voz = preparar(rot, pasta); montar(cenas); bg = fundo()
+    prev = None
+    for k in cenas:
+        if prev is not None: k['cam_prev'] = prev
+        prev = cam_cena(k['c'])
+        k['tremores'] = [o.t0 + 0.08 for o in k['els'] if o.novo and (o.e.get('impacto') or
+                         (o.e.get('tipo') == 'selo' and (o.e.get('cor', 'vermelho') == 'vermelho')))]
+        k['tremores'] += [o.t0 + o.t_trava for o in k['els'] if isinstance(o, Botao) and hasattr(o, 't_trava')]
     capa(bg, cenas[0], rot, os.path.join(pasta, 'capa-video.jpg'))
     total = sum(k['dur'] for k in cenas)
     print(f'{len(cenas)} cenas, {total:.1f} s, narração: {"sim" if voz else "NÃO (sem ELEVENLABS_API_KEY)"}')
@@ -761,6 +1236,16 @@ def eventos_sfx(cenas):
             elif tp == 'numero': ev += [(t0, 'tick'), (t0 + getattr(o, 'dur', 1.2), 'coin')]
             elif tp == 'barras': ev.append((t0 + 0.3, 'tick'))
             elif tp == 'personagem' and o.e.get('anim') in ('treme', 'pula'): ev.append((t0 + ENT, 'pop'))
+            elif tp in ('etiqueta', 'titulo'): ev.append((t0 + 0.05, 'pop'))
+            elif tp == 'cartao': ev.append((t0, 'whoosh'))
+            elif tp == 'calculadora': ev += [(t0, 'swipe'), (t0 + getattr(o, 't_res', 1.0), 'coin')]
+            elif tp == 'contador': ev += [(t0, 'tick'), (t0 + getattr(o, 'dur', 1.4), 'coin')]
+            elif tp == 'botao':
+                ev.append((t0 + 0.05, 'pop'))
+                if hasattr(o, 't_trava'): ev.append((t0 + o.t_trava, 'hit'))
+        for o in k.get('els', []):     # item novo na lista fixa do topo (mesmo id)
+            if isinstance(o, Topo) and len(o.e.get('itens', [])) > getattr(o, 'novos_de', 0):
+                ev += [(T + ti, 'tick') for ti in (getattr(o, 't_itens', None) or [getattr(o, 't_novo', 0)])]
         T += int(round(k['dur'] * FPS)) / FPS
     return ev
 
