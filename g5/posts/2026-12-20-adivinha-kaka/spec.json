@@ -1,0 +1,73 @@
+{
+ "formato": "curiosidade",
+ "pilar": "ADIVINHA QUEM É",
+ "tag": "Adivinha quem é",
+ "vtag": "Adivinha quem é",
+ "vfoot": "Adivinha quem é",
+ "kicker": "Adivinha quem é",
+ "hook": "Quase não<br>voltou a andar.",
+ "hook_size": 180,
+ "lead": "Aos 18 anos, quebrou uma vértebra do pescoço numa piscina. Depois, virou o melhor do mundo. Três pistas, resposta no último slide.",
+ "date": "20.12.2026",
+ "source": "UEFA / Gazeta SP / Sky Sport",
+ "slides": [
+  {
+   "tag": "1 de 4 · Pista 1",
+   "big": "20",
+   "title": "anos ao ganhar a Copa",
+   "text": "Foi campeão do mundo em 2002 jogando uma partida só, contra a Costa Rica, saindo do banco."
+  },
+  {
+   "tag": "2 de 4 · Pista 2",
+   "big": "10",
+   "title": "gols numa Champions",
+   "text": "Artilheiro da Champions de 2006/07 e campeão do torneio, na final de Atenas."
+  },
+  {
+   "tag": "3 de 4 · Pista 3",
+   "big": "2007",
+   "title": "Bola de Ouro",
+   "text": "Último brasileiro a ganhar o prêmio. Desde então, nenhum outro levou."
+  },
+  {
+   "tag": "4 de 4 · Resposta",
+   "big": "Kaká",
+   "title": "O último brasileiro com a Bola de Ouro",
+   "text": "Da vértebra quebrada aos 18 anos à Bola de Ouro com a camisa do Milan."
+  }
+ ],
+ "cta": "Acertou antes da última pista?",
+ "beats": [
+  {
+   "big": "QUASE NÃO<br>VOLTOU<br>A ANDAR.",
+   "small": "Adivinha quem é",
+   "dur": 1.9,
+   "size": 180
+  },
+  {
+   "big": "CAMPEÃO<br>COM 20 ANOS",
+   "small": "Copa de 2002, um jogo só",
+   "dur": 1.9,
+   "size": 200
+  },
+  {
+   "big": "10 GOLS",
+   "small": "Artilheiro da Champions 2006/07",
+   "dur": 1.9,
+   "size": 300
+  },
+  {
+   "big": "BOLA<br>DE OURO",
+   "small": "O último brasileiro. Já sabe?",
+   "dur": 1.9,
+   "size": 240
+  },
+  {
+   "big": "KAKÁ!",
+   "small": "Acertou antes da última pista?",
+   "dur": 1.9,
+   "size": 340
+  }
+ ],
+ "theme": "laranja"
+}
