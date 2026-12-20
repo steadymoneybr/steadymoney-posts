@@ -1,12 +1,12 @@
 # ELENCO da Steady Money — bíblia visual
 
-**Status (19/12/2026): AGUARDANDO O VINI ESCOLHER UMA OPÇÃO.** Até lá, os episódios usam só o Steady (`assets/steady/`) e representam o antagonista pela "voz da tentação" (`celular`, `balao` vermelho). Depois da escolha, este arquivo vira a bíblia: nada de mudar rosto, roupa, proporção, paleta ou cenário-base sem avisar o Vini.
+**Status (19/12/2026): OPÇÃO A APROVADA pelo Vini ("Steady e o Atalho"), aguardando as imagens do Atalho e da Lupa** (o Vini gera no Gemini com os prompts do fim deste arquivo e sobe em `assets/elenco/atalho/` e `assets/elenco/lupa/`). Enquanto as imagens não existirem nessas pastas, os episódios usam só o Steady (`assets/steady/`) e representam o antagonista pela "voz da tentação" (`celular`, `balao` vermelho). Assim que existirem, use o Atalho como antagonista recorrente e a Lupa no momento da pegadinha. Depois da escolha, este arquivo vira a bíblia: nada de mudar rosto, roupa, proporção, paleta ou cenário-base sem avisar o Vini.
 
 Critérios: reconhecível em miniatura; fácil de manter consistente no Gemini (fundo verde chroma #00FF00, 1024x1024, mesma pose-base); expressa medo, ganância, dúvida e alívio; sério sem virar desenho infantil; diferente de notas personificadas, Henrique/Ricaço, Guará/Urubu e avó anti-golpe; aguenta série longa. Tudo na paleta da marca (creme #FBF9F4, azul-marinho #1B2A41, dourado #9C7A3C) com um acento por antagonista.
 
 ---
 
-## Opção A — "Steady e o Atalho" (recomendada: aproveita as 37 poses aprovadas do Steady)
+## Opção A — "Steady e o Atalho" (APROVADA em 19/12/2026)
 
 - **Protagonista / investidor comum: Steady.** O bonequinho de palito que já existe. Quase cai na pegadinha, desconfia, faz a conta. É o espectador na tela.
 - **Antagonista recorrente: Atalho.** Vendedor de terno mostarda/dourado-escuro (#B8892E) largo demais, gravata vermelha (#B5473A), sorriso enorme com um dente dourado, maleta que se abre mostrando "%" brilhando. Sempre oferece um atalho: taxa alta, isenção "imperdível", robô que paga 1% ao dia, "resgata e transfere pra conta segura". Fala com lógica sedutora, nunca grita.

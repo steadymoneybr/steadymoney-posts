@@ -1,6 +1,6 @@
 # EPISÓDIO ANIMADO — skill de criação de vídeo da Steady Money (desde 19/12/2026)
 
-**Decidido pelo Vini em 19/12/2026.** Todo vídeo do dia (Reel + TikTok) passa a ser um **episódio curto com história**: um personagem com dinheiro em jogo, uma decisão que parece óbvia, a pegadinha revelada, a conta mostrada com o dinheiro mudando de lugar na tela e uma regra prática no fim. Mantém a assinatura da página (pergunta com número → conta → pegadinha → resumo → comentário) e o gerador de sempre (`tools/explicativo.py`); o que muda é a forma de contar.
+**Decidido pelo Vini em 19/12/2026.** O **episódio** é um dos formatos de vídeo da página (os outros são explicativo e lista; o formato de cada dia vem do `PLANO.md` e as regras do mix estão no `FORMATOS.md` — a página não pode virar um formato só). Episódio = **vídeo curto com história**: um personagem com dinheiro em jogo, uma decisão que parece óbvia, a pegadinha revelada, a conta mostrada com o dinheiro mudando de lugar na tela e uma regra prática no fim. Mantém a assinatura da página (pergunta com número → conta → pegadinha → resumo → comentário) e o gerador de sempre (`tools/explicativo.py`); o que muda é a forma de contar.
 
 Este arquivo **manda na narrativa** (estrutura, gancho, personagens, pegadinha, final). O `EXPLICATIVO.md` continua mandando na **parte técnica** (campos do `roteiro.json`, tipos de elemento, sincronia, legenda do post). Se os dois discordarem sobre estrutura ou duração, vale este arquivo.
 
@@ -55,7 +55,7 @@ Regras: 1ª fala com até ~16 palavras, número dito nas primeiras 6 palavras se
 
 ## 5. Elenco (bíblia visual)
 
-O elenco oficial está em `ELENCO.md`. Enquanto o Vini não aprovar uma das opções, use **só o Steady** (`assets/steady/`, 37 poses + objetos) como protagonista/investidor comum, e represente o antagonista pela "voz da tentação": `celular` (anúncio, ligação, notificação, mensagem) e `balao` vermelho. Depois da aprovação, as poses novas entram em `assets/elenco/<quem>/` e passam a ser usadas com `{"tipo": "personagem", "quem": "<quem>", "pose": "..."}`.
+O elenco oficial está em `ELENCO.md` (opção A aprovada em 19/12/2026: Steady + Atalho + Lupa). Enquanto as imagens do Atalho e da Lupa não estiverem em `assets/elenco/`, use **só o Steady** (`assets/steady/`, 37 poses + objetos) como protagonista/investidor comum, e represente o antagonista pela "voz da tentação": `celular` (anúncio, ligação, notificação, mensagem) e `balao` vermelho. Depois da aprovação, as poses novas entram em `assets/elenco/<quem>/` e passam a ser usadas com `{"tipo": "personagem", "quem": "<quem>", "pose": "..."}`.
 - Nunca mude roupa, rosto, proporção, paleta ou cenário-base do elenco aprovado.
 - Personagem nunca cobre número, faixa ou legenda; dois personagens na mesma cena: um em x≈250–300, outro em x≈780–820 (use `virar` para olharem um pro outro).
 - Poses e objetos do Steady: `assets/steady/README-roteiro.md`. Objetos (O01–O27) também entram como `personagem` com `quem: "steady"` (ex.: O26 nota pegando fogo, O17 cadeado, O20 ampulheta, O24 calculadora).

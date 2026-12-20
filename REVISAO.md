@@ -37,15 +37,15 @@ Abra e leia TUDO: cada slide e cada quadro do vídeo com a ferramenta de leitura
 Abra o `roteiro.json`, a `capa-video.jpg`, todos os `video-check*.jpg` e alguns quadros do meio do vídeo (`ffmpeg -ss <s> -i video.mp4 -frames:v 1 ...`). Confira:
 - **Gancho:** a 1ª cena é uma pergunta com dois números concretos e não entrega a resposta. A capa (`capa-video.jpg` e 1º quadro do vídeo) se entende sem som: faixa + cartões com os números + etiqueta da categoria.
 - **Teste do leigo:** lendo só as `fala` em ordem, alguém que nunca ouviu falar do assunto entende o que é cada lado, a diferença que importa, a conta e a regra final? Tem cena solta ou número sem dizer de onde vem? → AJUSTAR (alta).
-- **Estrutura:** a do EPISODIO.md (seção 3, desde 19/12/2026): conflito com número → situação → decisão óbvia → pegadinha → conta visual → regra prática → pergunta de experiência (voltando à tela do gancho) → marca. Falta a conta em reais ou a pegadinha → AJUSTAR (alta).
+- **Estrutura do formato do dia** (o criador informa: episodio, explicativo ou lista; ver FORMATOS.md): episodio = seção 3 do EPISODIO.md; explicativo = estrutura do EXPLICATIVO.md; lista = seção 2 do FORMATOS.md. Em todos: conflito com número nos 3 primeiros segundos, uma pegadinha, regra salvável e pergunta de experiência. Falta a conta em reais (episodio/explicativo) ou a pegadinha → AJUSTAR (alta).
 - **Contas:** refaça TODAS as contas do vídeo e da legenda em python, com as premissas ditas (taxa, prazo, IR). Diferença de mais de R$ 1 → AJUSTAR (alta). Premissa não dita → AJUSTAR.
 - **Sincronia:** cada elemento entra junto com a palavra que fala dele (campo `em`). A legenda na tela mostra 2 a 4 palavras por vez, sem palavra cortada, com 1 ou 2 palavras-chave em dourado.
 - **Visual:** nada sobreposto ou cortado; nada importante entre y≈1220 e 1400 (onde fica a legenda) nem abaixo de 1500 (interface do TikTok); toda cena tem faixa; números dos cartões e barras legíveis.
 - **Movimento:** abra 4 quadros seguidos de uma mesma cena (ex.: -ss 10, 10.5, 11, 11.5): eles têm que ser diferentes (câmera, elementos entrando). Cena que fica só com a faixa, ou mais de ~4 s sem nada novo entrando → AJUSTAR (média).
-- **Duração:** 50 a 75 s (`ffprobe`), com áudio (regra do EPISODIO.md, 19/12/2026). Fala com mais de ~18 palavras numa cena → AJUSTAR (média).
+- **Duração:** episodio 50–75 s, explicativo 40–60 s, lista 30–50 s (`ffprobe`), com áudio. Fala com mais de ~18 palavras numa cena → AJUSTAR (média).
 
-### 4c. Episódio animado (EPISODIO.md, desde 19/12/2026) — retenção e história
-Leia a `ficha` do `roteiro.json` e confira cada item contra o vídeo. Depois:
+### 4c. Retenção e história (EPISODIO.md, desde 19/12/2026)
+Vale inteiro para o formato **episodio**; para **explicativo** e **lista**, valem os itens de 0–3 s, uma pegadinha, abstrato virou imagem, frase compartilhável e regra salvável, pergunta de experiência, público, marca real, golpe e comentário fixado. Leia a `ficha` do `roteiro.json` e confira cada item contra o vídeo. Depois:
 - **0–3 s:** a 1ª fala tem perigo, perda, contradição ou promessa absurda **com o número**, e não começa com definição, contexto, "você sabia" ou nome de produto. O número e o personagem estão no 1º quadro (nada da cena 1 entra com `em` atrasado). Abra o quadro em 0,5 s e em 2,5 s: se a tela não mostra o conflito sozinha, sem som → AJUSTAR (alta).
 - **Uma pegadinha só**, revelada com clareza entre ~25 e 40 s. Duas pegadinhas ou nenhuma → AJUSTAR (alta).
 - **História:** alguém perde, quase perde ou deixa de ganhar algo em reais; a "voz da tentação" (antagonista, anúncio, ligação) vende uma lógica sedutora; o final responde à pergunta do gancho. Faltou → AJUSTAR (média).

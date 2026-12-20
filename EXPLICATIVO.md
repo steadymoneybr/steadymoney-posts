@@ -1,6 +1,6 @@
-# Vídeo EXPLICATIVO ANIMADO (formato principal desde 13/12/2026)
+# Vídeo EXPLICATIVO ANIMADO (um dos formatos de vídeo desde 19/12/2026)
 
-> **Desde 19/12/2026 a narrativa segue o `EPISODIO.md`** (episódio curto com história, personagem, pegadinha e conta visual, 50 a 75 s). Este arquivo continua valendo para a parte técnica: campos do `roteiro.json`, tipos de elemento, movimento, sincronia e legenda do post. Os elementos novos de história (`personagem`, `balao`, `celular`, `dinheiro`) estão documentados na seção 6 do `EPISODIO.md`. Onde este arquivo falar em estrutura ou duração diferente, vale o `EPISODIO.md`.
+> **Desde 19/12/2026 o formato do vídeo de cada dia vem do `PLANO.md` / `FORMATOS.md`** (episodio, explicativo ou lista). Para o formato **explicativo**, vale a estrutura deste arquivo (40 a 60 s). Para **episodio**, a narrativa é a do `EPISODIO.md` (50 a 75 s); para **lista**, a seção 2 do `FORMATOS.md` (30 a 50 s). Em todos, este arquivo continua valendo para a parte técnica (campos do `roteiro.json`, elementos, movimento, sincronia) e para a legenda. Os elementos de história (`personagem`, `balao`, `celular`, `dinheiro`) estão na seção 6 do `EPISODIO.md` e podem ser usados em qualquer formato. Aprendizados que valem para todos (FORMATOS.md seção 1): conflito com número nos 3 primeiros segundos, uma pegadinha, regra salvável, pergunta de experiência, `ficha` e `comentario.txt`.
 
 **Decidido pelo Vini em 13/12/2026.** Referência: o Reel "Pré-fixado 15% ou IPCA+ 7,7%: qual rende mais até 2032?" do @ciclosdabolsa, que passou de 270 mil views (os outros vídeos do mesmo perfil ficam entre 2 e 22 mil). O que fez ele explodir, e que todo vídeo nosso tem que repetir:
 
@@ -70,7 +70,7 @@ Cada cena tem `fala` (o que o narrador diz; vira a legenda na tela) e `visual` (
 - **Continuidade:** um elemento repetido igualzinho na cena seguinte fica parado (não anima de novo). Use isso para "construir" a tela: mantenha a faixa e os cartões e acrescente um selo, troque só o que mudou.
 - Ao mudar de assunto, troque a tela inteira (faixa nova + visual novo).
 
-## Estrutura do vídeo (histórico; desde 19/12/2026 vale a seção 3 do EPISODIO.md)
+## Estrutura do vídeo — formato explicativo (40 a 60 s, 9 a 13 cenas)
 
 1. **Gancho (cena 1):** a pergunta com os dois números, em laço aberto (sem resposta). Faixa + `cards` com `meio: "?"`. Essa cena vira a capa.
 2. **Virada (cena 2):** "Parece óbvio... mas tem uma pegadinha" / "Depende de uma coisa". Mesma tela + `selo`.
