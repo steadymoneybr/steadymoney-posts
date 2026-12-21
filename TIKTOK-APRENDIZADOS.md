@@ -115,13 +115,30 @@ Atualizado pela análise semanal (toda segunda). Uma linha por aprendizado, com 
 - 2026-12-14: golpe em slides perdeu 3 de 3 (Pix 119, valores a receber 109, boleto 94). Slides explicativos de 74–75 s fizeram média 166 (contra 130 dos slides de ~30 s): a duração maior não derrubou o alcance, mas 2 dos 3 foram os piores da semana; sem retenção não dá para separar tema de duração.
 - 2026-12-14: 1º explicativo animado (CET x taxa, confronto, 48 s) fez 150 views e 7,3% de curtidas em 1 dia, acima de Ganhar mais (124) e abaixo de Poupança (192) com a mesma idade. Cedo para julgar. Comentários e compartilhamentos: 0 e 0 em 7 vídeos; Metricool segue sem retenção.
 
+## Semana 14 a 20/12/2026 (Metricool em 21/12; todos EXPLICATIVO animado; o post de 20/12 deu erro no Metricool e não saiu, reagendado para 22/12; o episódio de 21/12 entra na próxima)
+| Post | Instagram | Categoria | Duração | TikTok views | Curt. | Reel/carrossel views | Pulo 3 s | Tempo médio | Salv. | Compart. |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mesmo lucro de R$ 2 mil: ação ou FII paga R$ 400? (16/12) | carrossel | confronto | 54 s | 321 | 30 | 178 (+1 seguidor) | — | — | 0 | 1 |
+| Vacância: FII de R$ 90 cai só pra R$ 72? (19/12, 2 dias) | Reel | conceito | 54 s | 209 | 16 | 66 | 61,4% | 7,2 s | 0 | 0 |
+| Saldo de R$ 15 mil, R$ 1.800 pra sacar (golpe, 18/12) | carrossel | golpe | 55 s | 178 | 13 | 183 | — | — | 0 | 1 |
+| Restituição de R$ 2.400: ganhou ou perdeu R$ 232? (15/12) | Reel | mito | 50 s | 134 | 8 | 12 | 100% | 2,1 s | 0 | 0 |
+| Previdência: imposto de R$ 350 ou R$ 100? (17/12) | Reel | mito | 56 s | 132 | 7 | 24 | 57,1% | 5,6 s | 0 | 0 |
+| R$ 1.000 no cheque especial: R$ 1.960 ou R$ 2.518? (14/12) | carrossel | conceito | 52 s | 96 | 15 | 176 | — | — | 0 | 1 |
+
+- 2026-12-21: TikTok com 1.070 views em 6 vídeos (média 178, mediana 156), +19% contra os 150 da semana anterior medidos com a mesma idade: 1ª alta depois de 4 quedas. Os 7 explicativos de 13 a 19/12 fizeram média de 180, abaixo da meta de 250. Seguidores TikTok 116 → 125 (+9, contra +12); Instagram 36 → 37 (+1).
+- 2026-12-21: o explicativo animado melhorou o começo do Reel: pulo de 57,1% e 61,4% com 5,6 e 7,2 s de tempo médio (Previdência e Vacância), contra mediana de 86,4% nos Reels de 30/11 a 13/12 e base de 85,8%. Amostra pequena (24 e 66 views) e a Restituição teve 100% de pulo, mas 2 de 3 já bateram a meta (pulo < 75%, tempo > 5 s).
+- 2026-12-21: os 3 Reels da semana tiveram 0 compartilhamento e 12–66 views; os 3 carrosséis tiveram 1 compartilhamento (o repost do Vini, MUSE.md) e 176–183 views; os Reels de 30/11 a 11/12, todos com 1 compartilhamento, fizeram 139–275. Sem o repost, o Reel praticamente não sai da base: o alcance orgânico real do Instagram está em ~35 views por Reel. Para comparar Reel x carrossel, o repost tem que ser igual nos dois.
+- 2026-12-21: confronto de imposto em reais com dois produtos conhecidos venceu: Ação x FII 321 views e 9,3% de curtidas no TikTok, e o único seguidor vindo de post no Instagram. O MUSE (19/12) apontou "comparação de imposto em reais" como forte: TikTok e Instagram concordam, padrão confiável.
+- 2026-12-21: benefício abstrato falhou nas duas redes (Restituição: 134 no TikTok, 12 views e 100% de pulo no Reel), igual ao que o MUSE apontou. E o cheque especial (96, o pior) confirma a pausa em cartão/dívida: 3 falhas seguidas (88, 93, 96).
+
 ## Testes em andamento
-- EM TESTE desde 13/12/2026: vídeo EXPLICATIVO animado (40–60 s) como formato único. Medir em 21/12 com 7 vídeos: meta média 250+ (semana de 07–13/12: 150; Steady narrado fazia 215–362). Pedir ao Vini retenção do TikTok Studio do CET (48 s) para calibrar a duração.
-- A partir de 15/12/2026: cena 1 do explicativo de preferência com MITO + perda em reais (crença que custa dinheiro: "R$ X virou R$ Y. Quanto falta?"). Confronto só quando a resposta contraria a intuição; confronto "técnico" (juro real, CET, aluguel) ficou em 96–161.
-- A partir de 15/12/2026: pausa em temas de cartão/fatura/rotativo (2 falhas: 88 e 93). O cheque especial de 14/12 é do mesmo grupo: se ficar abaixo de 150, confirma.
-- VALIDADO em 23/11/2026: narração (Lucas). Continua no explicativo.
-- REPROVADO em 30/11/2026: pedido de comentário no meio do vídeo. 1 pedido só, no fim. Comentários seguem 0 (0 em 7 vídeos em 07–13/12); falta o número do TikTok Studio para descartar falha do Metricool.
-- MANTIDO: no máximo 1 golpe por semana, só golpe pouco conhecido com número. Golpe em slides perdeu 3 de 3; no explicativo, ainda não testado.
-- MANTIDO: fim dos reposts puros. Repost refeito (agora como explicativo) ainda não testado; candidatos: Regra dos 4% (635), Consórcio (474), Poupança (392), Ganhar mais (353).
-- ENCERRADO em 14/12/2026: `l1` do gancho dos slides em até 2 linhas. Inconclusivo (Ação 310 x boleto 94 e mínimo 93, todos curtos): o tema pesou mais que o tamanho. Os slides saíram do TikTok em 13/12.
-- ENCERRADO em 14/12/2026: "mito no dia do Steady" e "Steady todo dia" (proposta de 07/12). Substituídos pelo explicativo animado (decisão do Vini em 13/12).
+- EM TESTE desde 21/12/2026: formato **episodio** (Reel + TikTok). Episódios em 21, 23, 25 e 28/12. Meta: pulo < 61% (o melhor do explicativo) com tempo médio > 6 s no Reel e 250+ views no TikTok. Medir em 28/12 e decidir em 04/01/2027.
+- EM TESTE desde 24/12/2026: formato **lista** (24 e 26/12, TikTok; carrossel no Instagram). Meta: 200+ views no TikTok (acima da média de 178 do explicativo).
+- NOVO em 21/12/2026: repost igual. O alcance do Instagram depende do repost do Vini (Reels sem repost: 12–66 views; com repost: 139–275). Pedido ao Vini: repostar Reel e carrossel do mesmo jeito (ou nenhum dos dois) para a comparação Reel x carrossel valer.
+- ENCERRADO em 21/12/2026: explicativo animado como formato único. Média 180 em 7 vídeos (meta 250), +19% sobre a semana anterior; melhorou a taxa de pulo do Reel. Segue no mix (2 por semana), agora com episodio e lista (FORMATOS.md).
+- CONFIRMADO em 21/12/2026: pausa em cartão/fatura/dívida (rotativo 88, mínimo 93, cheque especial 96). Só volta se competir com uma decisão de investimento.
+- MANTIDO: cena 1 com perda ou imposto em reais. Ação x FII (321) confirma; mito de benefício abstrato (Restituição 134) e mito técnico (Previdência 132) ficaram abaixo da média.
+- MANTIDO: no máximo 1 golpe por semana, só golpe pouco conhecido com número. No explicativo, o golpe do saldo de R$ 15 mil fez 178 (na média) e foi o carrossel mais visto (183).
+- VALIDADO em 23/11/2026: narração (Lucas). Continua.
+- REPROVADO em 30/11/2026: pedido de comentário no meio do vídeo. Comentários seguem 0 (0 em 6 vídeos em 14–20/12, nas duas redes). Metricool continua sem retenção do TikTok: pedir ao Vini o TikTok Studio.
+- MANTIDO: fim dos reposts puros. Repost refeito como explicativo ainda não testado; candidatos: Regra dos 4% (635), Consórcio (477), Ganhar mais (357), Poupança (392).
