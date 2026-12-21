@@ -1,0 +1,91 @@
+{
+ "formato": "curiosidade",
+ "pilar": "RANKING",
+ "tag": "Ranking",
+ "vtag": "Ranking",
+ "vfoot": "Top 5 da Seleção",
+ "kicker": "Top 5 da Seleção",
+ "hook": "Pelé<br>não é<br>o 1º.",
+ "hook_size": 220,
+ "lead": "Os maiores artilheiros da história da Seleção Brasileira, do 5º ao 1º, pela contagem oficial da FIFA.",
+ "date": "21.12.2026",
+ "source": "Lance / Placar / FutDados / RSSSF",
+ "slides": [
+  {
+   "tag": "1 de 4 · 5º e 4º lugares",
+   "duelo": {
+    "a": "48",
+    "b": "55",
+    "na": "5º Zico",
+    "nb": "4º Romário"
+   },
+   "duelo_size": 270,
+   "title": "gols pela Seleção",
+   "text": "Só jogos oficiais, pela contagem da FIFA. O Baixinho passou o Galinho por 7 gols."
+  },
+  {
+   "tag": "2 de 4 · 3º lugar",
+   "big": "62",
+   "title": "gols de Ronaldo",
+   "text": "O Fenômeno fez 15 deles em Copas do Mundo, incluindo os 8 do penta em 2002."
+  },
+  {
+   "tag": "3 de 4 · 2º lugar",
+   "big": "77",
+   "title": "gols de Pelé",
+   "text": "Foi o recorde da Seleção por mais de 50 anos, até 2023. Na conta da CBF, que soma amistosos contra clubes, são 95."
+  },
+  {
+   "tag": "4 de 4 · 1º lugar",
+   "big": "80",
+   "title": "gols de Neymar",
+   "text": "O último saiu de pênalti na Copa de 2026, na eliminação para a Noruega. Depois, ele deu adeus à Seleção."
+  }
+ ],
+ "cta": "Pelé ou Neymar?",
+ "beats": [
+  {
+   "big": "PELÉ<br>NÃO É<br>O 1º.",
+   "small": "Top 5 artilheiros da Seleção",
+   "dur": 2.0,
+   "size": 230
+  },
+  {
+   "label": "5º e 4º lugares",
+   "duelo": {
+    "a": "48",
+    "b": "55",
+    "na": "Zico",
+    "nb": "Romário"
+   },
+   "size": 270,
+   "small": "gols pela Seleção",
+   "dur": 2.0
+  },
+  {
+   "big": "62",
+   "small": "gols: Ronaldo, 3º lugar",
+   "dur": 1.7,
+   "size": 420
+  },
+  {
+   "big": "77",
+   "small": "gols: Pelé, 2º lugar",
+   "dur": 1.7,
+   "size": 420
+  },
+  {
+   "big": "80",
+   "small": "gols: Neymar, 1º lugar",
+   "dur": 2.0,
+   "size": 420
+  },
+  {
+   "big": "PELÉ OU<br>NEYMAR?",
+   "small": "Comenta um nome só",
+   "dur": 1.9,
+   "size": 230
+  }
+ ],
+ "theme": "azul"
+}
