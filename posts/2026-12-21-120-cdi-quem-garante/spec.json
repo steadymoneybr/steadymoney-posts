@@ -1,0 +1,81 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "120% do CDI:<br>quem garante?",
+   "sub": "Por que alguém pagaria tão caro<br>pelo seu dinheiro?",
+   "category": "mito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — 120% do CDI",
+   "big": "120%",
+   "sub": "A promessa",
+   "bullets": [
+    "Anúncio: 120% do CDI",
+    "Sem carência, resgate na hora",
+    "Parece só vantagem",
+    "Mas quem paga isso, e por quê?"
+   ],
+   "quote": "Ninguém paga mais<br>por bondade."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — 120% do CDI",
+   "big": "Risco",
+   "sub": "Taxa alta tem preço",
+   "bullets": [
+    "Quem precisa de dinheiro paga mais",
+    "Quanto maior a taxa, maior o risco",
+    "A taxa é o preço desse risco"
+   ],
+   "quote": "Taxa alta é<br>o preço do risco."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — 120% do CDI",
+   "big": "FGC",
+   "sub": "Quem garante",
+   "bullets": [
+    "CDB de banco tem FGC",
+    "Até R$ 250 mil por CPF e instituição",
+    "Teto de R$ 1 milhão a cada 4 anos",
+    "Promessa sem FGC: ninguém devolve"
+   ],
+   "quote": "Primeiro a garantia,<br>depois a taxa."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — 120% do CDI",
+   "big": "+R$ 243",
+   "sub": "A diferença em 1 ano",
+   "bullets": [
+    "Exemplo: R$ 10 mil por 1 ano",
+    "CDI 13,65%, já sem IR de 17,5%",
+    "100% do CDI: R$ 1.126",
+    "120% do CDI: R$ 1.369"
+   ],
+   "quote": "Arriscar R$ 10 mil<br>pra ganhar R$ 243?"
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — 120% do CDI",
+   "big": "3 perguntas",
+   "sub": "Antes de investir",
+   "bullets": [
+    "Tem FGC? Até quanto?",
+    "Quem é o emissor?",
+    "A taxa é promocional?"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>já colocou dinheiro em algo<br>só pela taxa? SIM ou NÃO"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Ninguém paga mais por bondade",
+   "Taxa alta é o preço do risco",
+   "Antes: tem FGC? Quem emite?"
+  ]
+ }
+}

@@ -1,0 +1,655 @@
+{
+ "titulo": "120% do CDI: quem garante?",
+ "category": "mito",
+ "tag": "Educação Financeira",
+ "legenda": {
+  "estilo": "karaoke",
+  "palavras": 3
+ },
+ "ficha": {
+  "formato": "episodio",
+  "decisao": "Trocar R$ 10 mil a 100% do CDI por uma promessa de 120% do CDI",
+  "pegadinha": "Taxa alta é preço de risco: sem FGC, se quem prometeu quebrar, ninguém devolve",
+  "valor_exemplo": "R$ 10 mil por 1 ano (365 dias), CDI 13,65% a.a. (Selic 13,75% mantida pelo Copom em 09/12/2026; conferido em 21/12/2026), % do CDI aplicado sobre o CDI diário (252 dias úteis), IR 17,5% (361 a 720 dias)",
+  "quem_perde": "Steady quase manda os R$ 10 mil para o anúncio",
+  "conta_visual": "Barras: R$ 1.126 (100%) x R$ 1.369 (120%) líquidos; cards 'arrisca R$ 10 mil' x 'ganha +R$ 243'",
+  "regra": "Taxa acima do mercado? Antes de quanto rende: tem FGC e até quanto, quem é o emissor, a taxa é promocional",
+  "frase_compartilhavel": "Ninguém paga mais por bondade. Taxa alta é o preço do risco.",
+  "pergunta_final": "Já colocou dinheiro em algo só pela taxa? SIM ou NÃO",
+  "fontes": [
+   "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/ (Selic 13,75%, Copom 09/12/2026; conferido em 21/12/2026)",
+   "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf (comunicado do Copom, 09/12/2026)",
+   "https://brapi.dev/mercado/indicadores/cdi (CDI 13,65% a.a. em 17/12/2026)",
+   "https://www.moneytimes.com.br/fgc-conselho-monetario-nacional-aperta-regras-veja-o-que-muda-rnda/ (24/04/2026: FGC segue R$ 250 mil por CPF/CNPJ por instituição e teto de R$ 1 milhão a cada 4 anos; conferido em 21/12/2026)",
+   "https://borainvestir.b3.com.br/colunistas/professor-mira/o-que-muda-no-fgc-a-partir-de-2026-e-como-isso-afeta-seus-investimentos/",
+   "https://www.cnnbrasil.com.br/economia/macroeconomia/fgc-ja-pagou-r-377-bilhoes-a-credores-do-master-e-will-bank/ (liquidações nov/2025–fev/2026)",
+   "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alberto-pompeu/banco-bom-nao-precisa-pagar-140-do-cdi-1.3737844 (CDBs de até 140% do CDI)"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "*Cento e vinte por cento* do CDI pros seus *dez mil*. Por que alguém pagaria tão caro?",
+   "cenario": "sala",
+   "luz": "quente",
+   "corte": "suave",
+   "visual": [
+    {
+     "tipo": "particulas",
+     "efeito": "brilho",
+     "x": 700,
+     "y": 700,
+     "raio": 300,
+     "n": 10
+    },
+    {
+     "tipo": "faixa",
+     "texto": "Rende 120% do CDI?",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "Rende Fácil",
+     "destaque": "120% DO CDI",
+     "linhas": [
+      "Aplique R$ 10 mil",
+      "Sem carência",
+      "Resgate na hora"
+     ],
+     "id": "anuncio",
+     "x": 700,
+     "y": 760,
+     "altura": 760,
+     "botao": "QUERO"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P14",
+     "x": 260,
+     "base": 1180,
+     "altura": 560,
+     "anim": "treme"
+    }
+   ]
+  },
+  {
+   "fala": "O Steady tem *dez mil reais* rendendo cem por cento do CDI.",
+   "cenario": "sala",
+   "luz": "quente",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 10 mil guardados"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P37",
+     "x": 300,
+     "base": 1180,
+     "altura": 580
+    },
+    {
+     "tipo": "contador",
+     "id": "saldo",
+     "de": 0,
+     "ate": 10000,
+     "prefixo": "R$ ",
+     "rotulo": "guardados",
+     "x": 770,
+     "y": 560,
+     "tamanho": 88,
+     "em": 3
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "100% do CDI",
+     "cor": "verde",
+     "x": 770,
+     "y": 820,
+     "alvo": [
+      770,
+      680
+     ],
+     "em": 7
+    }
+   ]
+  },
+  {
+   "fala": "Aí aparece um anúncio: *cento e vinte*, com resgate na hora.",
+   "cenario": "sala",
+   "luz": "quente",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 10 mil guardados"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P37",
+     "x": 300,
+     "base": 1180,
+     "altura": 580
+    },
+    {
+     "tipo": "contador",
+     "id": "saldo",
+     "de": 0,
+     "ate": 10000,
+     "prefixo": "R$ ",
+     "rotulo": "guardados",
+     "x": 290,
+     "y": 440,
+     "tamanho": 60
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "Rende Fácil",
+     "destaque": "120% DO CDI",
+     "linhas": [
+      "Aplique R$ 10 mil",
+      "Sem carência",
+      "Resgate na hora"
+     ],
+     "id": "anuncio",
+     "x": 790,
+     "y": 760,
+     "altura": 700,
+     "em": 2,
+     "botao": "QUERO"
+    },
+    {
+     "tipo": "destaque",
+     "x": 800,
+     "y": 665,
+     "largura": 340,
+     "altura": 200,
+     "em": 4
+    }
+   ]
+  },
+  {
+   "fala": "*Mais é melhor*, né? O Steady quase manda *tudo* pra lá.",
+   "cenario": "sala",
+   "luz": "quente",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Parece óbvio..."
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P22",
+     "x": 250,
+     "base": 1180,
+     "altura": 540
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "Rende Fácil",
+     "destaque": "120% DO CDI",
+     "linhas": [
+      "Aplique R$ 10 mil",
+      "Sem carência",
+      "Resgate na hora"
+     ],
+     "id": "anuncio",
+     "x": 790,
+     "y": 760,
+     "altura": 700,
+     "botao": "QUERO"
+    },
+    {
+     "tipo": "balao",
+     "texto": "Mais é melhor,\nné?",
+     "x": 330,
+     "y": 470,
+     "ponta": "direita",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "dinheiro",
+     "de": [
+      300,
+      820
+     ],
+     "para": [
+      790,
+      1000
+     ],
+     "n": 7,
+     "em": 6
+    }
+   ]
+  },
+  {
+   "fala": "*Só que* ninguém paga mais por *bondade*. Taxa alta é o *preço do risco*.",
+   "min": 4.2,
+   "luz": "alerta",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Só que...",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P24",
+     "x": 300,
+     "base": 1180,
+     "altura": 600,
+     "anim": "pula"
+    },
+    {
+     "tipo": "balao",
+     "texto": "Taxa alta =\npreço do risco",
+     "cor": "navy",
+     "x": 770,
+     "y": 860,
+     "ponta": "nenhuma",
+     "em": 7
+    }
+   ]
+  },
+  {
+   "fala": "Então a primeira pergunta não é quanto rende. É: *quem garante*?",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Quem garante?",
+     "cor": "gold"
+    },
+    {
+     "tipo": "cards",
+     "meio": "x",
+     "y": 640,
+     "em": 5,
+     "itens": [
+      {
+       "rotulo": "CDB de banco",
+       "valor": "FGC",
+       "nota": "até R$ 250 mil",
+       "cor": "verde",
+       "cor_valor": "verde"
+      },
+      {
+       "rotulo": "Promessa",
+       "valor": "???",
+       "nota": "quem paga?",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P03",
+     "x": 540,
+     "base": 1190,
+     "altura": 300
+    }
+   ]
+  },
+  {
+   "fala": "Porque banco quebra, sim. Bancos que pagavam até *cento e quarenta por cento* do CDI quebraram.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Banco quebra, sim"
+    },
+    {
+     "tipo": "numero",
+     "de": 100,
+     "ate": 140,
+     "sufixo": "% do CDI",
+     "rotulo": "a taxa que atraía",
+     "y": 560,
+     "em": 8
+    },
+    {
+     "tipo": "selo",
+     "texto": "Banco quebrou",
+     "cor": "vermelho",
+     "x": 700,
+     "y": 960,
+     "em": 15
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P36",
+     "x": 250,
+     "base": 1180,
+     "altura": 420,
+     "anim": "treme",
+     "em": 2
+    }
+   ]
+  },
+  {
+   "fala": "Quem tinha CDB recebeu: o *FGC* devolve até *duzentos e cinquenta mil* por CPF, por instituição.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "CDB de banco: tem FGC",
+     "cor": "verde"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P25",
+     "x": 300,
+     "base": 1180,
+     "altura": 600
+    },
+    {
+     "tipo": "dinheiro",
+     "de": [
+      820,
+      520
+     ],
+     "para": [
+      330,
+      1050
+     ],
+     "n": 7,
+     "em": 5,
+     "some": true
+    },
+    {
+     "tipo": "balao",
+     "texto": "Até R$ 250 mil\npor CPF,\npor instituição",
+     "x": 760,
+     "y": 560,
+     "ponta": "esquerda",
+     "em": 8
+    }
+   ]
+  },
+  {
+   "fala": "*Só que* muita oferta de cento e vinte é *título de empresa*, sem FGC. Quebrou, *ninguém devolve*.",
+   "luz": "alerta",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Sem FGC: ninguém devolve",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P36",
+     "x": 300,
+     "base": 1180,
+     "altura": 600,
+     "anim": "treme"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "O26",
+     "x": 800,
+     "base": 1160,
+     "altura": 320,
+     "em": 9,
+     "impacto": true
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "Sem FGC",
+     "x": 800,
+     "y": 620,
+     "alvo": [
+      800,
+      860
+     ],
+     "em": 12
+    },
+    {
+     "tipo": "selo",
+     "texto": "Pegadinha",
+     "x": 560,
+     "y": 420,
+     "em": 8,
+     "impacto": true
+    }
+   ],
+   "min": 4.2
+  },
+  {
+   "fala": "Na prática: *dez mil* por um ano, com o *CDI de hoje*, já descontado o imposto.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 10 mil por 1 ano"
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "CDI 13,65%, líquido de IR",
+     "cor": "gold",
+     "x": 420,
+     "y": 420,
+     "em": 0
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 13.65,
+     "casas": 2,
+     "sufixo": "% ao ano",
+     "rotulo": "CDI de hoje",
+     "y": 700,
+     "em": 7
+    }
+   ]
+  },
+  {
+   "fala": "Cem por cento: *mil cento e vinte e seis*. Cento e vinte: *mil trezentos e sessenta e nove*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 10 mil por 1 ano"
+    },
+    {
+     "tipo": "barras",
+     "max": 1450,
+     "altura": 420,
+     "y": 1080,
+     "itens": [
+      {
+       "rotulo": "100% do CDI",
+       "valor": 1126,
+       "texto": "R$ 1.126",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "120% do CDI",
+       "valor": 1369,
+       "texto": "R$ 1.369",
+       "cor": "gold",
+       "em": 9
+      }
+     ]
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "CDI 13,65%, líquido de IR",
+     "cor": "gold",
+     "x": 420,
+     "y": 420,
+     "em": 0
+    },
+    {
+     "tipo": "selo",
+     "texto": "+ R$ 243",
+     "cor": "verde",
+     "x": 830,
+     "y": 525,
+     "em": 13
+    }
+   ]
+  },
+  {
+   "fala": "Só *duzentos e quarenta e três* a mais. E sem garantia, você arrisca *dez mil* por isso.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Vale o risco?",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "cards",
+     "meio": "x",
+     "y": 640,
+     "em": 0,
+     "itens": [
+      {
+       "rotulo": "Você arrisca",
+       "valor": "R$ 10 MIL",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      },
+      {
+       "rotulo": "Pra ganhar",
+       "valor": "+R$ 243",
+       "cor": "verde",
+       "cor_valor": "verde"
+      }
+     ]
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "O26",
+     "x": 300,
+     "base": 1170,
+     "altura": 260,
+     "em": 10
+    }
+   ]
+  },
+  {
+   "fala": "Regra de bolso: taxa acima do mercado? Confere antes: tem *FGC*, quem emite e se é *promocional*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Antes de investir",
+     "cor": "gold"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Tem FGC? Até quanto?",
+       "cor": "verde",
+       "em": 9
+      },
+      {
+       "texto": "Quem é o emissor?",
+       "cor": "verde",
+       "em": 11
+      },
+      {
+       "texto": "A taxa é promocional?",
+       "cor": "verde",
+       "em": 14
+      }
+     ]
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P09",
+     "x": 820,
+     "base": 1210,
+     "altura": 380,
+     "em": 0
+    },
+    {
+     "tipo": "balao",
+     "texto": "Taxa acima\ndo mercado?",
+     "cor": "vermelho",
+     "x": 380,
+     "y": 1030,
+     "ponta": "direita",
+     "em": 3
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "fala": "E você: já colocou dinheiro em algo *só pela taxa*? Comenta *sim* ou *não*.",
+   "cenario": "sala",
+   "luz": "quente",
+   "corte": "suave",
+   "visual": [
+    {
+     "tipo": "particulas",
+     "efeito": "brilho",
+     "x": 700,
+     "y": 700,
+     "raio": 300,
+     "n": 10
+    },
+    {
+     "tipo": "faixa",
+     "texto": "Rende 120% do CDI?",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "Rende Fácil",
+     "destaque": "120% DO CDI",
+     "linhas": [
+      "Aplique R$ 10 mil",
+      "Sem carência",
+      "Resgate na hora"
+     ],
+     "x": 700,
+     "y": 760,
+     "altura": 760,
+     "botao": "QUERO"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P14",
+     "x": 260,
+     "base": 1180,
+     "altura": 560,
+     "anim": "treme"
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money pra não cair na próxima.",
+   "visual": [
+    {
+     "tipo": "marca"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P30",
+     "x": 180,
+     "base": 720,
+     "altura": 300
+    }
+   ]
+  }
+ ]
+}
