@@ -2,6 +2,24 @@
 
 Toda segunda-feira, números dos últimos 7 dias no Metricool (marca 7750388), por pilar. Mais recente no topo.
 
+## Semana de 15 a 21/12/2026 (1ª semana da remodelagem, vídeos de ~10 s; coleta em 21/12, 23:45)
+O Reel e o TikTok de 21/12 (ranking da Seleção) ainda não aparecem no Metricool; o carrossel de 21/12 também não. Ficam para a próxima coleta.
+
+| Post | Pilar | Reel: views | Pulo | Tempo médio | Curtidas | Carrossel: views / curtidas | TikTok: views / curtidas / coment. |
+|---|---|---|---|---|---|---|---|
+| 15/12 Romário x Ronaldo | QUEM É MAIOR? | 139 | 74,8% | 3,7 s | 3 | 32 / 1 | 143 / 1 / 2 |
+| 16/12 Adivinha: Cafu | ADIVINHA QUEM É | 40 | 90,6% | 2,8 s | 1 | 18 / 1 | 143 / 0 / 0 |
+| 17/12 Top 5 artilheiros do Brasileirão | RANKING | 10 | 83,3% | 4,4 s | 1 | 33 / 1 | 159 / 1 / 0 |
+| 18/12 Botafogo 24x0 | ABSURDO | 20 | 78,6% | 2,0 s | 0 | 30 / 1 | 103 / 2 / 0 |
+| 19/12 Pelé x Maradona | QUEM É MAIOR? | 17 | 91,7% | 2,2 s | 1 | 19 / 1 | 133 / 0 / 0 |
+| 20/12 Adivinha: Kaká | ADIVINHA QUEM É | 57 | 88,6% | 2,5 s | 0 | 10 / 1 | 107 / 0 / 0 |
+
+- **Médias (6 posts):** Reel 47,2 views (semana anterior 23,7), 84,6% de pulo (antes 88,9%), 2,9 s de tempo médio (vídeo ~10 s); carrossel 23,7 views (antes 16,4); TikTok 131 views (antes 109). Comentários: só 2 (TikTok de Romário x Ronaldo); zero compartilhamento. O TikTok não informa tempo médio.
+- **Seguidores:** Instagram 131 → 132 (+1); TikTok 11 → 11.
+- **Por pilar (Reels):** QUEM É MAIOR? 78 views e 83,3% de pulo (2 posts; Romário x Ronaldo foi o melhor da semana em tudo); ADIVINHA 48,5 views e 89,6%; ABSURDO 20 e 78,6% (1); RANKING 10 e 83,3% (1, o de 21/12 ainda sem dados).
+- **Leitura:** views dos Reels dobraram, mas o pulo segue acima de 80% e quase ninguém comenta. Duelo de nomes brasileiros conhecidos é o que mais puxa. Amostra ainda pequena.
+- **Pilares desta semana:** QUEM É MAIOR? com mais frequência (sem repetir em dias seguidos), ABSURDO e ADIVINHA entre eles; RANKING de novo para ter 2ª amostra.
+
 ## Semana de 07 a 13/12/2026 (formato antigo, vídeos de ~19 s; base de comparação da remodelagem)
 Pilares atribuídos depois, para comparar. Cada linha é o mesmo conteúdo nos três formatos.
 

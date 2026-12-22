@@ -1,0 +1,118 @@
+{
+ "formato": "curiosidade",
+ "pilar": "QUEM É MAIOR?",
+ "tag": "Duelo de craques",
+ "vtag": "Quem é maior?",
+ "vfoot": "Quem é maior?",
+ "kicker": "Quem é maior?",
+ "hook": "Roberto Carlos<br>ou<br>Marcelo?",
+ "hook_size": 170,
+ "lead": "Os dois laterais brasileiros que viraram lenda no Real Madrid, lado a lado em quatro números. Quem decide é você.",
+ "date": "22.12.2026",
+ "source": "Real Madrid / RSSSF / Goal / FutDados",
+ "slides": [
+  {
+   "tag": "1 de 4 · Champions",
+   "duelo": {
+    "a": "3",
+    "b": "5",
+    "na": "R. Carlos",
+    "nb": "Marcelo",
+    "sa": "1998, 2000, 2002",
+    "sb": "de 2014 a 2022"
+   },
+   "title": "Champions League ganhas",
+   "text": "Todas pelo Real Madrid. Marcelo ganhou duas a mais que o antecessor na lateral esquerda."
+  },
+  {
+   "tag": "2 de 4 · Copa do Mundo",
+   "duelo": {
+    "a": "1",
+    "b": "0",
+    "na": "R. Carlos",
+    "nb": "Marcelo",
+    "sa": "o penta, 2002",
+    "sb": "jogou 2014 e 2018"
+   },
+   "title": "Copas do Mundo ganhas",
+   "text": "Roberto Carlos foi titular no penta e vice em 1998. Marcelo jogou duas Copas e não chegou à final."
+  },
+  {
+   "tag": "3 de 4 · Seleção",
+   "duelo": {
+    "a": "125",
+    "b": "58",
+    "na": "R. Carlos",
+    "nb": "Marcelo",
+    "sa": "11 gols",
+    "sb": "6 gols"
+   },
+   "duelo_size": 270,
+   "title": "Jogos pela Seleção",
+   "text": "Roberto Carlos defendeu o Brasil de 1992 a 2006. Marcelo, de 2006 a 2018."
+  },
+  {
+   "tag": "4 de 4 · Real Madrid",
+   "duelo": {
+    "a": "527",
+    "b": "546",
+    "na": "R. Carlos",
+    "nb": "Marcelo",
+    "sa": "1996 a 2007",
+    "sb": "2007 a 2022"
+   },
+   "duelo_size": 270,
+   "title": "Jogos pelo Real Madrid",
+   "text": "Contagem oficial do Real Madrid. Lá, Marcelo ganhou 25 títulos."
+  }
+ ],
+ "cta": "Roberto Carlos ou Marcelo?",
+ "beats": [
+  {
+   "big": "ROBERTO<br>CARLOS OU<br>MARCELO?",
+   "small": "Quem é maior?",
+   "dur": 1.9,
+   "size": 190
+  },
+  {
+   "label": "Champions ganhas",
+   "duelo": {
+    "a": "3",
+    "b": "5",
+    "na": "R. Carlos",
+    "nb": "Marcelo"
+   },
+   "dur": 2.0
+  },
+  {
+   "label": "Copas ganhas",
+   "duelo": {
+    "a": "1",
+    "b": "0",
+    "na": "R. Carlos",
+    "nb": "Marcelo",
+    "sa": "o penta",
+    "sb": "2014 e 2018"
+   },
+   "dur": 2.0
+  },
+  {
+   "label": "Jogos pela Seleção",
+   "duelo": {
+    "a": "125",
+    "b": "58",
+    "na": "R. Carlos",
+    "nb": "Marcelo"
+   },
+   "size": 270,
+   "dur": 2.0
+  },
+  {
+   "big": "ROBERTO<br>CARLOS OU<br>MARCELO?",
+   "small": "Comenta um nome só",
+   "dur": 1.9,
+   "size": 190
+  }
+ ],
+ "theme": "escuro"
+}
