@@ -65,7 +65,7 @@ Ao criar tema novo, escreva no título o **gancho com o número** (ex.: "Vendeu 
 | 49 | Golpe do boleto falso | Finanças Básico | golpe | publicado 2026-12-10 |
 | 50 | CET x taxa de juros: o custo total do empréstimo | Finanças Compacto | confronto | publicado 2026-12-13 |
 | 51 | Previdência só serve pra aposentadoria? | Previdência Privada | mito | publicado 2026-12-17 |
-| 52 | Golpe do falso influenciador de investimentos | Multiplicar Dinheiro com Risco Baixo | golpe | pendente |
+| 52 | Golpe do falso influenciador de investimentos | Multiplicar Dinheiro com Risco Baixo | golpe | publicado 2026-12-23 |
 | 53 | Aluguel x financiamento: a conta além da parcela | Finanças Avançado | confronto | publicado 2026-12-09 |
 | 54 | Restituição do IR é dinheiro extra? | Finanças Básico | mito | publicado 2026-12-15 |
 | 55 | Cheque especial: o dinheiro mais caro do banco | Finanças Compacto | conceito | publicado 2026-12-14 |

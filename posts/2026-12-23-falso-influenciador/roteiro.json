@@ -1,0 +1,745 @@
+{
+ "titulo": "R$ 2 mil viram R$ 10 mil em 7 dias?",
+ "category": "golpe",
+ "tag": "Educação Financeira",
+ "legenda": {
+  "estilo": "karaoke",
+  "palavras": 3
+ },
+ "ficha": {
+  "formato": "episodio",
+  "decisao": "Mandar R$ 2 mil da reserva pro Pix de um 'mentor' com 300 mil seguidores que promete transformar em R$ 10 mil em 7 dias",
+  "pegadinha": "Fama não é autorização: seguidor se compra, print se edita e vídeo se clona com IA; quem cuida do dinheiro dos outros precisa de registro na CVM, e investimento de verdade fica numa conta em seu nome, nunca no Pix de uma pessoa",
+  "valor_exemplo": "R$ 2 mil por 7 dias corridos (5 dias úteis). Promessa: R$ 10 mil (lucro de R$ 8 mil, +400%). Comparação: 100% do CDI a 13,65% a.a. (Selic 13,75% mantida pelo Copom em 09/12/2026; CDI conferido em 23/12/2026), base 252 dias úteis, bruto (antes de IR e IOF): R$ 5,08. R$ 8.000 / R$ 5,08 = 1.574 vezes",
+  "quem_perde": "Steady quase manda os R$ 2 mil da reserva; se mandasse, o saldo ia a zero e o perfil sumia",
+  "conta_visual": "Número correndo até R$ 5 (CDI em 7 dias, bruto) x barras R$ 5 contra R$ 8.000 de lucro prometido, selo '1.574x'; saldo de R$ 2.000 caindo a R$ 0 com o dinheiro voando pro celular",
+  "regra": "Antes de mandar um real: 1) tem registro na CVM? 2) o dinheiro fica numa conta em seu nome? 3) promete lucro alto garantido? É golpe",
+  "frase_compartilhavel": "Seguidor se compra. Registro na CVM, não.",
+  "pergunta_final": "Já recebeu proposta de 'mentor' prometendo lucro? SIM ou NÃO",
+  "fontes": [
+   "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/ (Selic 13,75%, Copom 09/12/2026; conferido em 23/12/2026)",
+   "https://brapi.dev/mercado/indicadores/cdi (CDI 13,65% a.a. em 21/12/2026; conferido em 23/12/2026)",
+   "https://www.gov.br/cvm/pt-br/assuntos/noticias/2019-1/alerta--atuacao-irregular-de-administracao-de-carteira-aa2386e6b203490c89f50b76c22b241e (CVM: oferecer administração de carteira sem registro é irregular; stop order)",
+   "https://www.gov.br/cvm/pt-br/assuntos/protecao (CVM: 'Cadastro Geral' e 'Regulados' para consultar quem é autorizado; Alertas de atuação irregular)",
+   "https://blog.itau.com.br/efake/golpe-deepfake-ceo-itau-falso-investimento (deepfake de executivo usado em falso investimento)",
+   "https://canaltech.com.br/seguranca/anuncio-falso-com-deepfake-de-influenciador-e-usado-para-dar-golpes-no-instagram/ (anúncio com deepfake de influenciador, 10/09/2024)"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Manda *dois mil* no Pix, recebe *dez mil* em sete dias. Quem promete tem *trezentos mil* seguidores.",
+   "cenario": "sala",
+   "luz": "quente",
+   "corte": "suave",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 2 mil viram R$ 10 mil?",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "@mentor.lucro",
+     "destaque": "R$ 2 MIL → 10 MIL",
+     "linhas": [
+      "Em 7 dias",
+      "300 mil seguidores",
+      "Chama no direct"
+     ],
+     "botao": "QUERO",
+     "id": "anuncio",
+     "x": 720,
+     "y": 760,
+     "altura": 760
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P14",
+     "x": 260,
+     "base": 1180,
+     "altura": 560,
+     "anim": "treme"
+    },
+    {
+     "tipo": "destaque",
+     "x": 720,
+     "y": 665,
+     "largura": 360,
+     "altura": 210,
+     "em": 6
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "+400% em 7 dias",
+     "cor": "vermelho",
+     "x": 270,
+     "y": 440,
+     "alvo": [
+      540,
+      645
+     ],
+     "em": 9
+    },
+    {
+     "tipo": "destaque",
+     "x": 720,
+     "y": 890,
+     "largura": 360,
+     "altura": 100,
+     "em": 14
+    }
+   ]
+  },
+  {
+   "fala": "O Steady tem *dois mil reais* de reserva. E o perfil mostra carro, viagem e *print de lucro*.",
+   "cenario": "sala",
+   "luz": "quente",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 2 mil de reserva"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P37",
+     "x": 280,
+     "base": 1180,
+     "altura": 560
+    },
+    {
+     "tipo": "contador",
+     "id": "saldo",
+     "de": 0,
+     "ate": 2000,
+     "prefixo": "R$ ",
+     "rotulo": "reserva",
+     "x": 280,
+     "y": 470,
+     "tamanho": 72,
+     "caixa": true,
+     "em": 3
+    },
+    {
+     "tipo": "celular",
+     "modo": "extrato",
+     "titulo": "@mentor.lucro",
+     "destaque": "+R$ 48.300",
+     "cor_destaque": "verde",
+     "linhas": [
+      "Lucro de hoje",
+      "Carro novo",
+      "Viagem paga"
+     ],
+     "x": 790,
+     "y": 760,
+     "altura": 680,
+     "em": 9
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "Print de lucro",
+     "cor": "gold",
+     "x": 790,
+     "y": 1150,
+     "alvo": [
+      790,
+      1095
+     ],
+     "em": 15
+    }
+   ]
+  },
+  {
+   "fala": "Ele chama no direct. A resposta vem na hora: *manda o Pix* que eu opero por você.",
+   "cenario": "sala",
+   "luz": "quente",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Chamou no direct"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P32",
+     "x": 280,
+     "base": 1180,
+     "altura": 560
+    },
+    {
+     "tipo": "contador",
+     "id": "saldo",
+     "de": 2000,
+     "ate": 2000,
+     "prefixo": "R$ ",
+     "rotulo": "reserva",
+     "x": 280,
+     "y": 470,
+     "tamanho": 60,
+     "caixa": true
+    },
+    {
+     "tipo": "celular",
+     "modo": "notificacao",
+     "titulo": "@mentor.lucro",
+     "destaque": "Manda o Pix",
+     "linhas": [
+      "Eu opero por você",
+      "Lucro garantido",
+      "Chave: celular"
+     ],
+     "x": 790,
+     "y": 760,
+     "altura": 700,
+     "em": 5
+    },
+    {
+     "tipo": "destaque",
+     "x": 790,
+     "y": 660,
+     "largura": 330,
+     "altura": 180,
+     "em": 9
+    }
+   ]
+  },
+  {
+   "fala": "*Trezentas mil* pessoas seguem. Deve ser sério, né? O Steady quase manda *tudo*.",
+   "cenario": "sala",
+   "luz": "quente",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Parece confiável..."
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P22",
+     "x": 250,
+     "base": 1180,
+     "altura": 520
+    },
+    {
+     "tipo": "contador",
+     "id": "saldo",
+     "de": 2000,
+     "ate": 2000,
+     "prefixo": "R$ ",
+     "rotulo": "reserva",
+     "x": 280,
+     "y": 470,
+     "tamanho": 60,
+     "caixa": true
+    },
+    {
+     "tipo": "balao",
+     "texto": "300 mil não\npodem estar\nerrados!",
+     "x": 780,
+     "y": 560,
+     "ponta": "baixo",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "dinheiro",
+     "de": [
+      420,
+      1000
+     ],
+     "para": [
+      820,
+      1080
+     ],
+     "n": 7,
+     "em": 11
+    }
+   ]
+  },
+  {
+   "fala": "*Só que* seguidor se *compra*. E print de lucro se *edita* em um minuto.",
+   "luz": "alerta",
+   "corte": "zoom",
+   "min": 3.6,
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Só que...",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P05",
+     "x": 260,
+     "base": 1210,
+     "altura": 400,
+     "anim": "pula"
+    },
+    {
+     "tipo": "lista",
+     "y": 380,
+     "itens": [
+      {
+       "texto": "Seguidor: se compra",
+       "cor": "vermelho",
+       "em": 2
+      },
+      {
+       "texto": "Print: se edita",
+       "cor": "vermelho",
+       "em": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "E até vídeo de famoso indicando dá pra *clonar* com inteligência artificial.",
+   "luz": "alerta",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Só que...",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P36",
+     "x": 260,
+     "base": 1210,
+     "altura": 400,
+     "anim": "treme"
+    },
+    {
+     "tipo": "lista",
+     "y": 380,
+     "itens": [
+      {
+       "texto": "Seguidor: se compra",
+       "cor": "vermelho"
+      },
+      {
+       "texto": "Print: se edita",
+       "cor": "vermelho"
+      },
+      {
+       "texto": "Vídeo: se clona com IA",
+       "cor": "vermelho",
+       "em": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A pegadinha: fama *não é autorização*. Seguidor se compra. *Registro na CVM*, não.",
+   "luz": "alerta",
+   "corte": "lateral",
+   "min": 4.4,
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Fama não é autorização",
+     "cor": "gold"
+    },
+    {
+     "tipo": "cards",
+     "meio": "x",
+     "y": 620,
+     "itens": [
+      {
+       "rotulo": "Seguidores",
+       "valor": "300 MIL",
+       "nota": "não prova nada",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      },
+      {
+       "rotulo": "Registro",
+       "valor": "CVM",
+       "nota": "obrigatório",
+       "cor": "verde",
+       "cor_valor": "verde"
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "Pegadinha",
+     "x": 560,
+     "y": 370,
+     "em": 0,
+     "impacto": true
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P24",
+     "x": 540,
+     "base": 1200,
+     "altura": 330,
+     "em": 3
+    },
+    {
+     "tipo": "destaque",
+     "x": 275,
+     "y": 620,
+     "largura": 450,
+     "altura": 360,
+     "cor": "vermelho",
+     "em": 6
+    },
+    {
+     "tipo": "destaque",
+     "x": 805,
+     "y": 620,
+     "largura": 450,
+     "altura": 360,
+     "cor": "verde",
+     "em": 9
+    }
+   ]
+  },
+  {
+   "fala": "Quem opera o dinheiro dos outros precisa desse *registro*. Dá pra consultar *de graça* no site da CVM.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Consulta grátis na CVM",
+     "cor": "verde"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P25",
+     "x": 280,
+     "base": 1180,
+     "altura": 560
+    },
+    {
+     "tipo": "celular",
+     "modo": "notificacao",
+     "titulo": "Cadastro da CVM",
+     "destaque": "Mentor Lucro",
+     "linhas": [
+      "Nenhum registro",
+      "encontrado"
+     ],
+     "cor_destaque": "vermelho",
+     "x": 790,
+     "y": 760,
+     "altura": 680,
+     "em": 6
+    },
+    {
+     "tipo": "selo",
+     "texto": "Sem registro",
+     "cor": "vermelho",
+     "x": 790,
+     "y": 1080,
+     "em": 17,
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "fala": "E investimento de verdade fica numa *conta em seu nome*. Nunca no *Pix de uma pessoa*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Pra onde vai o dinheiro?"
+    },
+    {
+     "tipo": "cards",
+     "y": 560,
+     "em": 6,
+     "itens": [
+      {
+       "rotulo": "De verdade",
+       "valor": "SEU NOME",
+       "nota": "conta na instituição",
+       "cor": "verde",
+       "cor_valor": "verde"
+      }
+     ]
+    },
+    {
+     "tipo": "cards",
+     "y": 960,
+     "em": 12,
+     "itens": [
+      {
+       "rotulo": "Golpe",
+       "valor": "PIX",
+       "nota": "pra uma pessoa",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ],
+     "impacto": true
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P31",
+     "x": 880,
+     "base": 1180,
+     "altura": 300,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "No *CDI de hoje*, dois mil rendem uns *cinco reais* em sete dias, antes do imposto.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 2 mil por 7 dias"
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "CDI 13,65% ao ano, bruto",
+     "cor": "gold",
+     "x": 540,
+     "y": 420,
+     "em": 1
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 5.08,
+     "casas": 2,
+     "prefixo": "R$ ",
+     "rotulo": "rendimento em 7 dias",
+     "y": 680,
+     "em": 6
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P28",
+     "x": 540,
+     "base": 1200,
+     "altura": 300,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "A promessa: *oito mil* de lucro. Mais de *mil e quinhentas vezes* isso. Não é investimento. É *isca*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 2 mil por 7 dias"
+    },
+    {
+     "tipo": "barras",
+     "max": 8000,
+     "altura": 460,
+     "y": 1100,
+     "itens": [
+      {
+       "rotulo": "CDI, bruto",
+       "valor": 5.08,
+       "texto": "R$ 5",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "Promessa",
+       "valor": 8000,
+       "texto": "R$ 8.000",
+       "cor": "vermelho",
+       "em": 2
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "1.574x",
+     "cor": "vermelho",
+     "x": 820,
+     "y": 460,
+     "em": 6,
+     "impacto": true
+    },
+    {
+     "tipo": "destaque",
+     "x": 798,
+     "y": 880,
+     "largura": 260,
+     "altura": 500,
+     "cor": "vermelho",
+     "em": 13
+    },
+    {
+     "tipo": "selo",
+     "texto": "É isca",
+     "cor": "vermelho",
+     "x": 330,
+     "y": 700,
+     "em": 17,
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "fala": "Se o Steady manda, a *reserva vai a zero*. E o perfil *bloqueia* e some.",
+   "luz": "alerta",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Quem paga a conta",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P13",
+     "x": 260,
+     "base": 1180,
+     "altura": 540,
+     "anim": "treme"
+    },
+    {
+     "tipo": "contador",
+     "id": "saldo",
+     "de": 2000,
+     "ate": 0,
+     "prefixo": "R$ ",
+     "rotulo": "reserva",
+     "x": 280,
+     "y": 470,
+     "tamanho": 72,
+     "caixa": true,
+     "em": 3
+    },
+    {
+     "tipo": "dinheiro",
+     "de": [
+      360,
+      1000
+     ],
+     "para": [
+      800,
+      760
+     ],
+     "n": 7,
+     "em": 3,
+     "some": true
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "O26",
+     "x": 800,
+     "base": 1100,
+     "altura": 320,
+     "em": 8,
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "fala": "Antes do Pix: tem *registro na CVM*? Fica em *conta no seu nome*? Promete *lucro alto garantido*? Golpe.",
+   "min": 6.0,
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Antes de mandar um real",
+     "cor": "gold"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Tem registro na CVM?",
+       "cor": "verde",
+       "em": 3
+      },
+      {
+       "texto": "Fica em conta no seu nome?",
+       "cor": "verde",
+       "em": 7
+      },
+      {
+       "texto": "Lucro alto garantido? Golpe",
+       "cor": "vermelho",
+       "em": 13
+      }
+     ]
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P09",
+     "x": 820,
+     "base": 1210,
+     "altura": 340,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "E você: já recebeu proposta de *mentor* prometendo lucro? Comenta *sim* ou *não*.",
+   "cenario": "sala",
+   "luz": "quente",
+   "corte": "suave",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 2 mil viram R$ 10 mil?",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "@mentor.lucro",
+     "destaque": "R$ 2 MIL → 10 MIL",
+     "linhas": [
+      "Em 7 dias",
+      "300 mil seguidores",
+      "Chama no direct"
+     ],
+     "botao": "QUERO",
+     "x": 720,
+     "y": 760,
+     "altura": 760
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P14",
+     "x": 260,
+     "base": 1180,
+     "altura": 560,
+     "anim": "treme"
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money pra não cair na próxima.",
+   "visual": [
+    {
+     "tipo": "marca"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P30",
+     "x": 180,
+     "base": 720,
+     "altura": 300
+    }
+   ]
+  }
+ ]
+}

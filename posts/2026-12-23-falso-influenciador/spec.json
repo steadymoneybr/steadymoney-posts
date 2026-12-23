@@ -1,0 +1,11 @@
+{
+ "slides": [
+  {"type": "cover", "tag": "Educação Financeira", "title": "R$ 2 mil viram<br>R$ 10 mil em 7 dias?", "sub": "O perfil tem 300 mil seguidores.<br>E isso não prova nada.", "category": "golpe"},
+  {"type": "inner", "tag": "1 de 5 — Falso mentor", "big": "R$ 10 mil", "sub": "A promessa", "bullets": ["Perfil com 300 mil seguidores", "Print de lucro todo dia", "\"Manda o Pix que eu opero\"", "Lucro \"garantido\" em 7 dias"], "quote": "Parece confiável.<br>É essa a ideia."},
+  {"type": "inner", "tag": "2 de 5 — Falso mentor", "big": "3 provas falsas", "sub": "O que não prova nada", "bullets": ["Seguidor se compra", "Print de lucro se edita", "Vídeo de famoso se clona com IA"], "quote": "Fama não é<br>autorização."},
+  {"type": "inner", "tag": "3 de 5 — Falso mentor", "big": "CVM", "sub": "O que prova", "bullets": ["Quem opera dinheiro alheio precisa de registro", "Dá pra consultar de graça no site da CVM", "Investimento fica em conta no seu nome", "Nunca no Pix de uma pessoa"], "quote": "Seguidor se compra.<br>Registro na CVM, não."},
+  {"type": "inner", "tag": "4 de 5 — Falso mentor", "big": "1.574x", "sub": "A conta da promessa", "bullets": ["R$ 2 mil por 7 dias", "No CDI de 13,65%: R$ 5, bruto", "Promessa: R$ 8 mil de lucro", "Isso não é investimento: é isca"], "quote": "Se mandar,<br>a reserva vai a zero."},
+  {"type": "inner", "tag": "5 de 5 — Falso mentor", "big": "Antes do Pix", "sub": "3 perguntas", "bullets": ["Tem registro na CVM?", "Fica em conta no seu nome?", "Lucro alto garantido? Golpe"], "cta": "💬 <b>Comenta aqui embaixo:</b><br>já recebeu proposta de mentor<br>prometendo lucro? SIM ou NÃO"}
+ ],
+ "story": {"pontos": ["Seguidor se compra. Registro, não", "CDI: R$ 5. Promessa: R$ 8 mil", "Antes do Pix: tem registro?"]}
+}
