@@ -1,0 +1,73 @@
+{
+ "formato": "curiosidade",
+ "pilar": "ADIVINHA QUEM É",
+ "tag": "Adivinha quem é",
+ "vtag": "Adivinha quem é",
+ "vfoot": "Adivinha quem é",
+ "kicker": "Adivinha quem é",
+ "hook": "Fez 23 gols<br>num jogo só.",
+ "hook_size": 180,
+ "lead": "Ainda garoto, em Porto Alegre, marcou todos os gols de um 23 a 0. Três pistas, resposta no último slide.",
+ "date": "23.12.2026",
+ "source": "FC Barcelona / UEFA / FIFA / Goal",
+ "slides": [
+  {
+   "tag": "1 de 4 · Pista 1",
+   "big": "0x3",
+   "title": "e aplaudido pela torcida rival",
+   "text": "Real Madrid 0x3 Barcelona, 19/11/2005: fez 2 gols no Bernabéu e a torcida do Real levantou para aplaudir."
+  },
+  {
+   "tag": "2 de 4 · Pista 2",
+   "big": "2x",
+   "title": "melhor do mundo da FIFA",
+   "text": "Ganhou o prêmio em 2004 e em 2005. Em 2005, levou também a Bola de Ouro."
+  },
+  {
+   "tag": "3 de 4 · Pista 3",
+   "big": "2002",
+   "title": "campeão do mundo",
+   "text": "No penta, fez de falta, por cima do goleiro Seaman, o gol da virada de 2 a 1 sobre a Inglaterra."
+  },
+  {
+   "tag": "4 de 4 · Resposta",
+   "big": "<span style='font-size:190px'>Ronaldinho</span>",
+   "title": "Ronaldinho Gaúcho",
+   "text": "Dos 23 gols num jogo de garoto ao aplauso do Bernabéu com a camisa do Barcelona."
+  }
+ ],
+ "cta": "Acertou antes da última pista?",
+ "beats": [
+  {
+   "big": "23 GOLS<br>NUM JOGO SÓ.",
+   "small": "Adivinha quem é",
+   "dur": 1.9,
+   "size": 165
+  },
+  {
+   "big": "APLAUDIDO<br>NO BERNABÉU",
+   "small": "Pela torcida do Real Madrid",
+   "dur": 1.9,
+   "size": 160
+  },
+  {
+   "big": "2X MELHOR<br>DO MUNDO",
+   "small": "FIFA 2004 e 2005",
+   "dur": 1.9,
+   "size": 200
+  },
+  {
+   "big": "PENTA<br>EM 2002",
+   "small": "Gol de falta na Inglaterra. Já sabe?",
+   "dur": 1.9,
+   "size": 240
+  },
+  {
+   "big": "RONALDINHO!",
+   "small": "Acertou antes da última pista?",
+   "dur": 1.9,
+   "size": 165
+  }
+ ],
+ "theme": "claro"
+}
