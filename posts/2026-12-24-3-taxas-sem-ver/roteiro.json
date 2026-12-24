@@ -1,0 +1,621 @@
+{
+ "titulo": "3 taxas que você paga sem ver",
+ "category": "conceito",
+ "tag": "Educação Financeira",
+ "ficha": {
+  "formato": "lista",
+  "decisao": "Onde aplicar sabendo quanto cada produto cobra: Tesouro Direto (custódia), fundo com taxa de performance e previdência com taxa de carregamento",
+  "pegadinha": "A taxa de carregamento sai do aporte, antes de investir: de R$ 50 mil, só R$ 49 mil começam a render (2%), e isso não aparece como cobrança",
+  "valor_exemplo": "R$ 50 mil em cada exemplo, hipotético. Custódia B3 de 0,20% a.a. pro rata sobre o saldo (Tesouro IPCA+/Prefixado; no Tesouro Selic só sobre o que passa de R$ 10 mil) ≈ R$ 100 no ano. Performance: fundo rendeu 16% no ano, CDI 13,65% (Selic 13,75%, Copom 09/12/2026), excedente 2,35 p.p., 20% disso = 0,47% = R$ 235 (simplificado, sem IR, taxa de adm. e linha d'água). Carregamento de 2% num aporte de R$ 50 mil = R$ 1.000",
+  "quem_perde": "Quem aplica sem perguntar a taxa: R$ 100 por ano no Tesouro, R$ 235 no fundo e R$ 1.000 logo no aporte da previdência, nos exemplos",
+  "conta_visual": "Cards 'TAXA 1 ?', 'TAXA 2 ?', 'TAXA 3 R$ 1.000'; número correndo até R$ 100 (custódia) e R$ 235 (performance); contador de R$ 50.000 caindo para R$ 49.000 com o dinheiro saindo (carregamento)",
+  "regra": "Antes de aplicar, 3 perguntas: qual é a taxa? sobre o quê ela incide (saldo, lucro ou aporte)? quando ela sai (todo dia, na venda ou no aporte)?",
+  "frase_compartilhavel": "Não é quanto rende. É quanto sobra.",
+  "pergunta_final": "Qual dessas você já pagou sem saber? Comenta 1, 2 ou 3",
+  "fontes": [
+   "https://b3.com.br/pt_br/produtos-e-servicos/tarifas/tarifas-de-tesouro-direto/ (custódia 0,20% a.a., provisionada diariamente, descontada na venda, no vencimento ou no cupom, pro rata; Tesouro Selic isento até R$ 10 mil por CPF; consultado em 24/12/2026)",
+   "https://www.suno.com.br/artigos/taxa-de-performance/ (performance tradicional de 20% sobre o que excede o benchmark, provisionada na cota; consultado em 24/12/2026)",
+   "https://www.suno.com.br/artigos/taxa-de-carregamento (carregamento incide sobre o aporte e/ou resgate, até ~5%, opcional, existem planos sem; consultado em 24/12/2026)",
+   "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/ (Selic 13,75%, Copom 09/12/2026; consultado em 24/12/2026)",
+   "https://brapi.dev/mercado/indicadores/cdi (CDI 13,65% a.a. em 22/12/2026; consultado em 24/12/2026)"
+  ]
+ },
+ "legenda": {
+  "estilo": "karaoke",
+  "palavras": 3
+ },
+ "cenas": [
+  {
+   "fala": "*Três taxas* que você paga sem ver. A terceira leva *mil reais* antes de render.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "3 taxas que você não vê"
+    },
+    {
+     "tipo": "particulas",
+     "efeito": "brilho",
+     "x": 820,
+     "y": 640,
+     "raio": 220,
+     "n": 10,
+     "em": 0
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "TAXA 1",
+       "valor": "?",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "TAXA 2",
+       "valor": "?",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "TAXA 3",
+       "valor": "R$ 1.000",
+       "nota": "no 1º dia",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ],
+     "largura": 880
+    },
+    {
+     "tipo": "steady",
+     "pose": "P36",
+     "x": 280,
+     "base": 1190,
+     "altura": 300,
+     "anim": "treme"
+    },
+    {
+     "tipo": "selo",
+     "texto": "Antes de render!",
+     "cor": "vermelho",
+     "x": 700,
+     "y": 1020,
+     "em": 0,
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "fala": "Nenhuma chega como boleto. Não é quanto rende. É *quanto sobra*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "3 taxas que você não vê"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "TAXA 1",
+       "valor": "?",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "TAXA 2",
+       "valor": "?",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "TAXA 3",
+       "valor": "R$ 1.000",
+       "nota": "no 1º dia",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ],
+     "largura": 880
+    },
+    {
+     "tipo": "steady",
+     "pose": "P32",
+     "x": 260,
+     "base": 1190,
+     "altura": 250,
+     "em": 0
+    },
+    {
+     "tipo": "texto",
+     "texto": "Não é quanto rende. É quanto sobra.",
+     "tamanho": 66,
+     "cor": "navy",
+     "y": 850,
+     "em": 4
+    },
+    {
+     "tipo": "selo",
+     "texto": "Sem boleto",
+     "x": 780,
+     "y": 1010,
+     "em": 1
+    }
+   ],
+   "pausa": 0.1
+  },
+  {
+   "fala": "Um: *custódia* do Tesouro, *zero vírgula vinte* por cento ao ano, cobrada na venda.",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "3 taxas que você não vê",
+     "itens": [
+      "Custódia do Tesouro"
+     ],
+     "total": 3,
+     "y": 100,
+     "em_itens": [
+      2
+     ]
+    },
+    {
+     "tipo": "texto",
+     "texto": "0,20% ao ano",
+     "tamanho": 130,
+     "cor": "navy",
+     "y": 690,
+     "em": 4
+    },
+    {
+     "tipo": "steady",
+     "pose": "P28",
+     "x": 540,
+     "base": 1190,
+     "altura": 320,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "Em cinquenta mil no IPCA+, uns *cem reais* por ano. No Selic, só *acima de dez mil*.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "3 taxas que você não vê",
+     "itens": [
+      "Custódia do Tesouro"
+     ],
+     "total": 3,
+     "y": 100
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 100,
+     "prefixo": "R$ ",
+     "casas": 0,
+     "rotulo": "por ano, em R$ 50 mil (IPCA+)",
+     "y": 700,
+     "em": 0
+    },
+    {
+     "tipo": "texto",
+     "texto": "Tesouro Selic: só acima\nde R$ 10 mil (≈ R$ 80)",
+     "tamanho": 56,
+     "cor": "gold",
+     "y": 950,
+     "em": 9
+    },
+    {
+     "tipo": "steady",
+     "pose": "P12",
+     "x": 930,
+     "base": 1190,
+     "altura": 230,
+     "em": 3
+    }
+   ],
+   "pausa": 0.1
+  },
+  {
+   "fala": "Dois: *taxa de performance*. O fundo rendeu *dezesseis por cento*; o CDI, *treze vírgula sessenta e cinco*.",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "3 taxas que você não vê",
+     "itens": [
+      "Custódia do Tesouro",
+      "Taxa de performance"
+     ],
+     "total": 3,
+     "y": 100,
+     "em_itens": [
+      1
+     ]
+    },
+    {
+     "tipo": "cards",
+     "meio": "x",
+     "y": 720,
+     "itens": [
+      {
+       "rotulo": "FUNDO",
+       "valor": "16%",
+       "nota": "no ano",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "CDI",
+       "valor": "13,65%",
+       "nota": "no ano",
+       "cor": "verde"
+      }
+     ],
+     "em": 4,
+     "largura": 900
+    },
+    {
+     "tipo": "steady",
+     "pose": "P03",
+     "x": 540,
+     "base": 1190,
+     "altura": 260,
+     "em": 0
+    },
+    {
+     "tipo": "selo",
+     "texto": "Meta = CDI",
+     "cor": "navy",
+     "x": 800,
+     "y": 1050,
+     "em": 9
+    }
+   ]
+  },
+  {
+   "fala": "Sobram *dois vírgula trinta e cinco pontos*. O gestor leva *vinte por cento*.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "3 taxas que você não vê",
+     "itens": [
+      "Custódia do Tesouro",
+      "Taxa de performance"
+     ],
+     "total": 3,
+     "y": 100
+    },
+    {
+     "tipo": "cards",
+     "meio": "x",
+     "y": 720,
+     "itens": [
+      {
+       "rotulo": "FUNDO",
+       "valor": "16%",
+       "nota": "no ano",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "CDI",
+       "valor": "13,65%",
+       "nota": "no ano",
+       "cor": "verde"
+      }
+     ],
+     "largura": 900
+    },
+    {
+     "tipo": "selo",
+     "texto": "Sobra: 2,35%",
+     "cor": "verde",
+     "x": 540,
+     "y": 1000,
+     "em": 0
+    },
+    {
+     "tipo": "texto",
+     "texto": "20% disso = 0,47%",
+     "tamanho": 66,
+     "cor": "vermelho",
+     "y": 1140,
+     "em": 7
+    },
+    {
+     "tipo": "steady",
+     "pose": "P09",
+     "x": 960,
+     "base": 1200,
+     "altura": 230,
+     "em": 4
+    }
+   ]
+  },
+  {
+   "fala": "Em cinquenta mil, são *duzentos e trinta e cinco reais*, direto da cota.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "3 taxas que você não vê",
+     "itens": [
+      "Custódia do Tesouro",
+      "Taxa de performance"
+     ],
+     "total": 3,
+     "y": 100
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 235,
+     "prefixo": "R$ ",
+     "casas": 0,
+     "rotulo": "saem da cota, em R$ 50 mil",
+     "y": 640,
+     "em": 0
+    },
+    {
+     "tipo": "dinheiro",
+     "de": [
+      700,
+      1000
+     ],
+     "para": [
+      940,
+      1150
+     ],
+     "img": "O03",
+     "some": true,
+     "em": 9
+    },
+    {
+     "tipo": "steady",
+     "pose": "P20",
+     "x": 260,
+     "base": 1190,
+     "altura": 320,
+     "em": 10
+    }
+   ],
+   "pausa": 0.1
+  },
+  {
+   "fala": "Três, a que mais pega: a *taxa de carregamento* da previdência.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "3 taxas que você não vê",
+     "itens": [
+      "Custódia do Tesouro",
+      "Taxa de performance",
+      "Taxa de carregamento"
+     ],
+     "total": 3,
+     "y": 100,
+     "em_itens": [
+      6
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P31",
+     "x": 540,
+     "base": 1180,
+     "altura": 430,
+     "em": 0,
+     "anim": "treme"
+    },
+    {
+     "tipo": "selo",
+     "texto": "Pegadinha",
+     "x": 540,
+     "y": 600,
+     "em": 3,
+     "impacto": true
+    }
+   ],
+   "pausa": 0.35
+  },
+  {
+   "fala": "Sai do *aporte*: de cinquenta mil, só *quarenta e nove mil* rendem.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "3 taxas que você não vê",
+     "itens": [
+      "Custódia do Tesouro",
+      "Taxa de performance",
+      "Taxa de carregamento"
+     ],
+     "total": 3,
+     "y": 100
+    },
+    {
+     "tipo": "contador",
+     "id": "saldo",
+     "de": 50000,
+     "ate": 49000,
+     "prefixo": "R$ ",
+     "rotulo": "começa a render",
+     "x": 540,
+     "y": 700,
+     "tamanho": 110,
+     "em": 2
+    },
+    {
+     "tipo": "dinheiro",
+     "de": [
+      760,
+      1000
+     ],
+     "para": [
+      920,
+      1150
+     ],
+     "img": "O03",
+     "some": true,
+     "em": 2
+    },
+    {
+     "tipo": "steady",
+     "pose": "P36",
+     "x": 260,
+     "base": 1190,
+     "altura": 340,
+     "em": 7
+    }
+   ]
+  },
+  {
+   "fala": "*Mil reais* a menos no dia um. Tem plano que *não cobra*.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "3 taxas que você não vê",
+     "itens": [
+      "Custódia do Tesouro",
+      "Taxa de performance",
+      "Taxa de carregamento"
+     ],
+     "total": 3,
+     "y": 100
+    },
+    {
+     "tipo": "contador",
+     "id": "saldo",
+     "de": 49000,
+     "ate": 49000,
+     "prefixo": "R$ ",
+     "rotulo": "começa a render",
+     "x": 540,
+     "y": 700,
+     "tamanho": 110
+    },
+    {
+     "tipo": "selo",
+     "texto": "−R$ 1.000 (2%)",
+     "cor": "vermelho",
+     "x": 540,
+     "y": 920,
+     "em": 1
+    },
+    {
+     "tipo": "texto",
+     "texto": "Existe plano com taxa zero",
+     "tamanho": 60,
+     "cor": "gold",
+     "y": 1090,
+     "em": 7
+    }
+   ]
+  },
+  {
+   "fala": "Pergunte: qual a taxa, *sobre o quê* incide e *quando* sai?",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Antes de aplicar",
+     "cor": "gold"
+    },
+    {
+     "tipo": "lista",
+     "y": 440,
+     "itens": [
+      {
+       "texto": "Qual é a taxa?",
+       "cor": "verde",
+       "em": 1
+      },
+      {
+       "texto": "Sobre o quê: saldo, lucro, aporte?",
+       "cor": "verde",
+       "em": 4
+      },
+      {
+       "texto": "Quando sai: dia, venda, aporte?",
+       "cor": "verde",
+       "em": 7
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P09",
+     "x": 540,
+     "base": 1190,
+     "altura": 300,
+     "em": 0
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Qual delas pegou você? Comenta *um*, *dois* ou *três*.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "3 taxas que você não vê"
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "CUSTÓDIA",
+       "valor": "R$ 100",
+       "nota": "por ano",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "PERFORMANCE",
+       "valor": "R$ 235",
+       "nota": "da cota",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "CARREGAMENTO",
+       "valor": "R$ 1.000",
+       "nota": "no 1º dia",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ],
+     "largura": 880
+    },
+    {
+     "tipo": "steady",
+     "pose": "P04",
+     "x": 540,
+     "base": 1190,
+     "altura": 300
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money.",
+   "visual": [
+    {
+     "tipo": "marca",
+     "y": 560
+    },
+    {
+     "tipo": "steady",
+     "pose": "P10",
+     "altura": 330,
+     "base": 1180
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "ficha": {
+  "formato": "carrossel (Instagram) + lista (TikTok)",
+  "decisao": "Onde aplicar sabendo quanto cada produto cobra: Tesouro Direto (custódia), fundo com taxa de performance e previdência com taxa de carregamento",
+  "pegadinha": "A taxa de carregamento sai do aporte, antes de investir: de R$ 50 mil, só R$ 49 mil começam a render (2%), e isso não aparece como cobrança",
+  "valor_exemplo": "R$ 50 mil em cada exemplo, hipotético. Custódia B3 de 0,20% a.a. pro rata sobre o saldo (Tesouro IPCA+/Prefixado; no Tesouro Selic só sobre o que passa de R$ 10 mil) ≈ R$ 100 no ano. Performance: fundo rendeu 16% no ano, CDI 13,65% (Selic 13,75%, Copom 09/12/2026), excedente 2,35 p.p., 20% disso = 0,47% = R$ 235 (simplificado, sem IR, taxa de adm. e linha d'água). Carregamento de 2% num aporte de R$ 50 mil = R$ 1.000",
+  "quem_perde": "Quem aplica sem perguntar a taxa: R$ 100 por ano no Tesouro, R$ 235 no fundo e R$ 1.000 logo no aporte da previdência, nos exemplos",
+  "conta_visual": "Cards 'TAXA 1 ?', 'TAXA 2 ?', 'TAXA 3 R$ 1.000'; número correndo até R$ 100 (custódia) e R$ 235 (performance); contador de R$ 50.000 caindo para R$ 49.000 com o dinheiro saindo (carregamento)",
+  "regra": "Antes de aplicar, 3 perguntas: qual é a taxa? sobre o quê ela incide (saldo, lucro ou aporte)? quando ela sai (todo dia, na venda ou no aporte)?",
+  "frase_compartilhavel": "Não é quanto rende. É quanto sobra.",
+  "pergunta_final": "Qual dessas você já pagou sem saber? Comenta 1, 2 ou 3",
+  "fontes": [
+   "https://b3.com.br/pt_br/produtos-e-servicos/tarifas/tarifas-de-tesouro-direto/ (custódia 0,20% a.a., provisionada diariamente, descontada na venda, no vencimento ou no cupom, pro rata; Tesouro Selic isento até R$ 10 mil por CPF; consultado em 24/12/2026)",
+   "https://www.suno.com.br/artigos/taxa-de-performance/ (performance tradicional de 20% sobre o que excede o benchmark, provisionada na cota; consultado em 24/12/2026)",
+   "https://www.suno.com.br/artigos/taxa-de-carregamento (carregamento incide sobre o aporte e/ou resgate, até ~5%, opcional, existem planos sem; consultado em 24/12/2026)",
+   "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/ (Selic 13,75%, Copom 09/12/2026; consultado em 24/12/2026)",
+   "https://brapi.dev/mercado/indicadores/cdi (CDI 13,65% a.a. em 22/12/2026; consultado em 24/12/2026)"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "3 taxas que<br>você paga sem ver",
+   "sub": "A 3ª leva R$ 1.000 antes<br>de render um centavo.",
+   "category": "conceito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Taxas sem boleto",
+   "big": "Sem boleto",
+   "sub": "Por que você não vê",
+   "bullets": [
+    "Nenhuma vem como boleto ou débito à parte",
+    "Saem da cota, na venda ou do aporte",
+    "O app já mostra o valor descontado",
+    "Exemplos hipotéticos com R$ 50 mil"
+   ],
+   "quote": "Não é quanto rende.<br>É quanto sobra."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Taxas sem boleto",
+   "big": "0,20%",
+   "sub": "1. Custódia do Tesouro",
+   "bullets": [
+    "Cobrada pela B3, ao ano, sobre o saldo",
+    "Sai na venda, no vencimento ou nos juros",
+    "R$ 50 mil: cerca de R$ 100 por ano",
+    "Tesouro Selic: só acima de R$ 10 mil"
+   ],
+   "quote": "Pequena,<br>mas todo ano."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Taxas sem boleto",
+   "big": "20%",
+   "sub": "2. Taxa de performance",
+   "bullets": [
+    "Parte do que o fundo rende acima do CDI",
+    "Fundo 16%, CDI 13,65%: sobra 2,35%",
+    "20% dessa sobra: R$ 235 em R$ 50 mil",
+    "Sai da cota: você só vê o líquido"
+   ],
+   "quote": "Só cobra quando ganha.<br>Mas cobra."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Taxas sem boleto",
+   "big": "R$ 1.000",
+   "sub": "3. Taxa de carregamento",
+   "bullets": [
+    "Previdência: sai do aporte, na entrada",
+    "2% de R$ 50 mil = R$ 1.000",
+    "Só R$ 49 mil começam a render",
+    "Existe plano com taxa zero"
+   ],
+   "quote": "Esse dinheiro nunca<br>chega a render."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Taxas sem boleto",
+   "big": "3 perguntas",
+   "sub": "Antes de aplicar",
+   "bullets": [
+    "Qual é a taxa?",
+    "Sobre o quê: saldo, lucro ou aporte?",
+    "Quando sai: todo dia, na venda, no aporte?"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>qual dessas você já pagou<br>sem saber? 1, 2 ou 3"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "O que importa é o que sobra",
+   "Carregamento sai do aporte",
+   "Pergunte: quanto e sobre o quê?"
+  ]
+ }
+}

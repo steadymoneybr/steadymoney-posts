@@ -132,7 +132,7 @@ class Cards(El):
     def __init__(s, e):
         super().__init__(e); it = e['itens']; n = len(it)
         gap = 110 if e.get('meio') and n == 2 else 30
-        cw = int(min(420, (1000 - gap * (n - 1)) / n)); ch = e.get('altura', 330 if n <= 2 else 280)
+        cw = int(min(420, (e.get('largura', 1000) - gap * (n - 1)) / n)); ch = e.get('altura', 330 if n <= 2 else 280)  # largura: total da fileira (padrão 1000)
         s.cards = []
         for c in it:
             im, d = adesivo(cw, ch, WHITE)
@@ -1104,15 +1104,19 @@ def legenda_karaoke(bl, atual):
     """Trecho inteiro na tela com a palavra falada agora em amarelo e levemente maior (como a fazenda de patos)."""
     toks = [(w.upper().rstrip(':;'), h) for _, (w, h) in bl]
     size = 96; f = A(size)
-    while size > 56 and tw(' '.join(t for t, _ in toks), f) > 980: size -= 4; f = A(size)
-    sp = tw(' ', f); tot = sum(tw(t, f) for t, _ in toks) + sp * (len(toks) - 1)
+    larg = lambda f, size: sum(tw(t, A(int(size * 1.08))) for t, _ in toks) + (tw(' ', f) + int(size * 0.14)) * (len(toks) - 1)
+    while size > 56 and larg(f, size) > 980: size -= 4; f = A(size)
+    sp = tw(' ', f) + int(size * 0.14)  # folga: o contorno não cola na vizinha
+    fa = A(int(size * 1.08))
+    slot = [tw(t, fa) for t, _ in toks]  # cada palavra reserva a largura da versão ampliada: espaço igual dos dois lados
+    tot = sum(slot) + sp * (len(toks) - 1)
     im = Image.new('RGBA', (int(tot + 60), int(size * 2.0)), (0, 0, 0, 0)); d = ImageDraw.Draw(im); x = 30
     for j, (t, h) in enumerate(toks):
         on = j == atual
-        ff = A(int(size * 1.08)) if on else f
-        d.text((x + tw(t, f) / 2, size * 1.0), t, font=ff, fill=(GOLD_L if (on or h) else WHITE) + (255,), anchor='mm',
+        ff = fa if on else f
+        d.text((x + slot[j] / 2, size * 1.0), t, font=ff, fill=(GOLD_L if (on or h) else WHITE) + (255,), anchor='mm',
                stroke_width=9, stroke_fill=NAVY + (255,))
-        x += tw(t, f) + sp
+        x += slot[j] + sp
     return im
 
 
