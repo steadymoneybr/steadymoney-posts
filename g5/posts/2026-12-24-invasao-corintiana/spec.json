@@ -1,0 +1,73 @@
+{
+ "formato": "curiosidade",
+ "pilar": "ABSURDO",
+ "tag": "Absurdo",
+ "vtag": "Absurdo",
+ "vfoot": "Invasão Corintiana, 1976",
+ "kicker": "Invasão Corintiana · 1976",
+ "hook": "70 mil<br>corintianos<br>no Rio.",
+ "hook_size": 175,
+ "lead": "Semifinal do Brasileirão de 1976, na casa do Fluminense. A Fiel saiu de São Paulo e tomou o Maracanã.",
+ "date": "24.12.2026",
+ "source": "Itatiaia / Goal / Jornal de Brasília / Meu Timão",
+ "slides": [
+  {
+   "tag": "1 de 4 · O jogo",
+   "big": "1976",
+   "title": "Fluminense x Corinthians",
+   "text": "Semifinal do Brasileirão, 5 de dezembro de 1976. Jogo único no Maracanã, a casa do Fluminense."
+  },
+  {
+   "tag": "2 de 4 · A invasão",
+   "big": "70 mil",
+   "title": "corintianos no Rio",
+   "text": "Saíram de São Paulo em comboio pela Via Dutra. Mais de 70 mil, segundo o Almanaque do Timão."
+  },
+  {
+   "tag": "3 de 4 · O público",
+   "big": "146.043",
+   "title": "pagantes no Maracanã",
+   "text": "Público oficial do jogo. Na época, o Corinthians estava havia 22 anos sem ganhar um título."
+  },
+  {
+   "tag": "4 de 4 · O desfecho",
+   "big": "4x1",
+   "title": "nos pênaltis",
+   "text": "Depois do 1 a 1 (Pintinho para o Flu, Ruço para o Timão), o goleiro Tobias brilhou e o Corinthians foi à final."
+  }
+ ],
+ "cta": "Fla ou Timão: qual torcida repete isso hoje?",
+ "beats": [
+  {
+   "big": "70 MIL<br>CORINTIANOS",
+   "small": "invadiram o Rio.",
+   "dur": 2.0,
+   "size": 165
+  },
+  {
+   "big": "NA CASA<br>DO FLU",
+   "small": "Maracanã, semifinal do Brasileirão de 1976",
+   "dur": 2.0,
+   "size": 220
+  },
+  {
+   "big": "146.043<br>PAGANTES",
+   "small": "Uns 70 mil eram corintianos",
+   "dur": 2.0,
+   "size": 190
+  },
+  {
+   "big": "4 A 1<br>NOS PÊNALTIS",
+   "small": "Depois do 1 a 1. Timão na final.",
+   "dur": 2.0,
+   "size": 165
+  },
+  {
+   "big": "FLA OU<br>TIMÃO?",
+   "small": "Qual torcida repete isso hoje?",
+   "dur": 2.0,
+   "size": 240
+  }
+ ],
+ "theme": "laranja"
+}
