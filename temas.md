@@ -74,7 +74,7 @@ Ao criar tema novo, escreva no título o **gancho com o número** (ex.: "Vendeu 
 | 58 | LCI/LCA com IR em 2027: correr pra garantir isenção ou esperar taxa melhor? (confirmar a regra vigente antes) | Renda Fixa | confronto | publicado 2026-12-20 |
 | 59 | FII pagou 1,2% no mês: renda ou parte do seu próprio dinheiro de volta? (amortização x rendimento) | Fundos Imobiliários | mito | pendente |
 | 60 | Onde deixar o 13º: Tesouro Selic, caixinha ou poupança? Quanto cada um rende no mês, líquido | Renda Fixa | confronto | pendente |
-| 61 | PGBL no fim do ano: desconto no IR de verdade ou só pra quem faz a declaração completa? | Previdência Privada | mito | pendente |
+| 61 | PGBL no fim do ano: desconto no IR de verdade ou só pra quem faz a declaração completa? | Previdência Privada | mito | publicado 2026-12-25 |
 | 62 | Comprar a ação antes do dividendo dá lucro? (data-com e o preço que cai no dia seguinte) | Como Comprar uma Ação na B3 | mito | pendente |
 | 63 | Fundo de renda fixa com taxa de 2% ao ano x Tesouro Selic: quem entrega mais em 5 anos? | Finanças Intermediário | confronto | pendente |
 | 64 | Resgatou o CDB com 20 dias: o IOF levou quanto do rendimento? (liquidez diária x IOF) | Renda Fixa | mito | pendente |

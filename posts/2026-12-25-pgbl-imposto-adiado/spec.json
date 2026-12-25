@@ -1,0 +1,79 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "PGBL: R$ 3.300<br>a menos de IR?",
+   "sub": "E depois a Receita cobra<br>R$ 4.200 no resgate?",
+   "category": "mito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — PGBL no fim do ano",
+   "big": "R$ 3.300",
+   "sub": "A promessa",
+   "bullets": [
+    "Renda de R$ 100 mil por ano",
+    "Abate até 12%: R$ 12 mil",
+    "Na faixa de 27,5%: R$ 3.300",
+    "Só na declaração completa"
+   ],
+   "quote": "Parece desconto.<br>Não é."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — PGBL no fim do ano",
+   "big": "Valor inteiro",
+   "sub": "A pegadinha",
+   "bullets": [
+    "No resgate, o IR vem sobre tudo",
+    "Aporte + rendimento",
+    "Não só sobre o lucro"
+   ],
+   "quote": "A Receita não deu desconto.<br>Só adiou."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — PGBL no fim do ano",
+   "big": "-R$ 900",
+   "sub": "Resgate antes de 2 anos",
+   "bullets": [
+    "Regressiva: 35% de R$ 12 mil",
+    "IR no resgate: R$ 4.200",
+    "Progressiva, mesma renda: 0 a 0"
+   ],
+   "quote": "Sem contar o rendimento<br>nem as taxas."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — PGBL no fim do ano",
+   "big": "+R$ 2.100",
+   "sub": "Mais de 10 anos",
+   "bullets": [
+    "Regressiva cai para 10%",
+    "IR no resgate: R$ 1.200",
+    "Sobram R$ 2.100 do benefício"
+   ],
+   "quote": "PGBL não dá desconto.<br>Ele adia o imposto."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — PGBL no fim do ano",
+   "big": "Antes do aporte",
+   "sub": "3 perguntas",
+   "bullets": [
+    "Faz a declaração completa?",
+    "Contribui pro INSS?",
+    "Mais de 4 anos na regressiva?"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>já colocou dinheiro no PGBL<br>só pelo desconto? SIM ou NÃO"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "PGBL não dá desconto: adia",
+   "IR no resgate sobre o total",
+   "Resgate cedo: -R$ 900"
+  ]
+ }
+}

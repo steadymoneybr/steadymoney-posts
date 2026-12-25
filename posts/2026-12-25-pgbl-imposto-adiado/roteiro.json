@@ -1,0 +1,704 @@
+{
+ "titulo": "PGBL: R$ 3.300 a menos de IR?",
+ "category": "mito",
+ "tag": "Educação Financeira",
+ "legenda": {
+  "estilo": "karaoke",
+  "palavras": 3
+ },
+ "ficha": {
+  "formato": "episodio",
+  "decisao": "Aportar R$ 12 mil no PGBL antes do fim do ano para pagar R$ 3.300 a menos de IR e resgatar o dinheiro no ano que vem",
+  "pegadinha": "PGBL não dá desconto, adia o imposto: no resgate, o IR incide sobre o valor inteiro (aporte + rendimento), não só sobre o rendimento. Resgatando cedo, o 'desconto' volta todo para a Receita (progressiva) ou vira prejuízo (regressiva, 35% até 2 anos)",
+  "valor_exemplo": "Renda tributável de R$ 100 mil por ano (acima de R$ 88,2 mil, sem a redução da Lei 15.270; faixa de 27,5%), declaração completa, contribui para o INSS. Aporte = 12% = R$ 12.000. IR a menos = 27,5% x 12.000 = R$ 3.300. Resgate antes de 2 anos, sem contar rendimento nem taxas: regressiva 35% x 12.000 = R$ 4.200 (prejuízo de R$ 900); progressiva: resgate soma à renda, 27,5% x 12.000 = R$ 3.300 (zero a zero). Mais de 10 anos na regressiva: 10% x 12.000 = R$ 1.200 (sobram R$ 2.100 do benefício, sem contar o rendimento, que também paga 10%)",
+  "quem_perde": "Steady, que ia resgatar no ano seguinte: devolve os R$ 3.300 (progressiva) ou paga R$ 900 a mais (regressiva)",
+  "conta_visual": "Calculadora 12.000 x 27,5% = R$ 3.300; calculadora 12.000 x 35% = R$ 4.200; barras R$ 3.300 (ganhou) x R$ 4.200 (devolveu) com selo -R$ 900; cards progressiva 0 a 0; barras 3.300 x 1.200 com selo +R$ 2.100 depois de 10 anos",
+  "regra": "Antes do aporte, 3 perguntas: faz a declaração completa? Contribui para o INSS (ou regime próprio)? Vai deixar o dinheiro lá mais de 4 anos na tabela regressiva? Se alguma for não, a vantagem some (na regressiva, antes de 4 anos o IR do resgate é 35% ou 30%, igual ou maior que os 27,5% deduzidos; na progressiva, com a mesma renda, fica zero a zero)",
+  "frase_compartilhavel": "PGBL não dá desconto no imposto. Ele adia o imposto.",
+  "pergunta_final": "Já aportou em PGBL só pelo desconto no IR? SIM ou NÃO",
+  "fontes": [
+   "https://www.planalto.gov.br/CCivil_03/_Ato2023-2026/2025/Lei/L15270.htm (Lei 15.270/2025: isenção até R$ 5 mil/mês e redução até R$ 7.350/mês a partir de 2026; conferido em 25/12/2026)",
+   "https://www.migalhas.com.br/depeso/445501/reforma-do-irpf-o-que-muda-em-cada-faixa-de-renda-com-a-lei-15-270-25 (acima de R$ 7.350/mês não há redução; tabela de 7,5% a 27,5% continua; conferido em 25/12/2026)",
+   "https://www.ativovirtual.com.br/avnews/artigos/pgbl-isencao-de-r-5-mil-muda-quem-ganha-com-o-ir (aportes até 31/12/2026 entram na declaração de 2027; dedução de até 12% só na completa; IR do resgate sobre o valor total; conferido em 25/12/2026)",
+   "https://www.mixvale.com.br/2026/11/27/pgbl-deducao-limitada-a-12-da-renda-bruta-tributavel-no-modelo-completo/ (limite de 12% da renda bruta tributável no modelo completo, 27/11/2026)",
+   "https://borainvestir.b3.com.br/objetivos-financeiros/lula-sanciona-lei-que-flexibiliza-escolha-de-tributacao-na-previdencia-privada-e-agora/ (tabela regressiva 35% até 2 anos ... 10% acima de 10 anos; Lei 14.803/2024: escolha da tabela até o 1º resgate; conferido em 25/12/2026)",
+   "https://www.seudinheiro.com/2025/financas-pessoais/previdencia-privada-prazo-para-pagar-menos-imposto-de-renda-e-engordar-a-restituicao-de-ir-em-2026-vai-ate-o-dia-30-mlim/ (instituições costumam encerrar o prazo do aporte antes de 31/12)"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "*Três mil e trezentos* a menos de IR... e depois a Receita cobra *quatro mil e duzentos*?",
+   "cenario": "sala",
+   "luz": "quente",
+   "corte": "suave",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 3.300 a menos de IR?",
+     "cor": "gold"
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "Futuro Leve",
+     "destaque": "-R$ 3.300 NO IR",
+     "cor_destaque": "verde",
+     "linhas": [
+      "PGBL: aporte R$ 12 mil",
+      "Até o fim do ano",
+      "Resgata quando quiser"
+     ],
+     "botao": "QUERO",
+     "id": "anuncio",
+     "x": 720,
+     "y": 760,
+     "altura": 760
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P14",
+     "x": 260,
+     "base": 1180,
+     "altura": 560,
+     "anim": "pula"
+    },
+    {
+     "tipo": "destaque",
+     "x": 720,
+     "y": 665,
+     "largura": 360,
+     "altura": 210,
+     "em": 3
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "E depois, R$ 4.200?",
+     "cor": "vermelho",
+     "x": 270,
+     "y": 440,
+     "alvo": [
+      540,
+      645
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Steady: *cem mil* por ano, declaração *completa* e *INSS* em dia, as condições pra abater.",
+   "cenario": "sala",
+   "luz": "quente",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 100 mil por ano"
+    },
+    {
+     "tipo": "cartao",
+     "nome": "Steady",
+     "sub": "Faixa de 27,5% no IR",
+     "x": 540,
+     "y": 400
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P12",
+     "x": 540,
+     "base": 1215,
+     "altura": 340
+    },
+    {
+     "tipo": "lista",
+     "y": 600,
+     "itens": [
+      {
+       "texto": "Declaração completa",
+       "cor": "verde",
+       "em": 5
+      },
+      {
+       "texto": "INSS em dia",
+       "cor": "verde",
+       "em": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "No *PGBL*, a previdência, ele aporta *doze mil*: doze por cento da renda.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Limite: 12% da renda"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P27",
+     "x": 260,
+     "base": 1190,
+     "altura": 360
+    },
+    {
+     "tipo": "numero",
+     "de": 0,
+     "ate": 12000,
+     "prefixo": "R$ ",
+     "rotulo": "12% de R$ 100 mil",
+     "y": 620,
+     "em": 6
+    },
+    {
+     "tipo": "dinheiro",
+     "de": [
+      360,
+      1000
+     ],
+     "para": [
+      760,
+      700
+     ],
+     "n": 7,
+     "em": 6
+    }
+   ]
+  },
+  {
+   "fala": "Doze mil a menos na base: a *vinte e sete e meio por cento*, três mil e trezentos.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Limite: 12% da renda"
+    },
+    {
+     "tipo": "calculadora",
+     "conta": "12.000 x 27,5%",
+     "resultado": "R$ 3.300",
+     "resultado_em": 14,
+     "x": 720,
+     "y": 720,
+     "altura": 760,
+     "em": 6
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P28",
+     "x": 260,
+     "base": 1180,
+     "altura": 460
+    }
+   ]
+  },
+  {
+   "fala": "O anúncio jura: *precisou, resgata*. E o Steady planeja *resgatar tudo* ano que vem.",
+   "cenario": "sala",
+   "luz": "quente",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Precisou, resgata"
+    },
+    {
+     "tipo": "celular",
+     "modo": "notificacao",
+     "titulo": "Futuro Leve",
+     "destaque": "Resgate livre",
+     "linhas": [
+      "Desconto no IR",
+      "e o dinheiro de volta"
+     ],
+     "x": 790,
+     "y": 760,
+     "altura": 680,
+     "em": 1
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P10",
+     "x": 260,
+     "base": 1180,
+     "altura": 520
+    },
+    {
+     "tipo": "balao",
+     "texto": "Desconto e\ndinheiro de\nvolta? Fácil!",
+     "x": 300,
+     "y": 500,
+     "ponta": "baixo",
+     "cor": "vermelho",
+     "em": 3
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "Resgate em 2027",
+     "cor": "gold",
+     "x": 790,
+     "y": 1160,
+     "alvo": [
+      790,
+      1100
+     ],
+     "em": 9
+    }
+   ]
+  },
+  {
+   "fala": "*Só que* não é desconto: é imposto *adiado*. E no resgate, ele vem sobre o *valor inteiro*.",
+   "luz": "alerta",
+   "corte": "lateral",
+   "min": 4.8,
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "IR sobre o valor inteiro",
+     "cor": "gold"
+    },
+    {
+     "tipo": "selo",
+     "texto": "Pegadinha",
+     "x": 560,
+     "y": 370,
+     "em": 0,
+     "impacto": true
+    },
+    {
+     "tipo": "cards",
+     "meio": "x",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "Ele achava",
+       "valor": "SÓ O LUCRO",
+       "nota": "paga IR",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "No PGBL",
+       "valor": "TUDO",
+       "nota": "R$ 12 mil + rendimento",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ],
+     "em": 9
+    },
+    {
+     "tipo": "destaque",
+     "x": 805,
+     "y": 640,
+     "largura": 450,
+     "altura": 360,
+     "cor": "vermelho",
+     "em": 15
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P36",
+     "x": 200,
+     "base": 1210,
+     "altura": 300,
+     "em": 0
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "O20",
+     "x": 880,
+     "base": 1200,
+     "altura": 300,
+     "em": 5,
+     "impacto": true
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "Imposto adiado",
+     "cor": "vermelho",
+     "x": 600,
+     "y": 1060,
+     "alvo": [
+      820,
+      1050
+     ],
+     "em": 6
+    }
+   ]
+  },
+  {
+   "fala": "Existem duas tabelas de IR no resgate. Na *regressiva*, o imposto cai com o *tempo*.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A tabela regressiva"
+    },
+    {
+     "tipo": "lista",
+     "y": 340,
+     "itens": [
+      {
+       "texto": "Até 2 anos: 35%",
+       "cor": "vermelho",
+       "em": 2
+      },
+      {
+       "texto": "2 a 4 anos: 30%",
+       "cor": "vermelho",
+       "em": 4
+      },
+      {
+       "texto": "4 a 6 anos: 25%",
+       "cor": "verde",
+       "em": 6
+      },
+      {
+       "texto": "6 a 10 anos: 20% e 15%",
+       "cor": "verde",
+       "em": 8
+      },
+      {
+       "texto": "Mais de 10 anos: 10%",
+       "cor": "verde",
+       "em": 10
+      }
+     ]
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P03",
+     "x": 880,
+     "base": 1215,
+     "altura": 230
+    },
+    {
+     "tipo": "destaque",
+     "x": 528,
+     "y": 378,
+     "largura": 960,
+     "altura": 120,
+     "cor": "vermelho",
+     "em": 11
+    }
+   ],
+   "pausa": 0.8
+  },
+  {
+   "fala": "Resgatou antes de *dois anos*? *Trinta e cinco por cento* de doze mil: quatro mil e duzentos.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Resgate antes de 2 anos",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "Tabela regressiva",
+     "cor": "vermelho",
+     "x": 540,
+     "y": 355,
+     "em": 3
+    },
+    {
+     "tipo": "calculadora",
+     "conta": "12.000 x 35%",
+     "resultado": "R$ 4.200",
+     "resultado_em": 13,
+     "x": 720,
+     "y": 820,
+     "altura": 700,
+     "em": 5
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P24",
+     "x": 260,
+     "base": 1180,
+     "altura": 460
+    }
+   ]
+  },
+  {
+   "fala": "Pagou *três mil e trezentos* a menos, devolveu *quatro mil e duzentos*. *Novecentos* de prejuízo.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Sem contar o rendimento"
+    },
+    {
+     "tipo": "barras",
+     "max": 4200,
+     "altura": 460,
+     "y": 1100,
+     "itens": [
+      {
+       "rotulo": "IR a menos",
+       "valor": 3300,
+       "texto": "R$ 3.300",
+       "cor": "verde"
+      },
+      {
+       "rotulo": "IR no resgate",
+       "valor": 4200,
+       "texto": "R$ 4.200",
+       "cor": "vermelho",
+       "em": 8
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "-R$ 900",
+     "cor": "vermelho",
+     "x": 540,
+     "y": 430,
+     "em": 12,
+     "impacto": true,
+     "tamanho": 104
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P13",
+     "x": 950,
+     "base": 620,
+     "altura": 230,
+     "em": 12
+    }
+   ]
+  },
+  {
+   "fala": "Na *progressiva*, com a mesma renda, paga *vinte e sete e meio por cento*. Zero a zero.",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "E na progressiva?"
+    },
+    {
+     "tipo": "cards",
+     "meio": "=",
+     "y": 640,
+     "itens": [
+      {
+       "rotulo": "IR a menos",
+       "valor": "R$ 3.300",
+       "nota": "no aporte",
+       "cor": "verde",
+       "cor_valor": "verde"
+      },
+      {
+       "rotulo": "IR no resgate",
+       "valor": "R$ 3.300",
+       "nota": "27,5%, mesma renda",
+       "cor": "vermelho",
+       "cor_valor": "vermelho",
+       "em": 7
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "0 a 0",
+     "cor": "navy",
+     "x": 600,
+     "y": 950,
+     "em": 12,
+     "impacto": true,
+     "tamanho": 110
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P29",
+     "x": 180,
+     "base": 1200,
+     "altura": 300,
+     "em": 14
+    }
+   ]
+  },
+  {
+   "fala": "Mais de *dez anos* na regressiva: só *dez por cento*, mil e duzentos. *Sobram dois mil e cem*.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Mais de 10 anos",
+     "cor": "verde"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P34",
+     "x": 130,
+     "base": 1100,
+     "altura": 300
+    },
+    {
+     "tipo": "barras",
+     "max": 3300,
+     "altura": 440,
+     "y": 1100,
+     "largura": 560,
+     "itens": [
+      {
+       "rotulo": "IR a menos",
+       "valor": 3300,
+       "texto": "R$ 3.300",
+       "cor": "verde"
+      },
+      {
+       "rotulo": "IR no resgate",
+       "valor": 1200,
+       "texto": "R$ 1.200",
+       "cor": "navy",
+       "em": 10
+      }
+     ]
+    },
+    {
+     "tipo": "selo",
+     "texto": "+R$ 2.100",
+     "cor": "verde",
+     "x": 760,
+     "y": 420,
+     "em": 13,
+     "impacto": true
+    }
+   ],
+   "pausa": 0.6
+  },
+  {
+   "fala": "Guarda isso: PGBL não *dá* desconto no imposto. Ele *adia* o imposto.",
+   "corte": "suave",
+   "min": 3.6,
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Guarda essa frase",
+     "cor": "gold"
+    },
+    {
+     "tipo": "texto",
+     "texto": "PGBL não dá\ndesconto.\nEle ADIA\no imposto.",
+     "tamanho": 96,
+     "y": 600,
+     "em": 2
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P09",
+     "x": 540,
+     "base": 1210,
+     "altura": 300,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "Faz a *completa*? Contribui pro *INSS*? Vai deixar *mais de quatro anos* na regressiva? Senão, a vantagem some.",
+   "min": 6.0,
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Antes do aporte",
+     "cor": "gold"
+    },
+    {
+     "tipo": "lista",
+     "y": 420,
+     "itens": [
+      {
+       "texto": "Faz a declaração completa?",
+       "cor": "verde",
+       "em": 2
+      },
+      {
+       "texto": "Contribui pro INSS?",
+       "cor": "verde",
+       "em": 5
+      },
+      {
+       "texto": "Mais de 4 anos na regressiva?",
+       "cor": "verde",
+       "em": 10
+      }
+     ]
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P25",
+     "x": 820,
+     "base": 1210,
+     "altura": 320,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "E você: já aportou no PGBL *só pelo desconto*? Comenta *sim* ou *não*.",
+   "cenario": "sala",
+   "luz": "quente",
+   "corte": "suave",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "R$ 3.300 a menos de IR?",
+     "cor": "gold"
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "Futuro Leve",
+     "destaque": "-R$ 3.300 NO IR",
+     "cor_destaque": "verde",
+     "linhas": [
+      "PGBL: aporte R$ 12 mil",
+      "Até o fim do ano",
+      "Resgata quando quiser"
+     ],
+     "botao": "QUERO",
+     "x": 720,
+     "y": 760,
+     "altura": 760
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P14",
+     "x": 260,
+     "base": 1180,
+     "altura": 560,
+     "anim": "pula"
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money pra aprender mais.",
+   "visual": [
+    {
+     "tipo": "marca"
+    },
+    {
+     "tipo": "personagem",
+     "quem": "steady",
+     "pose": "P30",
+     "x": 180,
+     "base": 720,
+     "altura": 300
+    }
+   ]
+  }
+ ]
+}
