@@ -1,0 +1,112 @@
+{
+ "formato": "curiosidade",
+ "pilar": "QUEM É MAIOR?",
+ "tag": "Duelo de times",
+ "vtag": "Quem é maior?",
+ "vfoot": "Quem é maior?",
+ "kicker": "Quem é maior?",
+ "hook": "Flamengo 81<br>ou<br>Flamengo 2019?",
+ "hook_size": 165,
+ "lead": "Os dois times que deram a Libertadores ao Flamengo, lado a lado em três números e uma coincidência. Quem decide é você.",
+ "date": "25.12.2026",
+ "source": "Goal / SI / FIFA / Wikipedia / Revista Oeste",
+ "slides": [
+  {
+   "tag": "1 de 4 · Libertadores",
+   "duelo": {
+    "a": "11",
+    "b": "9",
+    "na": "1981",
+    "nb": "2019",
+    "sa": "Zico",
+    "sb": "Gabigol"
+   },
+   "title": "Gols do artilheiro da Libertadores",
+   "text": "Os dois foram artilheiros da competição no ano do título. Zico fez 4 só na final."
+  },
+  {
+   "tag": "2 de 4 · A final",
+   "duelo": {
+    "a": "3",
+    "b": "1",
+    "na": "1981",
+    "nb": "2019",
+    "sa": "x Cobreloa",
+    "sb": "x River"
+   },
+   "title": "Jogos na final da Libertadores",
+   "text": "Em 1981, precisou de desempate em Montevidéu. Em 2019, final única em Lima: virada com 2 gols de Gabigol no fim."
+  },
+  {
+   "tag": "3 de 4 · Mundial",
+   "duelo": {
+    "a": "3",
+    "b": "0",
+    "na": "1981",
+    "nb": "2019",
+    "sa": "Tóquio",
+    "sb": "Doha"
+   },
+   "title": "Gols no Liverpool no Mundial",
+   "text": "Em 1981, 3 a 0 e título mundial. Em 2019, derrota por 1 a 0, gol de Firmino na prorrogação."
+  },
+  {
+   "tag": "4 de 4 · Coincidência",
+   "big": "23/11",
+   "title": "o dia das duas Libertadores",
+   "text": "O título de 1981 e o de 2019 saíram no mesmo dia do ano: 23 de novembro, com 38 anos de diferença."
+  }
+ ],
+ "cta": "81 ou 2019?",
+ "beats": [
+  {
+   "big": "FLAMENGO 81<br>OU 2019?",
+   "small": "Quem é maior? Você decide.",
+   "dur": 2.0,
+   "size": 170
+  },
+  {
+   "label": "Artilheiro da Libertadores",
+   "duelo": {
+    "a": "11",
+    "b": "9",
+    "na": "Zico 81",
+    "nb": "Gabi 19"
+   },
+   "size": 300,
+   "small": "gols no ano do título",
+   "dur": 2.0
+  },
+  {
+   "label": "Final da Libertadores",
+   "duelo": {
+    "a": "3",
+    "b": "1",
+    "na": "1981",
+    "nb": "2019"
+   },
+   "size": 300,
+   "small": "jogos na final",
+   "dur": 1.9
+  },
+  {
+   "label": "Mundial x Liverpool",
+   "duelo": {
+    "a": "3",
+    "b": "0",
+    "na": "1981",
+    "nb": "2019"
+   },
+   "size": 300,
+   "small": "gols no Liverpool",
+   "dur": 1.9
+  },
+  {
+   "big": "81 OU<br>2019?",
+   "small": "Comenta um só",
+   "dur": 2.0,
+   "size": 240
+  }
+ ],
+ "theme": "azul"
+}
