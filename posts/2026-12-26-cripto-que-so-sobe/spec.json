@@ -1,0 +1,93 @@
+{
+ "ficha": {
+  "formato": "carrossel (Instagram) + lista (TikTok)",
+  "decisao": "Comprar ou não uma moeda/token novo que aparece em anúncio, grupo ou site prometendo alta (pré-venda, airdrop grátis ou gráfico que só sobe)",
+  "pegadinha": "O gráfico que só sobe não é o prêmio, é o sinal: em token com venda bloqueada (honeypot), dá pra comprar mas não dá pra vender, então o preço só sobe. Os R$ 2 mil viram R$ 20 mil na tela, mas pra sacar é R$ 0",
+  "valor_exemplo": "Exemplo hipotético: R$ 2.000 num token que subiu 900% em 3 dias = R$ 20.000 na tela (2.000 x 10). Venda bloqueada: valor que dá pra sacar = R$ 0",
+  "quem_perde": "Quem compra token novo pela promessa ou pelo gráfico: perde os R$ 2 mil inteiros, mesmo vendo R$ 20 mil no app",
+  "regra": "Antes de comprar moeda nova: promete multiplicar? alerta. Pede pra conectar a carteira e aprovar? não assine. Só sobe, sem nenhuma queda? alerta",
+  "frase_compartilhavel": "Se ninguém consegue vender, o preço só sobe.",
+  "pergunta_final": "Já te ofereceram uma moeda que 'só sobe'? Comenta SIM ou NÃO",
+  "fontes": "as mesmas do roteiro.json (ANBIMA 21/12/2026, finst.com, trustwallet.com; consultadas em 26/12/2026)"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "3 sinais de golpe<br>na cripto<br>que só sobe",
+   "sub": "O 3º: R$ 2 mil viram R$ 20 mil<br>na tela. E não dá pra vender.",
+   "category": "golpe"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — Golpe na cripto",
+   "big": "+900%",
+   "sub": "O gráfico que hipnotiza",
+   "bullets": [
+    "Moeda nova: +900% em 3 dias",
+    "Anúncio, grupo ou site te achou",
+    "Promessa: entre agora, antes que suba",
+    "Os 3 sinais a seguir valem pra qualquer uma"
+   ],
+   "quote": "Alta rápida chama<br>quem chega atrasado."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — Golpe na cripto",
+   "big": "10x",
+   "sub": "1. Promete multiplicar",
+   "bullets": [
+    "\"Pré-venda: vai 10x na corretora\"",
+    "Ninguém sabe se uma moeda vai subir",
+    "Inflam o preço e vendem no topo",
+    "Quem entrou depois fica com a queda"
+   ],
+   "quote": "Quem promete 10x<br>quer vender pra você."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — Golpe na cripto",
+   "big": "Grátis?",
+   "sub": "2. Airdrop que pede aprovação",
+   "bullets": [
+    "\"Ganhe tokens: conecte sua carteira\"",
+    "Depois pede pra aprovar uma transação",
+    "Aprovar pode liberar seus tokens",
+    "Prêmio que você não pediu: desconfie"
+   ],
+   "quote": "Grátis que pede<br>assinatura não é grátis."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — Golpe na cripto",
+   "big": "R$ 0",
+   "sub": "3. Só sobe (a pegadinha)",
+   "bullets": [
+    "R$ 2 mil viram R$ 20 mil na tela",
+    "Na hora de vender, o botão trava",
+    "Dá pra comprar, mas não dá pra vender",
+    "Exemplo hipotético: subiu 900% em 3 dias"
+   ],
+   "quote": "Se ninguém consegue vender,<br>o preço só sobe."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — Golpe na cripto",
+   "big": "3 alertas",
+   "sub": "Antes de comprar moeda nova",
+   "bullets": [
+    "Promete multiplicar? Alerta",
+    "Pede pra aprovar? Não assine",
+    "Só sobe, sem queda? Alerta"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>já te ofereceram uma moeda<br>que \"só sobe\"? SIM ou NÃO"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Promessa de 10x é isca",
+   "Grátis que pede aprovação: não",
+   "Se ninguém vende, só sobe"
+  ]
+ }
+}

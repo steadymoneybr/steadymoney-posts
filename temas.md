@@ -59,7 +59,7 @@ Ao criar tema novo, escreva no título o **gancho com o número** (ex.: "Vendeu 
 | 43 | Golpe da taxa pra liberar saque | Como Comprar uma Ação na B3 | golpe | publicado 2026-12-18 |
 | 44 | Juro nominal x juro real | Renda Fixa | confronto | publicado 2026-12-11 |
 | 45 | Quem investe pouco não precisa declarar no IR? | Finanças Intermediário | mito | pendente |
-| 46 | Golpe do airdrop e da cripto que "só sobe" | Criptomoedas | golpe | pendente |
+| 46 | Golpe do airdrop e da cripto que "só sobe" (feito como lista: "3 sinais de golpe na cripto que só sobe: R$ 2 mil viram R$ 20 mil na tela e não dá pra vender") | Criptomoedas | golpe | publicado 2026-12-26 |
 | 47 | Ação x FII: dono de empresa ou de imóvel | Fundos Imobiliários | confronto | publicado 2026-12-16 |
 | 48 | Ação que caiu muito está barata? | Como Comprar uma Ação na B3 | mito | publicado 2026-12-08 |
 | 49 | Golpe do boleto falso | Finanças Básico | golpe | publicado 2026-12-10 |

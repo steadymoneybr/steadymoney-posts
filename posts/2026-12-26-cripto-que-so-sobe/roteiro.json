@@ -1,0 +1,715 @@
+{
+ "titulo": "3 sinais de golpe na cripto que só sobe",
+ "category": "golpe",
+ "tag": "Educação Financeira",
+ "ficha": {
+  "formato": "lista",
+  "decisao": "Comprar ou não uma moeda/token novo que aparece em anúncio, grupo ou site prometendo alta (pré-venda, airdrop grátis ou gráfico que só sobe)",
+  "pegadinha": "O gráfico que só sobe não é o prêmio, é o sinal: em token com venda bloqueada (honeypot), dá pra comprar mas não dá pra vender, então o preço só sobe. Os R$ 2 mil viram R$ 20 mil na tela, mas pra sacar é R$ 0",
+  "valor_exemplo": "Exemplo hipotético: R$ 2.000 num token que subiu 900% em 3 dias = R$ 20.000 na tela (2.000 x 10). Como a venda está bloqueada, o valor que dá pra sacar é R$ 0. A promessa de '10x' da pré-venda é o mesmo multiplicador (900% de alta = 10 vezes)",
+  "quem_perde": "Quem compra token novo pela promessa ou pelo gráfico: perde os R$ 2 mil inteiros, mesmo vendo R$ 20 mil no app",
+  "conta_visual": "Cards '+900%', 'R$ 20 mil na tela', 'R$ 0 pra sacar'; contador de R$ 2.000 subindo até R$ 20.000; botão VENDER travando com cadeado; linha de preço subindo e despencando no pump and dump",
+  "regra": "Antes de comprar moeda nova: promete multiplicar? alerta. Pede pra conectar a carteira e aprovar? não assine. Só sobe, sem nenhuma queda? alerta",
+  "frase_compartilhavel": "Se ninguém consegue vender, o preço só sobe.",
+  "pergunta_final": "Já te ofereceram uma moeda que 'só sobe'? Comenta SIM ou NÃO",
+  "fontes": [
+   "https://www.anbima.com.br/pt_br/noticias/lancamos-guia-para-prevencao-de-fraudes-no-mercado-de-ativos-virtuais.htm (guia da ANBIMA para prevenção de fraudes em ativos virtuais, 21/12/2026: pump and dump = elevar artificialmente o preço para vender depois; manipulação por redes sociais e influenciadores; consultado em 26/12/2026)",
+   "https://finst.com/pt/learn/articles/what-is-a-honeypot (honeypot: token que se compra mas não se consegue vender; volume falso e subida rápida de preço não realizável; pedido de approval a site desconhecido como alerta; consultado em 26/12/2026)",
+   "https://trustwallet.com/pt-PT/blog/security/como-identificar-e-evitar-golpes-de-carteiras-cripto-em-2025 (airdrops falsos pedem para conectar a carteira ou aprovar transações, que podem esvaziar a carteira; consultado em 26/12/2026)"
+  ]
+ },
+ "legenda": {
+  "estilo": "karaoke",
+  "palavras": 3
+ },
+ "cenas": [
+  {
+   "fala": "Seus *dois mil* viraram *vinte mil* em três dias. E você *não consegue vender*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Golpe na cripto: 3 sinais",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "particulas",
+     "efeito": "brilho",
+     "x": 720,
+     "y": 980,
+     "raio": 150,
+     "n": 8
+    },
+    {
+     "tipo": "cards",
+     "y": 600,
+     "largura": 900,
+     "itens": [
+      {
+       "rotulo": "SUBIU",
+       "valor": "+900%",
+       "nota": "em 3 dias",
+       "cor": "verde",
+       "cor_valor": "verde"
+      },
+      {
+       "rotulo": "NA TELA",
+       "valor": "R$ 20 mil",
+       "nota": "eram R$ 2 mil",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "PRA SACAR",
+       "valor": "R$ 0",
+       "nota": "não vende",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "botao",
+     "texto": "VENDER",
+     "cor": "verde",
+     "x": 720,
+     "y": 980,
+     "trava_em": 11
+    },
+    {
+     "tipo": "steady",
+     "pose": "P36",
+     "x": 250,
+     "base": 1190,
+     "altura": 300,
+     "anim": "treme"
+    }
+   ]
+  },
+  {
+   "fala": "*Três sinais* de golpe na cripto que só sobe. O terceiro é esse.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "Golpe na cripto: 3 sinais",
+     "itens": [],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "vermelho"
+    },
+    {
+     "tipo": "cards",
+     "y": 700,
+     "largura": 900,
+     "itens": [
+      {
+       "rotulo": "SINAL 1",
+       "valor": "?",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "SINAL 2",
+       "valor": "?",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "SINAL 3",
+       "valor": "R$ 0",
+       "nota": "pra sacar",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ],
+     "em": 1
+    },
+    {
+     "tipo": "steady",
+     "pose": "P32",
+     "x": 280,
+     "base": 1190,
+     "altura": 280,
+     "em": 0
+    },
+    {
+     "tipo": "selo",
+     "texto": "Fica até o 3º",
+     "cor": "navy",
+     "x": 760,
+     "y": 1020,
+     "em": 10
+    }
+   ],
+   "pausa": 0.1
+  },
+  {
+   "fala": "Um: *pré-venda* prometendo *dez vezes* quando a moeda entrar na corretora.",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "Golpe na cripto: 3 sinais",
+     "itens": [
+      "Promete multiplicar"
+     ],
+     "total": 3,
+     "y": 100,
+     "em_itens": [
+      1
+     ],
+     "cor_itens": "vermelho"
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "Pré-venda",
+     "destaque": "VAI 10x",
+     "cor_destaque": "verde",
+     "linhas": [
+      "Moeda nova",
+      "Entre cedo",
+      "Vagas limitadas"
+     ],
+     "botao": "COMPRAR",
+     "id": "anuncio",
+     "x": 740,
+     "y": 760,
+     "altura": 760,
+     "em": 1
+    },
+    {
+     "tipo": "steady",
+     "pose": "P03",
+     "x": 260,
+     "base": 1190,
+     "altura": 300,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "Ninguém sabe se vai subir. Quem promete *dez vezes* quer *vender pra você*.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "Golpe na cripto: 3 sinais",
+     "itens": [
+      "Promete multiplicar"
+     ],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "vermelho"
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "Pré-venda",
+     "destaque": "VAI 10x",
+     "cor_destaque": "verde",
+     "linhas": [
+      "Moeda nova",
+      "Entre cedo",
+      "Vagas limitadas"
+     ],
+     "botao": "COMPRAR",
+     "id": "anuncio",
+     "x": 790,
+     "y": 760,
+     "altura": 680
+    },
+    {
+     "tipo": "selo",
+     "texto": "Promessa = isca",
+     "cor": "vermelho",
+     "x": 320,
+     "y": 640,
+     "em": 5,
+     "impacto": true
+    },
+    {
+     "tipo": "steady",
+     "pose": "P11",
+     "x": 280,
+     "base": 1190,
+     "altura": 280,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "Inflam o preço, *vendem no topo*, e quem entrou depois fica com o prejuízo.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "Golpe na cripto: 3 sinais",
+     "itens": [
+      "Promete multiplicar"
+     ],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "vermelho"
+    },
+    {
+     "tipo": "linhas",
+     "y": 480,
+     "rotulos_x": [
+      "Pré-venda",
+      "Depois"
+     ],
+     "series": [
+      {
+       "rotulo": "Preço",
+       "valores": [
+        1,
+        3,
+        6,
+        10,
+        2,
+        1
+       ],
+       "cor": "vermelho"
+      }
+     ],
+     "em": 0,
+     "altura": 430
+    },
+    {
+     "tipo": "selo",
+     "texto": "Pump and dump",
+     "cor": "vermelho",
+     "x": 760,
+     "y": 1070,
+     "em": 3
+    },
+    {
+     "tipo": "steady",
+     "pose": "P20",
+     "x": 230,
+     "base": 1190,
+     "altura": 240,
+     "em": 7
+    }
+   ]
+  },
+  {
+   "fala": "Dois: *airdrop*, moeda grátis que pede pra conectar a *carteira* e *aprovar*.",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "Golpe na cripto: 3 sinais",
+     "itens": [
+      "Promete multiplicar",
+      "Grátis que pede aprovação"
+     ],
+     "total": 3,
+     "y": 100,
+     "em_itens": [
+      1
+     ],
+     "cor_itens": "vermelho"
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "Airdrop",
+     "destaque": "GANHE R$ 500",
+     "cor_destaque": "verde",
+     "linhas": [
+      "Só hoje",
+      "Conecte sua carteira",
+      "Aprove pra receber"
+     ],
+     "botao": "CONECTAR",
+     "id": "airdrop",
+     "x": 740,
+     "y": 760,
+     "altura": 760,
+     "em": 1
+    },
+    {
+     "tipo": "steady",
+     "pose": "P14",
+     "x": 260,
+     "base": 1190,
+     "altura": 300,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "Grátis que pede assinatura? *Aprovar* pode liberar seus tokens *pro golpista*.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "Golpe na cripto: 3 sinais",
+     "itens": [
+      "Promete multiplicar",
+      "Grátis que pede aprovação"
+     ],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "vermelho"
+    },
+    {
+     "tipo": "celular",
+     "modo": "anuncio",
+     "titulo": "Airdrop",
+     "destaque": "GANHE R$ 500",
+     "cor_destaque": "verde",
+     "linhas": [
+      "Só hoje",
+      "Conecte sua carteira",
+      "Aprove pra receber"
+     ],
+     "botao": "CONECTAR",
+     "id": "airdrop",
+     "x": 790,
+     "y": 760,
+     "altura": 680
+    },
+    {
+     "tipo": "dinheiro",
+     "de": [
+      330,
+      980
+     ],
+     "para": [
+      590,
+      1170
+     ],
+     "img": "O01",
+     "some": true,
+     "em": 4
+    },
+    {
+     "tipo": "selo",
+     "texto": "Não assine",
+     "cor": "vermelho",
+     "x": 300,
+     "y": 640,
+     "em": 3,
+     "impacto": true
+    },
+    {
+     "tipo": "steady",
+     "pose": "P31",
+     "x": 270,
+     "base": 1190,
+     "altura": 260,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "Três, o que mais pega: a moeda que *só sobe*.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "Golpe na cripto: 3 sinais",
+     "itens": [
+      "Promete multiplicar",
+      "Grátis que pede aprovação",
+      "Só sobe"
+     ],
+     "total": 3,
+     "y": 100,
+     "em_itens": [
+      8
+     ],
+     "cor_itens": "vermelho"
+    },
+    {
+     "tipo": "linhas",
+     "y": 480,
+     "rotulos_x": [
+      "Dia 1",
+      "Dia 3"
+     ],
+     "series": [
+      {
+       "rotulo": "Preço",
+       "valores": [
+        1,
+        2,
+        4,
+        6,
+        10
+       ],
+       "cor": "verde"
+      }
+     ],
+     "em": 0,
+     "altura": 430
+    },
+    {
+     "tipo": "selo",
+     "texto": "Pegadinha",
+     "x": 760,
+     "y": 1070,
+     "em": 4,
+     "impacto": true
+    },
+    {
+     "tipo": "steady",
+     "pose": "P05",
+     "x": 250,
+     "base": 1190,
+     "altura": 260,
+     "em": 2,
+     "anim": "treme"
+    }
+   ],
+   "pausa": 0.35
+  },
+  {
+   "fala": "Você põe *dois mil*. Na tela, viram *vinte mil*.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "Golpe na cripto: 3 sinais",
+     "itens": [
+      "Promete multiplicar",
+      "Grátis que pede aprovação",
+      "Só sobe"
+     ],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "vermelho"
+    },
+    {
+     "tipo": "particulas",
+     "efeito": "brilho",
+     "x": 540,
+     "y": 700,
+     "raio": 280,
+     "n": 10,
+     "em": 4
+    },
+    {
+     "tipo": "contador",
+     "id": "saldo",
+     "de": 2000,
+     "ate": 20000,
+     "prefixo": "R$ ",
+     "rotulo": "saldo na tela (exemplo)",
+     "x": 540,
+     "y": 700,
+     "tamanho": 120,
+     "caixa": true,
+     "em": 2
+    },
+    {
+     "tipo": "steady",
+     "pose": "P07",
+     "x": 270,
+     "base": 1190,
+     "altura": 280,
+     "em": 4,
+     "anim": "pula"
+    }
+   ]
+  },
+  {
+   "fala": "Só que o botão de *vender* trava. Pra sacar: *zero*.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "Golpe na cripto: 3 sinais",
+     "itens": [
+      "Promete multiplicar",
+      "Grátis que pede aprovação",
+      "Só sobe"
+     ],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "vermelho"
+    },
+    {
+     "tipo": "contador",
+     "id": "saldo",
+     "de": 20000,
+     "ate": 20000,
+     "prefixo": "R$ ",
+     "rotulo": "saldo na tela (exemplo)",
+     "x": 540,
+     "y": 640,
+     "tamanho": 100,
+     "caixa": true
+    },
+    {
+     "tipo": "botao",
+     "texto": "VENDER",
+     "cor": "verde",
+     "x": 540,
+     "y": 880,
+     "em": 0,
+     "trava_em": 6
+    },
+    {
+     "tipo": "texto",
+     "texto": "Pra sacar: R$ 0",
+     "tamanho": 80,
+     "cor": "vermelho",
+     "y": 1090,
+     "em": 7,
+     "impacto": true
+    },
+    {
+     "tipo": "steady",
+     "pose": "P36",
+     "x": 900,
+     "base": 1190,
+     "altura": 240,
+     "em": 5,
+     "anim": "treme"
+    }
+   ]
+  },
+  {
+   "fala": "Se ninguém consegue *vender*, o preço *só sobe*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A pegadinha",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Se ninguém consegue vender,\no preço só sobe.",
+     "tamanho": 70,
+     "cor": "navy",
+     "y": 600,
+     "em": 0
+    },
+    {
+     "tipo": "setas",
+     "n": 3,
+     "direcao": "cima",
+     "x0": 380,
+     "x1": 700,
+     "y": 880,
+     "cor": "vermelho",
+     "em": 5
+    },
+    {
+     "tipo": "steady",
+     "pose": "P09",
+     "x": 540,
+     "base": 1190,
+     "altura": 240,
+     "em": 4
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Antes de comprar moeda nova: promete multiplicar? Pede *aprovação*? *Só sobe*? Alerta.",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Antes de comprar moeda nova",
+     "cor": "gold"
+    },
+    {
+     "tipo": "lista",
+     "y": 440,
+     "itens": [
+      {
+       "texto": "Promete multiplicar? Alerta",
+       "cor": "vermelho",
+       "em": 5
+      },
+      {
+       "texto": "Pede pra aprovar? Não assine",
+       "cor": "vermelho",
+       "em": 7
+      },
+      {
+       "texto": "Só sobe, sem queda? Alerta",
+       "cor": "vermelho",
+       "em": 9
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P25",
+     "x": 540,
+     "base": 1190,
+     "altura": 300,
+     "em": 0
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Já te ofereceram uma moeda que *só sobe*? Comenta *sim* ou *não*.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Golpe na cripto: 3 sinais",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "cards",
+     "y": 600,
+     "largura": 900,
+     "itens": [
+      {
+       "rotulo": "SUBIU",
+       "valor": "+900%",
+       "nota": "em 3 dias",
+       "cor": "verde",
+       "cor_valor": "verde"
+      },
+      {
+       "rotulo": "NA TELA",
+       "valor": "R$ 20 mil",
+       "nota": "eram R$ 2 mil",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "PRA SACAR",
+       "valor": "R$ 0",
+       "nota": "não vende",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P04",
+     "x": 540,
+     "base": 1190,
+     "altura": 300
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money.",
+   "visual": [
+    {
+     "tipo": "marca",
+     "y": 560
+    },
+    {
+     "tipo": "steady",
+     "pose": "P10",
+     "altura": 330,
+     "base": 1180
+    }
+   ]
+  }
+ ]
+}

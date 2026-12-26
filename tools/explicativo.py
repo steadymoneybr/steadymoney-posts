@@ -616,7 +616,7 @@ class Calculadora(El):
 class Topo(El):
     """Pergunta fixa no topo + lista de progresso (laço aberto que segura até o fim, como "Quer ter paz financeira?
     1. R$ 279.000 2. … 5."): pergunta, itens [textos já revelados], total (nº de linhas, padrão 5),
-    em_itens [índice da palavra em que cada item NOVO entra]. Repita com o mesmo "id" nas cenas seguintes
+    em_itens [índice da palavra em que cada item NOVO entra], cor_itens (padrão verde; ex. "vermelho" para sinais de golpe). Repita com o mesmo "id" nas cenas seguintes
     acrescentando itens: só os itens novos entram (com pop), cada um na sua palavra."""
     vivo = True
     def sprite(s, p):
@@ -633,7 +633,7 @@ class Topo(El):
                 if q <= 0: continue
                 t = itens[i].upper(); fi = fit(t, A, 66, 30, 820)
                 lay = Image.new('RGBA', (900, 90), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
-                dl.text((10, 45), t, font=fi, fill=(46, 140, 82, 255), anchor='lm')
+                dl.text((10, 45), t, font=fi, fill=cor(e.get('cor_itens'), (46, 140, 82)) + (255,), anchor='lm')
                 if q < 1:
                     k = 0.6 + 0.4 * back(q); lay = lay.resize((int(900 * k), int(90 * k)), Image.BILINEAR)
                 im.alpha_composite(lay, (150, int(y - lay.height / 2)))
@@ -675,6 +675,8 @@ class Botao(El):
             lx, ly = 40 + 70, 50 + s.h / 2 + press
             d.rounded_rectangle((lx - 22, ly - 6, lx + 22, ly + 30), 6, fill=WHITE + (255,))
             d.arc((lx - 15, ly - 32, lx + 15, ly + 4), 180, 360, fill=WHITE + (255,), width=7)
+            d.line((lx - 12, ly - 15, lx - 12, ly - 2), fill=WHITE + (255,), width=7)
+            d.line((lx + 12, ly - 15, lx + 12, ly - 2), fill=WHITE + (255,), width=7)
         if q > 0:
             k = back(q); r = 52 * k; cx, cy = 40 + s.w + 10, 50 + 8
             d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(181, 71, 58, 255), outline=WHITE + (255,), width=6)
