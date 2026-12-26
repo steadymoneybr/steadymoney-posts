@@ -1,0 +1,91 @@
+{
+ "formato": "curiosidade",
+ "pilar": "RANKING",
+ "tag": "Ranking",
+ "vtag": "Ranking",
+ "vfoot": "Top 5 das Copas",
+ "kicker": "Top 5 das Copas",
+ "hook": "Ronaldo<br>caiu<br>pro 4º.",
+ "hook_size": 210,
+ "lead": "Os maiores artilheiros da história das Copas do Mundo, do 5º ao 1º, já com os gols da Copa de 2026.",
+ "date": "26.12.2026",
+ "source": "FIFA / CNN Brasil / Wikipedia / Squawka",
+ "slides": [
+  {
+   "tag": "1 de 4 · 5º e 4º lugares",
+   "duelo": {
+    "a": "14",
+    "b": "15",
+    "na": "5º Müller",
+    "nb": "4º Ronaldo"
+   },
+   "duelo_size": 270,
+   "title": "gols em Copas",
+   "text": "Harry Kane também chegou a 14 em 2026 e divide o 5º lugar com Müller."
+  },
+  {
+   "tag": "2 de 4 · 3º lugar",
+   "big": "16",
+   "title": "gols de Klose",
+   "text": "O alemão passou Ronaldo em 2014, com um gol justamente no 7 a 1 contra o Brasil."
+  },
+  {
+   "tag": "3 de 4 · 2º lugar",
+   "big": "21",
+   "title": "gols de Messi",
+   "text": "Fez 8 deles só na Copa de 2026 e passou Klose com folga."
+  },
+  {
+   "tag": "4 de 4 · 1º lugar",
+   "big": "22",
+   "title": "gols de Mbappé",
+   "text": "Fez 10 na Copa de 2026, foi o artilheiro da edição e passou Messi por 1 gol."
+  }
+ ],
+ "cta": "Ronaldo ou Mbappé?",
+ "beats": [
+  {
+   "big": "RONALDO<br>CAIU<br>PRO 4º.",
+   "small": "Top 5 artilheiros das Copas",
+   "dur": 2.0,
+   "size": 200
+  },
+  {
+   "label": "5º e 4º lugares",
+   "duelo": {
+    "a": "14",
+    "b": "15",
+    "na": "Müller",
+    "nb": "Ronaldo"
+   },
+   "size": 270,
+   "small": "gols em Copas",
+   "dur": 1.9
+  },
+  {
+   "big": "16",
+   "small": "gols: Klose, 3º lugar",
+   "dur": 1.6,
+   "size": 420
+  },
+  {
+   "big": "21",
+   "small": "gols: Messi, 2º lugar",
+   "dur": 1.6,
+   "size": 420
+  },
+  {
+   "big": "22",
+   "small": "gols: Mbappé, 1º lugar",
+   "dur": 1.8,
+   "size": 420
+  },
+  {
+   "big": "RONALDO OU<br>MBAPPÉ?",
+   "small": "Comenta um nome só",
+   "dur": 1.9,
+   "size": 200
+  }
+ ],
+ "theme": "escuro"
+}
