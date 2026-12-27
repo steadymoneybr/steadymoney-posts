@@ -147,7 +147,7 @@ class Rig:
             d.ellipse((tx - 10 * S, ty - 10 * S, tx + 10 * S, ty + 10 * S), fill=BRANCO, outline=PRETO, width=3 * S)
         altos = []
         for side, a1, e in ((-1, p['aL'], p['eL']), (1, p['aR'], p['eR'])):
-            if a1 > 100: altos.append((side, a1, e))
+            if a1 > 100 or e > 150: altos.append((side, a1, e))   # mão no rosto ou acima da cabeça: desenha por cima
             else: braco(side, a1, e)
         # cabeça
         hd, hcx = s.cab.get(cabeca, s.cab['feliz'])

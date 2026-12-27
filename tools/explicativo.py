@@ -414,17 +414,51 @@ def imagem_elenco(quem, pose):
     return recorte(os.path.join(pasta, nome))
 
 
+_RIG = []
+def rig():
+    if not _RIG:
+        from steady_rig import Rig
+        _RIG.append(Rig())
+    return _RIG[0]
+
+
 class Personagem(El):
     """Personagem do elenco: quem ("steady" ou pasta em assets/elenco/), pose, x, base, altura, virar (espelha),
-    anim: "respira" (padrão), "treme" (susto), "pula" (alegria/surpresa), "parado"."""
+    anim: "respira" (padrão), "treme" (susto), "pula" (alegria/surpresa), "parado".
+    Steady ARTICULADO (27/12/2026): com "acao" no lugar de "pose", o Steady é desenhado com braços e pernas que se
+    mexem de verdade: acao = "parado" | "andar" | "acenar" | "apontar" (alvo "direita"/"esquerda") | "comemorar" |
+    "pensar" | "ombros"; "cabeca" = feliz | triste | neutro | bravo | duvida | sorriso | piscada; "depois" +
+    "depois_em" (índice da palavra) troca o gesto no meio da fala; entra ANDANDO pelo lado mais próximo
+    (desligue com "entra": "deslizando")."""
     def __init__(s, e):
         super().__init__(e)
+        s.R = None
+        if e.get('acao') and e.get('quem', 'steady') in ('steady', '', None):
+            s.R = rig(); s.vivo = True; s.alt = e.get('altura', 520); s.img = None
+            return
         img = imagem_elenco(e.get('quem', 'steady'), e['pose'])
         if e.get('virar'): img = img.transpose(Image.FLIP_LEFT_RIGHT)
         k = e.get('altura', 520) / img.height
         s.img = img.resize((int(img.width * k), int(img.height * k)), Image.LANCZOS)
+    def andando(s):
+        return s.R is not None and getattr(s, 'novo', False) and s.e.get('entra', 'andando') == 'andando'
     def sprite(s, p):
-        return s.img, int(s.e.get('x', 540) - s.img.width / 2), int(s.e.get('base', 1180) - s.img.height)
+        if s.R is None:
+            return s.img, int(s.e.get('x', 540) - s.img.width / 2), int(s.e.get('base', 1180) - s.img.height)
+        e = s.e; tc = getattr(s, 'tcena', 0.0); tl = getattr(s, 'tl', 9.0); x = e.get('x', 540)
+        acao = e['acao']; acao = 'respira' if acao == 'parado' else acao; ant = tt = None
+        olha = -1 if e.get('virar') else 1
+        if s.andando():
+            tw_ = e.get('tempo_andar', 1.1); lado = -1 if x < 540 else 1; x0 = x + lado * 640
+            if tl < tw_:
+                x = x0 + (x - x0) * (tl / tw_); acao = 'andar'; olha = -lado
+            else: ant, tt = 'andar', s.t0 + tw_
+        td = getattr(s, 't_depois', None)
+        if e.get('depois') and td is not None and tc >= td:
+            ant, tt, acao = acao, td, e['depois']
+        img, (ax, ay) = s.R.quadro(acao, tc, cabeca=e.get('cabeca', 'feliz'), altura=s.alt, alvo=e.get('alvo'),
+                                   anterior=ant, t_troca=tt, olha=olha)
+        return img, int(x - ax), int(e.get('base', 1180) - ay)
 
 
 class Steady(Personagem):
@@ -816,6 +850,17 @@ def cenario_img(nome):
         glow = glow.filter(ImageFilter.GaussianBlur(90)); im = Image.composite(Image.new('RGB', (W, H), (255, 214, 140)), im, glow)
         d = ImageDraw.Draw(im, 'RGBA'); d.polygon([(880, 760), (1000, 760), (1030, 860), (850, 860)], fill=(226, 182, 84))
         d.rectangle((935, 860, 945, 1140), fill=(80, 60, 40)); d.ellipse((880, 1125, 1000, 1150), fill=(80, 60, 40))
+        # 27/12/2026: mais detalhe (rodapé, tapete, vaso de planta, prateleira com livros) para a sala parecer um lugar
+        d.rectangle((0, 1128, W, 1142), fill=(246, 238, 222))
+        d.ellipse((150, 1170, 930, 1290), fill=(27, 42, 65, 55)); d.ellipse((190, 1184, 890, 1276), outline=(156, 122, 60, 110), width=5)
+        d.rounded_rectangle((520, 640, 640, 652), 4, fill=(118, 80, 52))
+        for n, (bw_, bh_, c_) in enumerate(((18, 70, (27, 42, 65)), (14, 58, (156, 122, 60)), (20, 76, (181, 71, 58)), (16, 64, (98, 150, 110)))):
+            bx = 532 + sum(w_ + 4 for w_, _, _ in ((18, 0, 0), (14, 0, 0), (20, 0, 0), (16, 0, 0))[:n]); d.rectangle((bx, 640 - bh_, bx + bw_, 640), fill=c_)
+        d.polygon([(30, 1140), (46, 1060), (114, 1060), (130, 1140)], fill=(181, 112, 80)); d.rectangle((40, 1052, 120, 1066), fill=(160, 96, 66))
+        for ang, ln in ((-40, 150), (-15, 190), (10, 200), (35, 160), (-62, 110), (58, 120)):
+            a_ = math.radians(ang); ex, ey = 80 + math.sin(a_) * ln * 0.75, 1056 - math.cos(a_) * ln * 0.75
+            d.line((80, 1056, ex, ey), fill=(70, 120, 84), width=6)
+            d.ellipse((ex - 30, ey - 16, ex + 30, ey + 16), fill=(98, 150, 110))
     elif nome == 'noite':
         im = gradiente((16, 26, 48), (40, 58, 92)); d = ImageDraw.Draw(im, 'RGBA')
         for _ in range(70): sx, sy = rnd.randint(0, W), rnd.randint(80, 900); r = rnd.choice((2, 2, 3, 4)); d.ellipse((sx - r, sy - r, sx + r, sy + r), fill=(255, 255, 255, rnd.randint(120, 230)))
@@ -830,8 +875,7 @@ def cenario_img(nome):
         d.rectangle((0, 1160, W, H), fill=(30, 40, 58))
     elif nome == 'rua':
         im = gradiente((150, 200, 236), (226, 240, 246)); d = ImageDraw.Draw(im, 'RGBA')
-        for cx, cy in ((180, 260), (720, 180), (930, 380)):
-            for dx, r in ((-60, 56), (0, 78), (64, 58)): d.ellipse((cx + dx - r, cy - r, cx + dx + r, cy + r), fill=(255, 255, 255, 235))
+        pass   # nuvens: desenhadas na camada viva (andam devagar), ver cenario_vivo()
         cols = [(214, 120, 96), (98, 150, 110), (226, 182, 84), (110, 140, 190)]; x = -30
         for i in range(6):
             bw = 210; top = 760 + (i % 2) * 60; c = cols[i % 4]
@@ -916,6 +960,7 @@ def montar(cenas):
                     if isinstance(o, Topo): o.novos_de = len(o.antigo.e.get('itens', [])); o.t_novo = tsi(em)
             if isinstance(o, Topo) and o.antigo is None: o.novos_de = 0; o.t_novo = tsi(em)
             if isinstance(o, Topo) and e.get('em_itens'): o.t_itens = [tsi(n) for n in e['em_itens']]
+            if isinstance(o, Personagem) and e.get('depois_em') is not None: o.t_depois = tsi(e['depois_em'])
             if isinstance(o, Calculadora) and 'resultado_em' in e: o.t_res_abs = tsi(e['resultado_em'])
             if isinstance(o, Botao) and 'trava_em' in e: o.t_trava_abs = tsi(e['trava_em'])
             o.t0 = 0 if not o.novo else tsi(em)
@@ -951,14 +996,17 @@ def put(fr, im, cx, cy, sc=1.0, alpha=1.0, rot=0.0, sx=1.0, sy=1.0):
     if alpha < 0.99:
         a = im.getchannel('A').point(lambda v: int(v * alpha)); im = im.copy(); im.putalpha(a)
     x, y = int(cx - im.width / 2), int(cy - im.height / 2)
-    if x >= 0 and y >= 0 and x + im.width <= W and y + im.height <= H: fr.alpha_composite(im, (x, y))
-    else: fr.paste(im, (x, y), im)
+    if x >= 0 and y >= 0 and x + im.width <= fr.width and y + im.height <= fr.height: fr.alpha_composite(im, (x, y))
+    else:
+        x0, y0 = max(0, -x), max(0, -y); x1, y1 = min(im.width, fr.width - x), min(im.height, fr.height - y)
+        if x1 > x0 and y1 > y0: fr.alpha_composite(im.crop((x0, y0, x1, y1)), (x + x0, y + y0))
 
 
 def entrada(o, q):
     """Movimento de entrada por tipo: (dx, dy, escala, alpha). q = 0..1."""
     b, e = back(q), ease(q)
     if isinstance(o, Faixa): return 0, -170 * (1 - b), 1, e
+    if isinstance(o, (Steady, Personagem)) and o.andando(): return 0, 0, 1, 1
     if isinstance(o, (Steady, Personagem)):
         lado = -1 if o.e.get('x', 540) < 540 else 1
         return lado * 620 * (1 - b), 0, 1, 1
@@ -1019,7 +1067,8 @@ def visual(fundo_mov, k, t, T):
         cx, cy = x + im.width / 2, y + im.height / 2
         qe = (t - o.t0) / ENT if o.novo else 9.0
         dx, dy, sc, al = entrada(o, min(1.0, qe)) if qe < 1 else (0, 0, 1, 1)
-        sx, sy = squash(qe) if (o.novo and not isinstance(o, (Lista, Topo, Titulo, Setas, Particulas, Destaque, Faixa))) else (1.0, 1.0)
+        sx, sy = squash(qe) if (o.novo and not isinstance(o, (Lista, Topo, Titulo, Setas, Particulas, Destaque, Faixa))
+                                and not getattr(o, 'R', None)) else (1.0, 1.0)
         # continuidade: mesmo "id" na cena anterior → desliza da posição/tamanho antigos (0,55 s)
         if o.antigo is not None and getattr(o.antigo, 'ult', None):
             m = ease(min(1.0, t / 0.55))
@@ -1029,7 +1078,7 @@ def visual(fundo_mov, k, t, T):
         rot = 0
         if isinstance(o, (Steady, Personagem)) and not o.e.get('pose', '').startswith('O'):
             # sombra no chão: o personagem "pisa" no cenário
-            base_y = o.e.get('base', 1180) + sdy; sw = im.width * 0.62
+            base_y = o.e.get('base', 1180) + sdy; sw = o.alt * 0.5 if getattr(o, 'R', None) else im.width * 0.62
             sh = Image.new('RGBA', (int(sw), 44), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((0, 0, sw - 1, 43), fill=(0, 0, 0, 55))
             put(fr, sh, cx + dx, base_y - 6, 1.0 - 0.04 * math.sin(2 * math.pi * (0.42 * T + o.fase)), al * qs)
         if isinstance(o, (Steady, Personagem)):
@@ -1038,12 +1087,13 @@ def visual(fundo_mov, k, t, T):
             if an == 'treme' and 0 <= ta < 0.9: dx += 16 * math.sin(2 * math.pi * 11 * ta) * (1 - ta / 0.9)
             if an == 'pula' and 0 <= ta < 0.7: dy -= 110 * math.sin(math.pi * ta / 0.7)
             if an == 'parado': rot, bob = 0, bob * 0.3
+            if getattr(o, 'R', None): rot, bob = 0, 0          # o corpo articulado já respira sozinho
         if isinstance(o, Balao) and qe >= 1: bob *= 0.6
         if isinstance(o, Selo) and qe >= 1:
             sc *= 1 + 0.035 * math.sin(2 * math.pi * (0.9 * T + o.fase))
         if isinstance(o, (Barras, Linhas, Medidor)): bob *= 0.4
         if isinstance(o, (Topo, Setas, Particulas, Destaque, Cartao, Etiqueta)): bob *= 0.25
-        if isinstance(o, (Steady, Personagem)) and qe >= 1:      # respiração com squash leve (não só balanço)
+        if isinstance(o, (Steady, Personagem)) and qe >= 1 and not getattr(o, 'R', None):      # respiração com squash leve (não só balanço)
             br = 0.012 * math.sin(2 * math.pi * (0.55 * T + o.fase)); sx *= 1 - br; sy *= 1 + br
         if isinstance(o, (Steady, Personagem)): dy += im.height * sc * (1 - sy) / 2     # pés no chão ao achatar
         o.ult = (cx + dx, cy + dy + bob + sdy, im.width * sc * ssc)
@@ -1056,7 +1106,7 @@ def cam_cena(c):
     return (cm.get('zoom', 1.0), cm.get('x', W / 2), cm.get('y', 760))
 
 
-def camera(fr, k, t, T):
+def camera(fr, k, t, T, fator=1.0, rgba=False):
     """Câmera sempre andando (zoom e deriva lentos) + 'soco' de zoom no começo de cada cena.
     Desde 20/12/2026: "camera" da cena {zoom, x, y} = a câmera chega perto daquele ponto, vindo suavemente de onde
     a cena anterior estava (como as referências que "entram" no telhado); "corte": "zoom" (atravessa com zoom
@@ -1077,9 +1127,14 @@ def camera(fr, k, t, T):
     # zoom em torno do ponto de interesse, que vai para o centro da tela conforme o zoom cresce
     tx = (W / 2 - px) * (1 - 1 / max(z, 1e-3)) if z > 1 else 0; ty = (760 - py) * (1 - 1 / max(z, 1e-3)) if z > 1 else 0
     cx, cy = px, py
+    if fator != 1.0: s = 1 + (s - 1) * fator; ox *= fator; oy *= fator; tx *= fator; ty *= fator
     M = np.float32([[s, 0, (1 - s) * cx + ox + tx * s], [0, s, (1 - s) * cy + oy + ty * s]])
-    a = np.asarray(fr.convert('RGB'))
-    out = cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    if rgba:
+        a = np.asarray(fr.convert('RGBA'))
+        out = cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
+    else:
+        a = np.asarray(fr.convert('RGB'))
+        out = cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
     if corte == 'lateral' and t < 0.3:
         kb = int(3 + 60 * (1 - t / 0.3)); out = cv2.blur(out, (kb, 1))
     if corte == 'zoom' and t < 0.25:
@@ -1141,21 +1196,81 @@ def legenda(fr, k, t):
 
 _fms = {}
 def fundo_cena(bg, k, fm):
-    """Papel creme (padrão) ou cenário ilustrado da cena ("cenario": sala | noite | rua | escritorio)."""
+    """Papel creme (padrão) ou cenário ilustrado da cena ("cenario": sala | noite | rua | escritorio).
+    27/12/2026: o cenário fica levemente desfocado (profundidade: personagens e números "saltam" na frente) e tem
+    movimento próprio (estrelas piscando, nuvens andando, poeira na luz do abajur). "foco": false desliga o desfoque."""
     nome = k['c'].get('cenario')
     if not nome: return fm
-    if nome not in _fms:
-        base = cenario_img(nome).convert('RGBA'); _fms[nome] = lambda T, b=base: b.copy()
-    return _fms[nome]
+    foco = k['c'].get('foco', True)
+    kk = (nome, foco)
+    if kk not in _fms:
+        base = cenario_img(nome).convert('RGBA')
+        if foco: base = base.filter(ImageFilter.GaussianBlur(2.2))
+        _fms[kk] = lambda T, b=base, n=nome: cenario_vivo(n, b.copy(), T)
+    return _fms[kk]
+
+
+def cenario_vivo(nome, fr, T):
+    """Movimento secundário do cenário, desenhado por cima da base a cada quadro."""
+    import random
+    d = ImageDraw.Draw(fr, 'RGBA')
+    if nome in ('sala', 'noite'):
+        rnd = random.Random(11); n = 9 if nome == 'sala' else 40
+        for i in range(n):
+            if nome == 'sala': sx, sy = rnd.randint(110, 410), rnd.randint(350, 740)
+            else: sx, sy = rnd.randint(0, W), rnd.randint(80, 900)
+            a = 0.5 + 0.5 * math.sin(2 * math.pi * (T * rnd.uniform(0.3, 0.9) + rnd.random()))
+            r = 2 + 4 * a
+            d.ellipse((sx - r, sy - r, sx + r, sy + r), fill=(255, 250, 225, int(90 + 160 * a)))
+            if a > 0.85: d.line((sx - 12, sy, sx + 12, sy), fill=(255, 250, 225, 150), width=2); d.line((sx, sy - 12, sx, sy + 12), fill=(255, 250, 225, 150), width=2)
+    if nome == 'sala':     # poeira flutuando na luz do abajur
+        rnd = random.Random(5)
+        for i in range(14):
+            bx, by = rnd.uniform(760, 1060), rnd.uniform(700, 1100); sp = rnd.uniform(6, 16)
+            x = bx + 18 * math.sin(T * 0.6 + i); y = by - (T * sp) % 380
+            d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=(255, 236, 190, 150))
+    if nome == 'rua':      # nuvens andando
+        for cx0, cy, v in ((180, 260, 14), (720, 180, 9), (930, 380, 18)):
+            cx = (cx0 + T * v) % (W + 400) - 200
+            for dx, r in ((-60, 56), (0, 78), (64, 58)): d.ellipse((cx + dx - r, cy - r, cx + dx + r, cy + r), fill=(255, 255, 255, 235))
+    if nome == 'escritorio':   # gráfico do quadro pulsando
+        a = 0.5 + 0.5 * math.sin(2 * math.pi * T / 1.6); r = 12 + 8 * a
+        d.ellipse((900 - r, 380 - r, 900 + r, 380 + r), fill=(62, 124, 89, int(120 + 100 * a)))
+    return fr
 
 
 def quadro(bg, k, t, legenda_on=True, T=None, fm=None):
     T = t if T is None else T
     fm = fundo_cena(bg, k, fm or fundo_movel(bg))
-    fr = camera(visual(fm, k, t, T), k, t, T)
+    if k['c'].get('cenario') and k['c'].get('paralaxe', True):
+        # profundidade (27/12/2026): o cenário anda 50% do que a câmera anda; personagens e números, 100%
+        vazio = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        camada = visual(lambda TT: vazio.copy(), k, t, T)
+        fr = camera(fm(T), k, t, T, fator=0.5)
+        fr = fr.convert('RGBA'); fr.alpha_composite(camera(camada, k, t, T, rgba=True))
+    else:
+        fr = camera(visual(fm, k, t, T), k, t, T)
     fr = luz(fr, k['c'].get('luz'), T).convert('RGBA')
     if legenda_on: legenda(fr, k, t)
-    return fr.convert('RGB')
+    fr = fr.convert('RGB')
+    if ACAB.get('grao', 0.10): fr = grao(fr, T)
+    return fr
+
+
+ACAB = {}
+_grao = []
+def grao(fr, T):
+    """Acabamento de cinema (27/12/2026): granulado fino animado, tira o aspecto de slide chapado.
+    Ajuste no roteiro com "acabamento": {"grao": 0.10} (0 desliga)."""
+    import numpy as np
+    if not _grao:
+        rng = np.random.default_rng(7)
+        for _ in range(6):
+            g = rng.normal(0, 1, (H // 2, W // 2)).astype(np.float32)
+            _grao.append(np.asarray(Image.fromarray(np.clip(128 + g * 30, 0, 255).astype(np.uint8)).resize((W, H))).astype(np.int16) - 128)
+    k = ACAB.get('grao', 0.10); g = (_grao[int(T * FPS) % len(_grao)] * k).astype(np.int16)
+    a = np.asarray(fr).astype(np.int16) + g[..., None]
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 
 def capa(bg, k, rot, path):
@@ -1174,9 +1289,25 @@ def capa(bg, k, rot, path):
     out.save(path, 'JPEG', quality=92)
 
 
+CORT_N = 10      # quadros da transição "cortina" (0,33 s)
+_xy = []
+def cortina(ant, cur, q):
+    """Transição da marca (27/12/2026), quando o cenário muda: uma faixa diagonal azul-marinho com borda dourada
+    varre a tela e revela a cena nova. Na cena: "transicao": "auto" (padrão) | "cortina" (sempre) | "corte" (nunca)."""
+    import numpy as np
+    if not _xy:
+        yy, xx = np.mgrid[0:H, 0:W]; _xy.append((xx + (yy - H / 2) * 0.35).astype(np.float32))
+    d = _xy[0]; e = -500 + (W + 1100) * (1 - (1 - q) ** 2.2)
+    out = np.where((d < e)[..., None], cur, ant)
+    out = np.where(((d >= e) & (d < e + 140))[..., None], np.array(NAVY, np.uint8), out)
+    out = np.where(((d >= e + 140) & (d < e + 158))[..., None], np.array(GOLD_L, np.uint8), out)
+    return out.astype(np.uint8)
+
+
 def render(rot_path, out, check=False):
     rot = json.load(open(rot_path, encoding='utf-8')); pasta = os.path.dirname(os.path.abspath(rot_path))
     lg = rot.get('legenda') or {}
+    ACAB.clear(); ACAB.update(rot.get('acabamento') or {})
     LEG.update({'palavras': lg.get('palavras', 3), 'estilo': lg.get('estilo', 'blocos'), 'y': lg.get('y', CAP_Y)})
     cenas, voz = preparar(rot, pasta); montar(cenas); bg = fundo()
     prev = None
@@ -1199,14 +1330,24 @@ def render(rot_path, out, check=False):
         return
     mudo = tempfile.mktemp(suffix='.mp4')
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
-                          '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
+                          '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22',
                           '-pix_fmt', 'yuv420p', mudo], stdin=subprocess.PIPE)
     falas, T = [], 0.0
+    import numpy as np
+    ultimo = None; cen_ant = '-'
     for k in cenas:
         if k['mp3']: falas.append((T, k['mp3']))
         n = int(round(k['dur'] * FPS))
+        c = k['c']; cen = c.get('cenario')
+        tr = c.get('transicao', 'auto')
+        cort = ultimo is not None and (tr == 'cortina' or (tr == 'auto' and cen != cen_ant and
+                                                           c.get('corte', 'soco') not in ('lateral', 'zoom')))
         for f in range(n):
-            p.stdin.write(quadro(bg, k, f / FPS, T=T + f / FPS, fm=fm).tobytes())
+            a = np.asarray(quadro(bg, k, f / FPS, T=T + f / FPS, fm=fm))
+            if cort and f < CORT_N: a = cortina(ultimo, a, (f + 1) / CORT_N)
+            p.stdin.write(a.tobytes())
+            if f == n - 1: ultimo = a
+        cen_ant = cen
         T += n / FPS
     p.stdin.close(); p.wait()
     trilha = os.path.join(ROOT, 'assets', 'trilha-padrao.m4a')

@@ -107,6 +107,18 @@ Piloto de referência: `posts/_piloto-desenho/` (Pix por engano, 31 s; não publ
 
 `{"tipo": "steady", "pose": ...}` continua funcionando (= personagem do Steady). Piloto de referência deste formato: `posts/_piloto-episodio/` (roteiro.json, legenda.txt, comentario.txt e video.mp4).
 
+## 6c. Visual v2 — desenho mais vivo (Vini, 27/12/2026; sem cenas de IA, só desenho)
+
+O Vini pediu vídeos bem melhores **sem IA**, com o desenho de sempre. O gerador ganhou:
+
+- **Steady articulado** (`tools/steady_rig.py`): em vez de `pose`, use `"acao"` no personagem do Steady e ele mexe braços e pernas de verdade. `acao`: `parado`, `andar`, `acenar`, `apontar` (+ `alvo`: `direita`/`esquerda`), `comemorar`, `pensar`, `ombros`. `cabeca`: `feliz`, `triste`, `neutro`, `bravo`, `duvida`, `sorriso`, `piscada`. Troca de gesto no meio da fala: `"depois": "comemorar", "depois_em": 9` (índice da palavra). Ele **entra andando** pelo lado mais próximo (desligue com `"entra": "deslizando"`). Mesmo `id` em cenas seguidas = o mesmo Steady continua na tela.
+  - Use `acao` sempre que o Steady **não segura objeto**; use `pose` (P01–P37) só quando a pose tem celular, calculadora, carteira etc. Pelo menos 3 cenas por vídeo com `acao`.
+- **Profundidade**: em cena com `cenario`, o fundo fica levemente desfocado e anda metade do que a câmera anda (paralaxe), então personagem e números "saltam" na frente. Desligue com `"foco": false` ou `"paralaxe": false` na cena.
+- **Cenário vivo**: estrelas piscando (sala/noite), poeira na luz do abajur (sala), nuvens andando (rua), ponto do gráfico pulsando (escritório). A sala tem rodapé, tapete, planta e prateleira.
+- **Transição da marca**: quando o cenário muda de uma cena para a outra, uma faixa diagonal azul-marinho com borda dourada varre a tela (0,33 s). Na cena: `"transicao": "auto"` (padrão), `"cortina"` (sempre) ou `"corte"` (nunca). Cortes `lateral` e `zoom` continuam com o efeito deles.
+- **Granulado de cinema** fino em todo quadro. Ajuste no topo do roteiro: `"acabamento": {"grao": 0.10}` (0 desliga).
+- Piloto de referência: `posts/_piloto-desenho-v2/` (o Pix por engano refeito; não publicar).
+
 ## 7. Conta e precisão (obrigatório, junto com a seção 1 do REVISAO.md)
 
 - Conferir na web a regra vigente antes de roteirizar (Selic, CDI, IPCA, IR, FGC, regras de previdência, isenções, pacotes fiscais). Fonte primária quando der: Banco Central, Receita, Tesouro, CVM, B3, FGC, lei.
