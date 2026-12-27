@@ -44,17 +44,7 @@ Regras narrativas (todas obrigatórias):
 
 ## 4. Gancho (0–3 s)
 
-Banco de gatilhos atualizado e padrão profissional: `GATILHOS.md` (vale acima destes modelos).
-
-
-Modelos de estrutura (escreva os seus, não copie de outras páginas):
-- Promessa com número + desconfiança: "R$ 10 mil a 120% do CDI. Por que alguém pagaria tão caro pelo seu dinheiro?"
-- Contradição: "Seu CDB rende mais que a LCI. Depois do imposto, continua rendendo?"
-- Perda escondida: "Você ganhou R$ 1.000 na previdência. O imposto leva R$ 350 ou R$ 100?"
-- Golpe reconhecível: "A central do banco ligou pra proteger seu investimento. É aí que o golpe começa."
-- Promessa absurda com conta: "O robô promete 1% ao dia. Em um ano, R$ 1.000 viram quanto?"
-- Armadilha de prazo: "Você travou a taxa por 5 anos. E se precisar do dinheiro no segundo ano?"
-Regras: 1ª fala com até ~16 palavras, número dito nas primeiras 6 palavras sempre que der, pergunta em laço aberto (não entrega a resposta), personagem e número aparecendo **no 1º quadro** (nada entra com atraso na cena 1: sem `em` nos elementos principais da cena 1).
+Regra única desde 27/12/2026: skill `.claude/skills/gancho/SKILL.md`. Depois do gancho, a espinha do roteiro segue `.claude/skills/roteiro-retencao/SKILL.md`.
 
 ## 5. Elenco (bíblia visual)
 

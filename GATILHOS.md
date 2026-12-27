@@ -2,6 +2,8 @@
 
 **Decisão do Vini (19/12/2026):** a partir de agora, todo conteúdo sai em nível extremamente profissional: máximo de referência, fluência no vídeo e gatilhos fortes, usando os que mais estão gerando visualização no nicho de finanças agora (dados do Muse e das referências). "Virar a chave": o padrão é 200% do que era. Vale para todos os formatos (episodio, explicativo, lista, carrossel) e é conferido pelo Thiago (gancho) e pelo Rafael (revisão). Atualize este arquivo sempre que o Muse ou as análises trouxerem gatilho novo que funcionou.
 
+> **27/12/2026:** o gancho agora segue só a skill `.claude/skills/gancho/SKILL.md` (moldes, teste das 4 perguntas, processo de 10 ganchos). A tabela abaixo fica como referência de gatilhos; onde ela pedir "dois números" ou "número nas primeiras 6 palavras", vale a skill.
+
 ## 1. Gatilhos que mais estão convertendo em views no nicho (dez/2026)
 
 Fontes: MUSE.md (desempenho do @steadymoneybr de 19/11 a 19/12 e assuntos em alta de 12 a 19/12/2026), @financeirodicas, @financasnoesquema, @ciclosdabolsa.
@@ -30,9 +32,7 @@ Promessa de lucro ou enriquecimento, escassez ou urgência falsa ("só hoje", "�
 ## 3. Padrão profissional de vídeo (o mínimo, todo dia)
 
 **Gancho (0–3 s)**
-- 1º quadro já com o conflito: número grande + elemento principal (celular, personagem, cards) + faixa. Nada entra atrasado na cena 1.
-- 1ª fala com até ~16 palavras e o número nas primeiras 6 palavras; nunca "Oi", "Hoje eu vou", "Você sabia", definição ou contexto.
-- Capa = o gancho, com no máximo 5 palavras fortes na faixa.
+- Segue a skill `.claude/skills/gancho/SKILL.md` (teste das 4 perguntas, moldes, 1º quadro, capa e título iguais ao gancho).
 
 **Fluência e ritmo**
 - Algo novo na tela a cada 1–2 s (elemento entrando, câmera chegando perto, número correndo, objeto acendendo, dinheiro voando, troca de pose); tela parada por mais de 3 s é erro. Técnicas de confecção na seção 6b do EPISODIO.md (câmera que vai até o assunto, objeto com `id` que muda de lugar, etiqueta presa no objeto, partículas, cenário e luz).
@@ -55,4 +55,4 @@ Promessa de lucro ou enriquecimento, escassez ou urgência falsa ("só hoje", "�
 
 ## 4. Teste de 3 segundos (o Rafael aplica, e o Bruno antes dele)
 
-Abra o quadro em 0,5 s e em 2,5 s, sem som. Responda: (1) dá pra entender qual é o problema? (2) tem um número? (3) dá vontade de ver o resto? Se alguma resposta for não, o gancho volta para reescrita antes de qualquer outra coisa.
+Abra o quadro em 0,5 s e em 2,5 s, sem som, e aplique o teste das 4 perguntas da skill `.claude/skills/gancho/SKILL.md` (uma ideia só? é sobre a pessoa? tem tensão? fica uma pergunta aberta?). Se alguma resposta for não, o gancho volta para reescrita antes de qualquer outra coisa.

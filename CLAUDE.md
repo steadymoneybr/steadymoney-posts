@@ -37,6 +37,14 @@ Todos os vídeos do TikTok usam a trilha padrão aprovada pelo Vini (`assets/tri
 8. Quando ele responder "aprovado": `updateScheduledPost` com `draft: false` nos dois posts (mantendo todo o resto). Depois do horário de publicação, se tiver como, confira com `getScheduledPosts` se algum status ficou `ERROR` e avise o Vini se ficou. Se pedir ajuste: ajuste, gere de novo, suba e atualize os posts (continuam rascunho até aprovar).
 9. Marque o tema como `publicado AAAA-MM-DD` em `temas.md` e faça commit/push.
 
+## SKILLS DE CONTEÚDO (Vini, 27/12/2026 — prevalecem sobre qualquer outra regra de gancho, pauta ou roteiro neste repositório e nos prompts das tarefas)
+
+Antes de escolher o tema, escrever o roteiro ou o gancho, leia com Read:
+- `.claude/skills/pauta/SKILL.md` — do assunto ao ângulo; como escrever temas novos para a fila.
+- `.claude/skills/gancho/SKILL.md` — **regra única de gancho** (0–3 s, capa, título): 10 ganchos em 5+ moldes, corte, nota, molde gravado na ficha. Substitui "escreva 3 ganchos" e "pergunta com dois números".
+- `.claude/skills/roteiro-retencao/SKILL.md` — espinha do roteiro e recompras de atenção.
+Passe esses caminhos ao Thiago e ao Rafael junto com o pedido de cada um.
+
 ## MIX DE FORMATOS E VÍDEO DO DIA (Vini, 19/12/2026 — prevalece sobre tudo abaixo sobre formato e vídeo)
 
 A página varia formatos: o que sai em cada dia (Instagram Reel ou carrossel; vídeo episodio, explicativo ou lista) vem da linha de hoje no `PLANO.md`, com as regras do mix e o rodízio padrão no `FORMATOS.md` (revisão do mix toda semana e estratégia a cada 15 dias). Episódio = vídeo curto com história, conforme o `EPISODIO.md` (narrativa, gancho, elenco, checklist) e o `ELENCO.md` (bíblia visual); explicativo = `EXPLICATIVO.md`; lista = seção 2 do `FORMATOS.md`. O gerador continua o `tools/explicativo.py` (parte técnica no `EXPLICATIVO.md`). Pacote do dia: `roteiro.json` com `ficha`, `legenda.txt`, `comentario.txt` (primeiro comentário do Instagram, via `firstCommentText`), vídeo, capa, story e 1 linha na `SERIE.md`. Fila de temas: critérios no topo do `temas.md`. **Padrão de qualidade (Vini, 19/12/2026): todo post segue o `GATILHOS.md`** (gatilhos que mais convertem no nicho agora, gatilhos proibidos, padrão profissional de vídeo e o teste de 3 segundos); nível extremamente profissional, sem exceção.

@@ -8,7 +8,7 @@ O tema bom é um **episódio** (ver `EPISODIO.md`): tem **conflito, número conc
 2. Formato que mais performou (MUSE.md "Desempenho do mês"): custo concreto e alto, golpe reconhecível, promessa absurda que a conta desmonta, comparação de imposto em reais.
 3. Público de quem já investe (renda fixa, FGC, fundos e taxas, FIIs, ações, ETFs, previdência, IR, golpe contra investidor). Salário/orçamento/dívida só se competir com uma decisão de investimento.
 4. Evitar: benefício abstrato que exige pensar, "sonho" distante (viver de renda), tema técnico sem dor (campos de ordem, "o que é X em 3 slides"), rankings de ativos e qualquer coisa que soe como recomendação.
-Ao criar tema novo, escreva no título o **gancho com o número** (ex.: "Vendeu R$ 19 mil em ações sem IR. E se vender mais R$ 2 mil?") e evite pegadinha já usada (confira a `SERIE.md`).
+Ao criar tema novo, siga a skill `.claude/skills/pauta/SKILL.md` (as 5 perguntas, o filtro de força e o formato da linha, com o título já sendo o gancho da skill `gancho`) e evite pegadinha já usada (confira a `SERIE.md`).
 
 | # | Tema | Curso-base | Categoria | Status |
 |---|------|-----------|-----------|--------|

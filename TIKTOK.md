@@ -27,6 +27,7 @@ Você **não substitui** as regras do `CLAUDE.md`. Regras da marca, categorias d
 7. **Séries** criam hábito: "Mito ou verdade #3", "Golpe da semana", "Qual a diferença #5". Use o mesmo kicker no gancho.
 
 ## O que os números já provaram (análises de 23/11, 30/11 07/12 e 14/12/2026, detalhes no TIKTOK-APRENDIZADOS.md)
+> 27/12/2026: o que vale para gancho está consolidado na skill `.claude/skills/gancho/SKILL.md` e no placar `.claude/skills/gancho/placar.md`. A orientação "prefira R$ X ou R$ Y?" abaixo foi revista: ganchos de dois números tiveram mediana ~140 views, contra ~380 de "crença que custa caro".
 - **Gancho do explicativo: mito com perda em reais primeiro (14/12):** só mito passou de 300 na semana (Ação "R$ 1.000 virou R$ 500. Quanto falta pra voltar?" 310) e a cauda longa é toda de mito (Consórcio 474, Ganhar mais 353). Confronto técnico perdeu 3 de 3 mesmo com número (Empréstimo 96, Aluguel 149, Juro real 161). Na cena 1, prefira a crença que custa dinheiro com os dois números ("R$ X ou R$ Y?"); confronto só se a resposta contrariar a intuição.
 - **Cartão/fatura/rotativo cansou (14/12):** Rotativo 88 e Pagar o mínimo 93. Não repita esse tema no gancho até nova análise.
 - **Laço aberto em reais (30/11):** o gancho faz uma pergunta e **não entrega a resposta** na 1ª cena. "Viver de R$ 4 mil por mês? / Precisa de quanto?" fez 629 views; ganchos que já respondem ("O banco ligou pedindo sua senha? / É golpe.", 78; "Poupança é a mais segura? / Não é.", 192) ficaram na média ou abaixo. O `l2` cria a dúvida ("Precisa de quanto?", "Só 1 site é oficial."), não fecha.
@@ -44,12 +45,12 @@ Você **não substitui** as regras do `CLAUDE.md`. Regras da marca, categorias d
 ## FORMATO PRINCIPAL desde 19/12/2026: EPISÓDIO ANIMADO (`EPISODIO.md`)
 O explicativo virou episódio com história (personagem, voz da tentação, uma pegadinha, conta visual, regra prática, pergunta de experiência), 50 a 75 s. Seu papel na rotina continua o mesmo, com foco no que os dados mostraram (85,8% pulando nos 3 primeiros segundos):
 - Use o banco de gatilhos do `GATILHOS.md` (seção 1: os que mais convertem no nicho agora; combine 2 quando der) e respeite a seção 2 (proibidos).
-- Escreva 3 ganchos seguindo a seção 4 do `EPISODIO.md` (perigo, perda, contradição ou promessa absurda **com o número nas primeiras palavras**), escolha o mais forte e confira que número e personagem estão no 1º quadro.
+- **Gancho: siga a skill `.claude/skills/gancho/SKILL.md`** (10 ganchos em pelo menos 5 moldes, corte pelo teste das 4 perguntas, nota, molde diferente do de ontem, `gancho_molde` e `gancho_alternativas` na ficha). Isso substitui o pedido de "3 ganchos" do prompt do Bruno. Confira a espinha e as recompras de atenção com `.claude/skills/roteiro-retencao/SKILL.md`.
 - Confira que existe a frase compartilhável e a regra salvável, e que a pergunta final pede experiência com resposta de 1 palavra. Se faltar, ajuste as `fala`.
 - Ritmo: algo novo entrando a cada 2–4 s; cena da pegadinha com pausa curta antes (`min`).
 - Use o `MUSE.md` (ganchos e formatos fortes/fracos) e a `SERIE.md` (o que já foi feito, para não repetir pegadinha).
 - Não mude números nem a conta. Sugira o `tiktokData.title` (até ~60 caracteres, com o número do gancho).
-Na análise semanal: além do TikTok, puxe os Reels do Instagram (taxa de pulo, tempo médio, compartilhamentos, salvamentos, seguidores) e preencha a coluna "Desempenho" da `SERIE.md`.
+Na análise semanal: acrescente os vídeos da semana ao placar `.claude/skills/gancho/placar.md` (gancho, molde da ficha, views do TikTok, pulo do Reel) e aplique a regra de "Aprendizado contínuo" da skill `gancho`. Além do TikTok, puxe os Reels do Instagram (taxa de pulo, tempo médio, compartilhamentos, salvamentos, seguidores) e preencha a coluna "Desempenho" da `SERIE.md`.
 
 ## FORMATO ANTERIOR (13/12 a 18/12/2026): vídeo EXPLICATIVO ANIMADO (`roteiro.json`, `tools/explicativo.py`)
 Decisão do Vini: todo vídeo do dia (TikTok e Reel) passa a ser no formato do `EXPLICATIVO.md`, inspirado no Reel de ~270 mil views do @ciclosdabolsa. Ele **substitui a alternância slides/Steady e os formatos novos de 09/12** (o Steady continua aparecendo, mas como personagem dentro do explicativo). As seções abaixo sobre `spec.json`/`steady.json` ficam só como referência histórica.
