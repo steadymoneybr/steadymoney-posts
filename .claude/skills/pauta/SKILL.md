@@ -5,7 +5,7 @@ description: Transforma um assunto em pauta forte (ângulo, tensão, pegadinha) 
 
 # Pauta — do assunto ao ângulo
 
-**Quais linhas de tema a página cobre** (o que entra e o que sai da fila) fica no topo do `temas.md` e é decisão do Vini. Esta skill não muda isso: ela ensina a transformar qualquer tema aprovado em uma pauta que segura, e a escrever os temas novos quando a fila for reposta.
+**Quais linhas de tema a página cobre** (o que entra e o que sai da fila) fica no topo do `temas.md` e é decisão do Vini. **Desde 27/12/2026 são as 3 linhas fixas** ([L1] seu dinheiro "seguro" não é tão seguro, metade dos posts; [L2] imposto ou taxa em reais; [L3] golpe pouco conhecido, no máximo 1 por semana). A linha vem antes de qualquer alternância de categoria de capa, inclusive a dos prompts das tarefas: todo tema escolhido ou criado tem uma linha, e tema fora delas não entra. Esta skill não muda as linhas: ela ensina a transformar qualquer tema aprovado em uma pauta que segura, e a escrever os temas novos quando a fila for reposta.
 
 ## A diferença entre tema e pauta
 
@@ -36,7 +36,7 @@ Nota de 1 a 3 em cada; pauta com menos de 10 de 15 não entra:
 ## Escrevendo temas novos para a fila
 
 Cada linha do `temas.md` sai no formato:
-`<gancho pronto, seguindo a skill gancho> (pegadinha: <1 frase>)` + curso-base + categoria + `pendente`.
+`[L1|L2|L3] <gancho pronto, seguindo a skill gancho> (pegadinha: <1 frase>)` + curso-base + categoria + `pendente`.
 
 - O título já é o gancho (skill `gancho`, teste das 4 perguntas). Nada de "O que é X" ou "X em 3 slides".
 - Varie os moldes de gancho dentro da leva (nenhum molde com mais de 1/4 dos temas novos).
