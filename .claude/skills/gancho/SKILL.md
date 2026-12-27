@@ -26,7 +26,7 @@ Teste das 4 perguntas (todas têm que ser SIM):
 
 Número: ajuda quando é **um** valor concreto e redondo que a pessoa reconhece (R$ 10 mil, R$ 4 mil por mês, 1% ao dia). Dois números lado a lado só quando a diferença é chocante à primeira vista sem conta. Porcentagem abstrata (446% x 194,7%: 87 views) não.
 
-## Os 8 moldes (rodar entre eles; nunca o mesmo molde 2 dias seguidos)
+## Os 9 moldes (rodar entre eles; nunca o mesmo molde 2 dias seguidos)
 
 | Molde | Estrutura | Exemplo (escreva o seu) |
 |---|---|---|
@@ -38,8 +38,17 @@ Número: ajuda quando é **um** valor concreto e redondo que a pessoa reconhece 
 | **No meio da ação** | Abre com o fato acontecendo com "você" | "Caiu um Pix de R$ 4.800 que não é seu." |
 | **Erro de quem já investe** | Identificação + ameaça | "Se o seu CDB é de banco pequeno, olha isso." |
 | **Notícia que mexe no bolso** | Fato novo e real + "e o seu dinheiro?" | "LCI vai ter IR. O que muda pra quem já tem?" |
+| **Contagem até o impacto** | Algo prestes a acontecer com o dinheiro + contador regressivo visível; quase não precisa de fala | Pilha de R$ 10 mil, a "taxa" chegando perto, contador "DIAS ATÉ O RESGATE 30… 29…" |
 
 Proibidos no gancho: "Você sabia", "Hoje vou", saudação, definição, nome de conceito na abertura ("O que é come-cotas"), resposta entregue, porcentagem abstrata, dois números que exigem conta, clickbait que o vídeo não entrega, promessa de lucro, urgência falsa, marca real.
+
+### Contagem até o impacto (referência do Vini, 27/12/2026)
+Veio de um Reel que o Vini mandou: no 1º quadro, um balão laranja e uma agulha descendo devagar, com um contador "FRAMES ATÉ O IMPACTO" caindo (468… 106… 46). A pessoa fica esperando o estouro, sem precisar ler nada. Quando estoura, a tela fala com ela: "Você ficou 8 segundos esperando o balão estourar", e depois "E ainda está aqui: 00:12". Funciona por **antecipação**: o cérebro quer ver o fim de uma ação que já começou.
+Como usar aqui, no gerador atual (`contador` com `id` contando pra baixo, `dinheiro`, objetos do Steady como O26 nota pegando fogo, O20 ampulheta, O17 cadeado):
+- A coisa prestes a acontecer **é o tema**: o dinheiro sendo taxado, o prazo de carência acabando, o Pix saindo, o saldo derretendo. No Reel de referência o balão não tinha nada a ver com o assunto. Aqui isso seria clickbait (proibido): a contagem tem que levar à pegadinha.
+- O contador fica no topo e cai de verdade, com números certos (conta em python). Nada de "você perdeu R$ X enquanto assistia" com conta inventada.
+- O impacto acontece até 8 s e vira o 1º "só que…" (skill `roteiro-retencao`).
+- Do Reel de referência **não** usamos: "Comenta PALAVRA que eu te mando" e "link na bio" (proibidos pela marca), nem o balão, o texto ou a identidade visual dele.
 
 ## Processo (o Thiago faz; no carrossel, o Bruno)
 

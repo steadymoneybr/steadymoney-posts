@@ -25,6 +25,8 @@ No lista: cada item é um "só que…"; o item mais forte fica em 3º lugar (nã
 - **A cada 6–10 s uma virada falada**: "só que", "mas olha o detalhe", "e piora", "agora a parte que ninguém conta". Nunca duas cenas seguidas só explicando.
 - **Laço aberto visível**: a pergunta do gancho fica num canto da tela (ou um saldo/contador que muda) até ser respondida.
 - **Prometa a recompensa cedo**: até 8 s, diga que tem uma regra/conta no fim ("e no fim eu te mostro como conferir em 10 segundos").
+- **Fale com o que a pessoa acabou de fazer** (referência de 27/12/2026): depois do impacto ou da pegadinha, uma tela curta que aponta o comportamento dela ("Você esperou 8 segundos pra ver isso. Seu dinheiro espera 2 anos de carência."). Quebra o ritmo e prende. Uma vez por vídeo, no máximo, e ligada ao tema.
+- **Lista de dores empilhada**: "Mas você…" e 2 ou 3 cartões entrando um a um ("não confere o FGC", "não lê a taxa", "resgata antes do prazo"). Cada cartão é um "só que…" curto e visual.
 - **Corte o meio morto**: se uma cena pode sair sem a história quebrar, sai. Duração boa é a menor que conta a história inteira.
 
 ## Frases
