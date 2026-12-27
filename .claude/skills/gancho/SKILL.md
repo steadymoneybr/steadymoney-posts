@@ -68,4 +68,4 @@ Como usar aqui, no gerador atual (`contador` com `id` contando pra baixo, `dinhe
 
 ## Aprendizado contínuo
 
-O placar por molde fica em `.claude/skills/gancho/placar.md`. Toda segunda o Thiago (análise semanal) acrescenta os vídeos da semana com o molde e as views no TikTok e, quando houver, a taxa de pulo do Reel. Depois de 3+ vídeos por molde, molde com mediana abaixo de 150 sai do rodízio e molde acima de 300 pode aparecer 2 vezes por semana. Mude este arquivo só com número que sustente.
+O placar por molde fica em `.claude/skills/gancho/placar.md`. Toda segunda o Thiago (análise semanal) acrescenta os vídeos da semana com o molde e as views no TikTok e, quando houver, a taxa de pulo do Reel. Depois de 3+ vídeos por molde, molde com mediana abaixo de 150 sai do rodízio e molde acima de 300 pode aparecer 2 vezes por semana. Mude este arquivo só com número que sustente. Para comparar duas variações de propósito, use a skill `teste-gancho`; para entender um vídeo que estourou, a skill `engenharia-reversa`.

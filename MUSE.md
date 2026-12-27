@@ -17,6 +17,8 @@ O Vini pergunta ao Muse e encaminha as respostas ao Claude, que registra aqui. O
 - Compare os aprendizados do TikTok com o último "Desempenho do mês" do Instagram (o vídeo é o mesmo nas duas redes). Se os dois apontarem o mesmo padrão, trate como mais confiável e reflita no `TIKTOK-APRENDIZADOS.md`.
 - Nas 3 ideias de pauta da semana, priorize assuntos da entrada mais recente de "Assuntos em alta".
 
+**Vídeo ou post que está bombando** (do Muse ou de referência que o Vini mandar): analise com a skill `.claude/skills/engenharia-reversa/SKILL.md` e registre em `casos.md`.
+
 **Quem registra:** o Claude, na conversa com o Vini, sempre que ele trouxer uma resposta do Muse. Resuma (não cole a resposta inteira), com a data. Mantenha no máximo 8 entradas em "Assuntos em alta" e 6 em "Desempenho do mês"; apague as mais antigas.
 
 ## Assuntos em alta

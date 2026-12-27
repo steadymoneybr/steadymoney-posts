@@ -43,7 +43,9 @@ Antes de escolher o tema, escrever o roteiro ou o gancho, leia com Read:
 - `.claude/skills/pauta/SKILL.md` — do assunto ao ângulo; como escrever temas novos para a fila.
 - `.claude/skills/gancho/SKILL.md` — **regra única de gancho** (0–3 s, capa, título): 10 ganchos em 5+ moldes, corte, nota, molde gravado na ficha. Substitui "escreva 3 ganchos" e "pergunta com dois números".
 - `.claude/skills/roteiro-retencao/SKILL.md` — espinha do roteiro e recompras de atenção.
+- `.claude/skills/teste-gancho/SKILL.md` — antes do gancho, veja em `.claude/skills/teste-gancho/testes.md` se hoje tem letra (A/B) no teste ativo; se tiver, faça aquela versão e grave `"teste"` na ficha.
 Passe esses caminhos ao Thiago e ao Rafael junto com o pedido de cada um.
+Outras skills (fora da rotina diária): `.claude/skills/engenharia-reversa/SKILL.md` (por que um vídeo estourou; casos em `casos.md`) e `.claude/skills/resposta-comentarios/SKILL.md` (respostas a comentários e DMs que o Vini colar).
 
 ## MIX DE FORMATOS E VÍDEO DO DIA (Vini, 19/12/2026 — prevalece sobre tudo abaixo sobre formato e vídeo)
 
