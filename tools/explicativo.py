@@ -1330,7 +1330,7 @@ def render(rot_path, out, check=False):
         return
     mudo = tempfile.mktemp(suffix='.mp4')
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
-                          '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22',
+                          '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24',
                           '-pix_fmt', 'yuv420p', mudo], stdin=subprocess.PIPE)
     falas, T = [], 0.0
     import numpy as np
