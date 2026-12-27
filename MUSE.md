@@ -21,6 +21,17 @@ O Vini pergunta ao Muse e encaminha as respostas ao Claude, que registra aqui. O
 
 ## Assuntos em alta
 
+### 26/12/2026 (semana de 19 a 26/12; o Muse olhou posts públicos de outras contas: likes, comentários e views, sem retenção, salvamentos nem seguidores; contas grandes têm vantagem)
+Prioridade (cabem no explicativo com conta e pegadinha):
+1. **IR de 5% em LCI, LCA, CRI, CRA e LIG — prazo até 31/12:** CONFERIDO na Lei 15.588/2026 (art. 36: IR de 5% na fonte para pessoa física; art. 38: ficam fora os títulos "emitidos e integralizados até 31/12/2026", inclusive se vendidos depois no secundário; efeitos a partir de 01/01/2027). Já saiu post em 22/12 (LCI isenta 88% x LCI nova 94% com IR): o ângulo novo é a **pegadinha da integralização e da renovação automática** (título comprado em dezembro mas liquidado em janeiro, ou letra que o banco renova sozinho, pode cair na regra nova; a Receita ainda não esclareceu, então dizer "pode", nunca "vai"). Gancho que funcionou fora: "R$ 1.000 de rendimento viram R$ 950" (carrossel com conta, 2 mil likes e 600 comentários em menos de 1 dia). Carrossel com conta venceu; carrossel institucional de banco sobre a regra flopou.
+2. **PGBL até o fim do ano:** post já sai em 27/12. Gancho com o valor economizado no início funcionou ("Até R$ 3.960 a menos de IR" para quem ganha R$ 10 mil/mês; conferir a conta antes de usar). Não repetir o tema antes de 2027.
+3. **Golpe do "regularize seu Pix" / boato de taxação do Pix:** maior alcance da semana fora (Reel de desmentido direto, 765 mil views). Para quem já investe: falsa central, "transferir para conta segura", resgate forçado. Ótimo para ALERTA DE GOLPE, só com fatos confirmados.
+4. **Dividendo alto não é renda garantida (FIIs em dezembro):** conceito/mito, sem tickers, sem agenda de pagamentos e sem mostrar carteira.
+5. **Bitcoin como história de patrimônio x promessa de rendimento de plataforma:** história com número gigante gerou conversa; o Reel de plataforma cripto "até 120% do CDI" teve views mas quase nenhum like (curiosidade, não confiança). Ângulo para nós: risco, custódia e ausência de FGC, sem citar marca nem recomendar.
+Perdendo força: 13º + Tesouro Reserva (o gatilho do 13º passou), explicação institucional de regra nova, promessa de rendimento de plataforma e lista genérica sem critério.
+Evitar (fere as regras da marca ou não serve): "melhores investimentos para 2027"/carteira pronta, agenda de dividendos com tickers, mostrar carteira real, política partidária como motor de alcance, Reel de rosto na câmera ou entrevista (o Vini não aparece) e CTA "comenta EU QUERO" (infla comentário sem trazer público).
+Lição de formato: número concreto em reais no gancho e urgência legítima (prazo real) puxaram o engajamento; sequência sugerida pelo Muse para a virada do ano: imposto novo → dividendo que não é renda → carteira por critério (sem ativos) → golpe do Pix/"conta segura".
+
 ### 19/12/2026 (semana de 12 a 19/12; números citados pelo Muse precisam ser conferidos na web antes de usar)
 Prioridade (o Muse e o Claude concordam, cabem no explicativo com conta e pegadinha):
 1. **Imposto de 5% em LCI, LCA, CRI e CRA a partir de 2027 (pacote fiscal):** confronto "isenta hoje numa taxa fraca x tributada com taxa melhor", conta líquida em reais, pegadinha do prazo. Confirmar regra, alíquota e data na fonte oficial.
