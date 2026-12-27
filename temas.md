@@ -79,4 +79,5 @@ Ao criar tema novo, siga a skill `.claude/skills/pauta/SKILL.md` (as 5 perguntas
 | 63 | Fundo de renda fixa com taxa de 2% ao ano x Tesouro Selic: quem entrega mais em 5 anos? | Finanças Intermediário | confronto | pendente |
 | 64 | Resgatou o CDB com 20 dias: o IOF levou quanto do rendimento? (liquidez diária x IOF) | Renda Fixa | mito | pendente |
 | 65 | Vendeu o imóvel com lucro: reinvestir em 180 dias zera o imposto? (confirmar regra vigente) | Finanças Avançado | mito | pendente |
-| 66 | 3 taxas que você paga sem ver: a 3ª leva R$ 1.000 antes de render (custódia, performance, carregamento) | Finanças Intermediário | conceito | rascunho 2026-12-24 (aguardando aprovação) |
+| 66 | 3 taxas que você paga sem ver: a 3ª leva R$ 1.000 antes de render (custódia, performance, carregamento) | Finanças Intermediário | conceito | publicado 2026-12-30 (já agendado no Metricool pelo Vini em 27/12; não refazer) |
+| 67 | LCI/LCA comprada em dezembro: ainda é isenta? R$ 1.000 de rendimento viram R$ 950 (integralização até 31/12/2026 e renovação automática) | Renda Fixa | mito | reservado para 29/12/2026 (Vini, 27/12) |
