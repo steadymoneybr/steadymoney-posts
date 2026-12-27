@@ -1,0 +1,73 @@
+{
+ "formato": "curiosidade",
+ "pilar": "ADIVINHA QUEM É",
+ "tag": "Adivinha quem é",
+ "vtag": "Adivinha quem é",
+ "vfoot": "Adivinha quem é",
+ "kicker": "Adivinha quem é",
+ "hook": "Nunca perdeu<br>com Pelé.",
+ "hook_size": 180,
+ "lead": "Foram 40 jogos juntos pela Seleção, sem nenhuma derrota. Três pistas, resposta no último slide.",
+ "date": "27.12.2026",
+ "source": "Wikipedia / Al Jazeera / Diário do Nordeste / Lance",
+ "slides": [
+  {
+   "tag": "1 de 4 · Pista 1",
+   "big": "2x",
+   "title": "campeão do mundo",
+   "text": "Ganhou as Copas de 1958, na Suécia, e de 1962, no Chile."
+  },
+  {
+   "tag": "2 de 4 · Pista 2",
+   "big": "1962",
+   "title": "melhor jogador da Copa",
+   "text": "Com Pelé machucado no 2º jogo, levou a Bola de Ouro e foi um dos artilheiros, com 4 gols."
+  },
+  {
+   "tag": "3 de 4 · Pista 3",
+   "big": "6 cm",
+   "title": "de diferença entre as pernas",
+   "text": "A perna direita era mais curta que a esquerda, e os joelhos eram tortos."
+  },
+  {
+   "tag": "4 de 4 · Resposta",
+   "big": "<span style='font-size:190px'>Garrincha</span>",
+   "title": "Mané, a Alegria do Povo",
+   "text": "Com ele e Pelé em campo, a Seleção fez 40 jogos: 36 vitórias, 4 empates e nenhuma derrota."
+  }
+ ],
+ "cta": "Acertou antes da última pista?",
+ "beats": [
+  {
+   "big": "NUNCA PERDEU<br>COM PELÉ",
+   "small": "40 jogos juntos",
+   "dur": 1.9,
+   "size": 150
+  },
+  {
+   "big": "2X CAMPEÃO<br>DO MUNDO",
+   "small": "Copas de 1958 e 1962",
+   "dur": 1.9,
+   "size": 165
+  },
+  {
+   "big": "O MELHOR<br>DE 1962",
+   "small": "Bola de Ouro e 4 gols",
+   "dur": 1.9,
+   "size": 200
+  },
+  {
+   "big": "PERNA 6 CM<br>MAIS CURTA",
+   "small": "E os joelhos tortos. Já sabe?",
+   "dur": 1.9,
+   "size": 165
+  },
+  {
+   "big": "GARRINCHA!",
+   "small": "Acertou antes da última pista?",
+   "dur": 1.9,
+   "size": 170
+  }
+ ],
+ "theme": "claro"
+}
