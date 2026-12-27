@@ -22,7 +22,7 @@ Abra e leia TUDO: cada slide e cada quadro do vídeo com a ferramenta de leitura
 - Erros de português, acentuação, concordância.
 - Tom: simples, direto, informal ("pra", "você"). Sem jargão sem explicação.
 - Carrossel tem 6 slides (capa + 5 internos "N DE 5"), o último com a pergunta.
-- **Legenda (padrão novo de 13/12/2026, seção "Legenda" do EXPLICATIVO.md):** abre com 📊 + a pergunta do gancho + a virada + 👇; tem os lados com 🟡/🟢 (mesma ordem dos cartões do vídeo), "🧮 A CONTA" com as premissas ditas, "💡 A pergunta certa", "⚠️ A PEGADINHA", "📌 RESUMINDO", "💬 Comenta aqui:" com pergunta de 1 palavra, "Salva esse post pra … 📎" e exatamente 5 hashtags em CamelCase com acento, sem disclaimer. Legenda curta ou no padrão antigo de 1️⃣ a 5️⃣ → AJUSTAR. Todo número da legenda bate com o vídeo.
+- **Legenda (padrão novo de 13/12/2026, seção "Legenda" do EXPLICATIVO.md):** abre com 📊 + a pergunta do gancho + a virada + 👇; tem os lados com 🟡/🟢 (mesma ordem dos cartões do vídeo), "🧮 A CONTA" com as premissas ditas, "💡 A pergunta certa", "⚠️ A PEGADINHA", "📌 RESUMINDO", "💬 Comenta aqui:" com pergunta de 1 palavra, "Salva esse post pra … 📎" e exatamente 5 hashtags em CamelCase com acento, sem disclaimer. Legenda curta ou no padrão antigo de 1️⃣ a 5️⃣ → AJUSTAR. Todo número da legenda bate com o vídeo. Legenda com mais de 2.150 caracteres (conte em UTF-16, como no `EXPLICATIVO.md`) → AJUSTAR (alta): acima de 2.200 o Instagram e o TikTok recusam a publicação.
 - Slides e legenda dizem a mesma coisa (sem contradição).
 
 ### 4. Visual

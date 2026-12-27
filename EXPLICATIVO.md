@@ -87,6 +87,8 @@ Cada cena tem `fala` (o que o narrador diz; vira a legenda na tela) e `visual` (
 
 ## Legenda (padrão do vídeo de 270 mil views, vale para todo post do dia)
 
+> **Limite de tamanho (27/12/2026): no máximo 2.150 caracteres**, contando emojis (meça com `python3 -c "import sys;t=open(sys.argv[1],encoding='utf-8').read().rstrip();print(len(t.encode('utf-16-le'))//2)" legenda.txt`). Instagram e TikTok recusam legenda acima de 2.200: o post falha na hora de publicar (Instagram: "Media container not created by unknown cause"; TikTok: erro 400 "request post info is empty or incorrect"). Foi isso que derrubou os posts de 20/12 e 26/12. Se passar, corte primeiro o parágrafo de contexto logo depois do gancho e as repetições do "📌 RESUMINDO"; nunca corte números, premissas ou avisos de risco.
+
 ```
 📊 <Pergunta do gancho, igual à capa>? A resposta é: <virada curta, ex.: depende>. Neste vídeo eu te mostro <de quê>. 👇
 
