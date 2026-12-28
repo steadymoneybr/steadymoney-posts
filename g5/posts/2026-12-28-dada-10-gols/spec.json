@@ -1,0 +1,73 @@
+{
+ "formato": "curiosidade",
+ "pilar": "ABSURDO",
+ "tag": "Absurdo",
+ "vtag": "Absurdo",
+ "vfoot": "Dadá Maravilha, 1976",
+ "kicker": "Sport x Santo Amaro · 1976",
+ "hook": "Um cara.<br>10 gols.<br>Num jogo.",
+ "hook_size": 175,
+ "lead": "Campeonato Pernambucano de 1976. Um centroavante fez sozinho 10 dos 14 gols do time.",
+ "date": "28.12.2026",
+ "source": "Wikipedia / Tribuna PR / Trivela / Lance",
+ "slides": [
+  {
+   "tag": "1 de 4 · O jogo",
+   "big": "14x0",
+   "title": "Sport x Santo Amaro",
+   "text": "Campeonato Pernambucano de 1976. O Sport fez 14 e não levou nenhum."
+  },
+  {
+   "tag": "2 de 4 · O artilheiro",
+   "big": "10",
+   "title": "gols de um jogador só",
+   "text": "Dario, o Dadá Maravilha, fez 10 dos 14 gols. Os outros jogadores fizeram 4, juntos."
+  },
+  {
+   "tag": "3 de 4 · Nem o Rei",
+   "big": "8",
+   "title": "foi o máximo de Pelé",
+   "text": "O Rei fez 8 no Santos 11x0 Botafogo-SP, em 1964. Os 10 do Dadá viraram o recorde em jogo oficial no Brasil."
+  },
+  {
+   "tag": "4 de 4 · O personagem",
+   "big": "1970",
+   "title": "campeão do mundo",
+   "text": "Estava no elenco do tri. E é dele a frase: \"Não existe gol feio, feio é não fazer gol.\""
+  }
+ ],
+ "cta": "Alguém bate isso? Sim ou não?",
+ "beats": [
+  {
+   "big": "UM CARA,<br>10 GOLS",
+   "small": "Num jogo só.",
+   "dur": 2.0,
+   "size": 190
+  },
+  {
+   "big": "14 A 0",
+   "small": "Sport x Santo Amaro, 1976",
+   "dur": 2.0,
+   "size": 240
+  },
+  {
+   "big": "DADÁ<br>MARAVILHA",
+   "small": "Fez 10 dos 14 gols",
+   "dur": 2.0,
+   "size": 180
+  },
+  {
+   "big": "NEM PELÉ<br>FEZ TANTO",
+   "small": "O máximo dele foi 8, em 1964",
+   "dur": 2.0,
+   "size": 175
+  },
+  {
+   "big": "IMPOSSÍVEL?",
+   "small": "Comenta: sim ou não",
+   "dur": 2.0,
+   "size": 170
+  }
+ ],
+ "theme": "laranja"
+}
