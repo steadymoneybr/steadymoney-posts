@@ -25,4 +25,16 @@ Linhas antes de 27/12/2026 foram classificadas depois, na análise que criou est
 | 2026-12-15 | Restituição de R$ 2.400: ganhou ou perdeu R$ 232? | dois números (antigo) | 134 | 100% |
 | 2026-12-16 | Mesmo lucro de R$ 2 mil: ação ou FII paga R$ 400? | dois números (antigo) | 321 | — |
 | 2026-12-17 | Previdência: imposto de R$ 350 ou R$ 100? | dois números (antigo) | 132 | 57,1% |
-| 2026-12-19 | Vacância: FII de R$ 90 cai só pra R$ 72? | dois números (antigo) | 209 | 61,4% |
+| 2026-12-19 | Vacância: FII de R$ 90 cai só pra R$ 72? | dois números (antigo) | 394 (9 dias; 209 com 2) | 61,7% |
+| 2026-12-21 | 120% do CDI pros seus R$ 10 mil. Por que alguém pagaria tão caro? | promessa absurda | 333 | 85,2% (repost) |
+| 2026-12-22 | 88% isenta ou 94% com imposto: qual LCI rende mais? | dois números (antigo) + notícia | 381 | — (carrossel não saiu) |
+| 2026-12-23 | Manda R$ 2 mil no Pix, recebe R$ 10 mil em 7 dias. | promessa absurda (golpe batido) | 91 | 83,5% (repost) |
+| 2026-12-27 | R$ 3.300 a menos de IR… e depois a Receita cobra R$ 4.200? | custo escondido | 129 (1 dia; rever em 04/01) | 76,9% (sem repost) |
+
+## Situação dos moldes (Thiago, 28/12/2026; regra de "Aprendizado contínuo" da SKILL.md)
+- **Crença que custa caro:** 4 vídeos, mediana 383 → acima de 300: pode aparecer 2 vezes por semana.
+- **Promessa absurda:** 4 vídeos, mediana 259 → segue no rodízio. Com produto de investidor foi bem (479, 333); com golpe conhecido caiu (185, 91).
+- **Custo escondido:** 3 vídeos (474, 149, 129 com 1 dia) → decidir em 04/01, quando o PGBL tiver 7 dias.
+- **Dois números (antigo):** 9 vídeos, mediana 150 (fora da regra desde 27/12). Atenção: os três maiores (394, 381, 321) são investimento/imposto; os de dívida ficaram em 96–134. O assunto pesa tanto quanto o molde.
+- Pedido suspeito, meta em reais, no meio da ação: 1 vídeo cada (681, 629, 310). Erro de quem já investe, notícia que mexe no bolso e contagem até o impacto: ainda sem vídeo.
+- Pulo do Reel só se compara na mesma condição de repost (repostado pelo Vini pula mais: 80,9–86,8%).
