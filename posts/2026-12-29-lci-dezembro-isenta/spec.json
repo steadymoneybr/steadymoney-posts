@@ -1,0 +1,94 @@
+{
+ "ficha": {
+  "formato": "carrossel (Instagram) + explicativo (TikTok)",
+  "linha": "[L2] imposto em reais",
+  "decisao": "Aplicar numa LCI/LCA nos últimos dias de dezembro, ou deixar uma LCI que vence em 2027 renovar sozinha, contando que vai continuar isenta",
+  "pegadinha": "A lei não olha a data do pedido: só fica isenta a letra emitida E integralizada (dinheiro pago) até 31/12/2026. Dinheiro que só entra em 2027, ou renovação automática em 2027, pode cair nos 5% de IR (a Receita ainda não esclareceu a renovação)",
+  "valor_exemplo": "Exemplo hipotético: R$ 20 mil numa LCI a 90% do CDI por 1 ano, CDI de hoje (13,65% ao ano, 24/12/2026) mantido, capitalização diária em 252 dias úteis: isenta rende R$ 2.441; com IR de 5% na fonte, R$ 2.319 (R$ 122 a menos). Cada R$ 1.000 de rendimento viram R$ 950",
+  "quem_perde": "Quem aplica achando que comprou isenta, mas o dinheiro só entra em 2027, ou quem deixa a letra renovar sozinha: pode perder R$ 122 por ano a cada R$ 20 mil",
+  "regra": "Antes de aplicar ou renovar: o dinheiro saiu da conta em 2026? A letra vai renovar sozinha em 2027? Na dúvida, pergunte ao banco por escrito",
+  "frase_compartilhavel": "Pra lei, vale a data do dinheiro, não a do clique.",
+  "pergunta_final": "Você já deixou uma LCI renovar sozinha? SIM ou NÃO",
+  "fontes": "as mesmas do roteiro.json (Lei 15.588/2026 arts. 36, 38 e 40; Seu Dinheiro 2026; Portal de Finanças CDI 24/12/2026; O Povo 22/12/2026 sobre compensação bancária; consultadas em 29/12/2026)"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "LCI de dezembro<br>ainda é isenta?",
+   "sub": "R$ 1.000 de rendimento podem<br>virar R$ 950. Depende da data.",
+   "category": "mito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — LCI de dezembro",
+   "big": "5%",
+   "sub": "A regra nova",
+   "bullets": [
+    "Lei 15.588, sancionada em 15/12/2026",
+    "IR de 5% na fonte nas letras novas",
+    "Vale pra LCI, LCA, CRI, CRA e LIG",
+    "R$ 1.000 de rendimento viram R$ 950"
+   ],
+   "quote": "O imposto sai antes<br>de cair na sua conta."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — LCI de dezembro",
+   "big": "−R$ 122",
+   "sub": "Quanto custa em 1 ano",
+   "bullets": [
+    "Exemplo: R$ 20 mil a 90% do CDI",
+    "CDI de hoje, 13,65% ao ano, mantido",
+    "Isenta: rende R$ 2.441",
+    "Com IR de 5%: rende R$ 2.319"
+   ],
+   "quote": "Mesma letra, mesma taxa.<br>Só muda a data."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — LCI de dezembro",
+   "big": "2 datas",
+   "sub": "O que a lei exige",
+   "bullets": [
+    "Emitida até 31/12/2026",
+    "E integralizada até 31/12/2026",
+    "Integralizar = o seu dinheiro entrar",
+    "Entrou só em 2027? Pode pagar 5%"
+   ],
+   "quote": "Vale a data do dinheiro,<br>não a do clique."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — LCI de dezembro",
+   "big": "Renovou?",
+   "sub": "A renovação automática",
+   "bullets": [
+    "Sua LCI vence em 2027 e renova sozinha",
+    "Pode contar como título novo",
+    "Aí entra a regra dos 5%",
+    "A lei não fala disso; a Receita não esclareceu"
+   ],
+   "quote": "Pergunte ao banco<br>antes de vencer."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — LCI de dezembro",
+   "big": "Antes",
+   "sub": "De aplicar ou renovar",
+   "bullets": [
+    "O dinheiro saiu da conta em 2026?",
+    "Vai renovar sozinha em 2027?",
+    "Na dúvida, pergunte ao banco por escrito"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>já deixou uma LCI<br>renovar sozinha? SIM ou NÃO"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Vale a data do dinheiro",
+   "LCI nova: IR de 5% em 2027",
+   "Renovou em 2027? Pode pagar"
+  ]
+ }
+}

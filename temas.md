@@ -92,7 +92,7 @@ Ao criar tema novo, siga a skill `.claude/skills/pauta/SKILL.md` (as 5 perguntas
 | 64 | [L2] Resgatou o CDB com 20 dias: o IOF levou quanto do rendimento? (liquidez diária x IOF) | Renda Fixa | mito | pendente |
 | 65 | [L2] Vendeu o imóvel com lucro: reinvestir em 180 dias zera o imposto? (confirmar regra vigente) | Finanças Avançado | mito | pendente |
 | 66 | 3 taxas que você paga sem ver: a 3ª leva R$ 1.000 antes de render (custódia, performance, carregamento) | Finanças Intermediário | conceito | publicado 2026-12-30 (já agendado no Metricool pelo Vini em 27/12; não refazer) |
-| 67 | [L2] LCI/LCA comprada em dezembro: ainda é isenta? R$ 1.000 de rendimento viram R$ 950 (integralização até 31/12/2026 e renovação automática) | Renda Fixa | mito | reservado para 29/12/2026 (Vini, 27/12) |
+| 67 | [L2] LCI/LCA comprada em dezembro: ainda é isenta? R$ 1.000 de rendimento viram R$ 950 (integralização até 31/12/2026 e renovação automática) | Renda Fixa | mito | publicado 2026-12-29 |
 | 68 | [L1] R$ 10 mil na poupança "sem imposto": perde quanto pro CDB com IR em 1 ano? (pegadinha: isenção não compensa rendimento menor; conferir Selic e TR no dia) | Renda Fixa | mito | pendente |
 | 69 | [L1] Debênture isenta de IR paga mais. E se a empresa quebrar? (pegadinha: isenta não é garantida, não tem FGC) | Renda Fixa | mito | pendente |
 | 70 | [L1] COE com "capital protegido": R$ 20 mil voltam R$ 20 mil depois de 5 anos? (pegadinha: protegido do valor nominal, não da inflação, e sem FGC se o emissor quebrar; conferir regra) | Multiplicar Dinheiro com Risco Baixo | mito | pendente |
