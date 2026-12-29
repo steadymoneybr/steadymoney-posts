@@ -54,7 +54,7 @@ Vale inteiro para o formato **episodio**; para **explicativo** e **lista**, vale
 - **Abstrato virou imagem?** Imposto, taxa, risco, liquidez e garantia aparecem como objeto/movimento/número (dinheiro saindo, cadeado, escudo, nota pegando fogo), não só falados. Cena que só "ilustra" sem contar nada → AJUSTAR (média).
 - **Frase compartilhável e regra salvável** existem e estão na tela (a regra como `lista` de até 3 itens ou número de corte). Faltou → AJUSTAR (média).
 - **Pergunta final de experiência**, com resposta de 1 palavra ("Já colocou dinheiro em algo só pela taxa? SIM ou NÃO"). Pergunta genérica ("o que achou?") → AJUSTAR (média).
-- **Público:** fala com quem já investe. Episódio de salário/orçamento/dívida sem ligação com decisão de investimento → AJUSTAR (média).
+- **Público (Vini, 29/12/2026):** fala com quem investe um pouco e com quem é um pouco leigo; se um leigo não entende de primeira, AJUSTAR (média). Episódio de salário/orçamento/dívida sem ligação com decisão de investimento → AJUSTAR (média).
 - **Elenco:** personagens iguais ao `ELENCO.md` (sem pose estranha, sem cobrir número, faixa ou legenda). Nenhuma marca real em anúncio, celular, extrato ou balão (nomes inventados) → se tiver marca real, AJUSTAR (alta).
 - **Golpe/caso real:** mecanismo só até a vítima reconhecer; caso real sem acusação indevida e com fonte na ficha. Se ensina a aplicar o golpe ou acusa sem base → REPROVADO.
 - **Comentário fixado:** `comentario.txt` existe, tem a pergunta de experiência e não contradiz o vídeo.

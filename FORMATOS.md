@@ -28,7 +28,7 @@ Gancho, pauta e espinha do roteiro de **todos** os formatos seguem as skills em 
 
 - Instagram alterna **Reel** e **carrossel** pela paridade de dias desde 13/11/2026 (par = Reel 18:00; ímpar = carrossel 10:00). O TikTok recebe vídeo todo dia.
 - Formato do vídeo: gire **episodio → explicativo → lista → episodio → explicativo…**, olhando a `SERIE.md` e as pastas recentes em `posts/` para saber qual foi o último.
-- Nunca o mesmo formato de vídeo 3 dias seguidos; evite a mesma categoria de capa 2 dias seguidos quando houver opção boa, mas a linha do tema (3 linhas fixas do topo do `temas.md`, 27/12/2026) vem antes da categoria.
+- Nunca o mesmo formato de vídeo 3 dias seguidos; evite a mesma categoria de capa 2 dias seguidos quando houver opção boa, mas a linha do tema (linhas de "Público e linhas" do `temas.md`, 29/12/2026) vem antes da categoria.
 - Escolha o tema que combina com o formato (história/golpe → episodio; A x B com dois números → explicativo; vários erros ou sinais → lista; checklist/tabela → carrossel).
 
 ## 4. Mix inicial (a partir de 20/12/2026) e por quê

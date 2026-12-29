@@ -1,6 +1,6 @@
 # Fila de temas
 
-Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `mito`, `golpe` ou `conceito` (ver "Categorias de capa" no CLAUDE.md). Linha do tema: `[L1]`, `[L2]` ou `[L3]` (ver "As 3 linhas fixas"). Base de conteúdo entre parênteses.
+Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `mito`, `golpe` ou `conceito` (ver "Categorias de capa" no CLAUDE.md). Linha do tema: `[L1]` a `[L5]` (ver "Público e linhas"). Base de conteúdo entre parênteses.
 
 ## REGRA DA IDEIA ÚNICA (Vini, 29/12/2026 — prevalece sobre tudo abaixo e sobre as skills pauta e roteiro-retencao)
 O Vini achou os temas de 24 a 29/12 "muito embolados, complicados" (ex.: LCI de dezembro com emissão + integralização + renovação automática; PGBL com desconto + adiamento + regressiva x progressiva; 3 taxas diferentes num vídeo só). A partir de agora, todo tema passa nestes 4 testes, senão não entra na fila nem vira post:
@@ -10,24 +10,28 @@ O Vini achou os temas de 24 a 29/12 "muito embolados, complicados" (ex.: LCI de 
 4. **Sem "depende" e sem exceção da exceção**: se a resposta precisa de lei, artigo, data de corte ou regra de transição para ficar certa, o tema é complicado demais; corte o ângulo até sobrar uma verdade simples ou troque de tema.
 O título na fila é a pergunta simples que a pessoa faria, não o resumo do vídeo.
 
-## AS 3 LINHAS FIXAS (Vini, 27/12/2026 — prevalecem sobre os critérios de 19/12 abaixo e sobre qualquer alternância de categoria)
-Por quê: nos 59 vídeos do TikTok de 29/10 a 23/12/2026, a média de views por tipo foi: mito sobre algo que a pessoa acha seguro ou isento ~390 (Renda fixa dá prejuízo 582, Consórcio 477, LCI x CDB 398, Poupança 394, ETF sem isenção 377, FGC 340, 120% do CDI 330); golpe pouco conhecido com promessa absurda ~385 (12 palavras 690, 5% ao mês 479); conceito técnico/definição ~125; cartão e dívida ~110; golpe batido ~105. O revezamento obrigatório de categorias empurrava tema fraco para o calendário. Também foram bem: "Viver de R$ 4 mil por mês" (637) e "CDI, Selic e IPCA" (459), ambos "quanto rende de verdade".
+## PÚBLICO E LINHAS (Vini, 29/12/2026 — substitui "As 3 linhas fixas" de 27/12; a regra da ideia única acima continua valendo)
+**Público:** quem já investe um pouco **e quem é um pouco leigo** e está começando. Todo post tem que ser entendido por quem nunca abriu um app de investimento, sem ficar bobo para quem já investe.
 
-Todo tema novo e todo tema do dia pertence a UMA destas linhas (marque `[L1]`, `[L2]` ou `[L3]` no início do título):
-- **[L1] Seu dinheiro "seguro" não é tão seguro** — cerca de **metade dos posts** (4 por semana). Poupança, CDB, Tesouro, FGC, LCI/LCA, fundo DI, previdência de banco, COE, debênture "isenta", dividendo; e "quanto rende de verdade" (líquido de IR e inflação, metas em reais como "viver de R$ X", CDI/Selic aplicados ao dinheiro da pessoa). Pegadinha: a crença de que é seguro, isento ou garantido custa dinheiro.
-- **[L2] O imposto ou a taxa que você não viu, sempre em reais** — cerca de 2 por semana. IR, IOF, come-cotas, isenção dos R$ 20 mil, taxa de administração/carregamento/performance, comparações A x B com o valor líquido em reais. Nunca "o que é a taxa X": sempre quanto ela leva numa decisão concreta.
-- **[L3] Golpe pouco conhecido contra investidor** — **no máximo 1 por semana**. Golpe com promessa absurda ou mecanismo que quem investe não conhece (seed phrase, rendimento "garantido", taxa pra liberar resgate). Golpe batido (falsa central, Pix falso, boleto, dinheiro esquecido, falso influenciador) não entra.
+**Tom que o Vini quer:** curiosidade e dinheiro deixado pra trás. Dois moldes liberados e prioritários (skill `gancho`): **"Você sabia que…?"** (com o fato surpreendente na mesma frase: "Você sabia que o FGC não cobre o Tesouro Direto?") e **"Você está deixando dinheiro pra trás…"** (o que a pessoa perde por não fazer uma coisa simples).
 
-**Fora da fila:** cartão, fatura, dívida e empréstimo; conceito técnico ou definição sem decisão ("o que é X", campos de ordem, rebalanceamento, sucessão); golpe batido; rankings e qualquer coisa que soe como recomendação.
+Todo tema pertence a UMA linha (marque no início do título):
+- **[L1] Seu dinheiro: protegido, seguro e quanto rende** — cerca de 30%. FGC (o que é, o que protege e o que não protege), poupança, CDB, caixinha, Tesouro, quanto R$ X rende, o que parece seguro e não é.
+- **[L4] Simulações de renda** — cerca de 30%. Quanto precisa ter guardado para receber R$ X por mês de dividendos, R$ X por ano de JCP, R$ X de juros por mês, viver de renda passiva, aporte mensal até uma meta. Uma conta só, com números redondos; taxa ou rendimento **hipotético e dito na tela** ("se render 0,8% ao mês"), sempre com a frase de que dividendo e rendimento variam e não são garantidos. Nunca citar ativo, ticker, fundo ou empresa.
+- **[L5] Curiosidades de ações e fundos** — cerca de 15%. Como funciona uma ação, dividendo, JCP, fundo de investimento, FII, explicados como curiosidade ("Você sabia que dá pra ser sócio de uma empresa com menos de R$ 50?"). Pode explicar "o que é", desde que abra com o fato curioso, não com a definição.
+- **[L2] O imposto ou a taxa que você não viu, em reais** — cerca de 15%.
+- **[L3] Golpe pouco conhecido** — no máximo 1 por semana.
 
-**Na escolha do dia:** primeiro a linha (respeitando metade L1, até 1 L3 por semana, sem 2 L3 na mesma semana), depois o assunto em alta do `MUSE.md` dentro da linha, depois o formato do dia. A categoria da capa (confronto, mito, golpe, conceito) só define o visual: se repetir a categoria do dia anterior for o preço de ficar na linha certa, repita. Na reposição da fila, crie os temas na proporção 50% L1, 35% L2, 15% L3.
+**Fora da fila:** cartão, fatura, dívida e empréstimo; definição seca sem curiosidade; golpe batido; temas com lei, data de corte ou exceção; rankings e qualquer coisa que soe como recomendação.
+
+**Na escolha do dia:** primeiro a linha (respeitando as proporções e até 1 L3 por semana), depois o assunto em alta do `MUSE.md` dentro da linha, depois o formato do dia. A categoria da capa só define o visual: se repetir a categoria do dia anterior for o preço de ficar na linha certa, repita. Na reposição da fila, use as mesmas proporções.
 
 ## Critérios da fila (Vini, 19/12/2026 — continuam valendo dentro das 3 linhas)
 O tema bom é um **episódio** (ver `EPISODIO.md`): tem **conflito, número concreto, uma pegadinha clara, uma regra prática** e potencial de retenção, compartilhamento, salvamento e seguidor. Ordem de prioridade na escolha do dia (depois da linha):
 1. Tema que bate com um assunto em alta das últimas 2 semanas no `MUSE.md`.
 2. Formato que mais performou (MUSE.md "Desempenho do mês"): custo concreto e alto, promessa absurda que a conta desmonta, comparação de imposto em reais.
-3. Público de quem já investe.
-4. Evitar: benefício abstrato que exige pensar, tema técnico sem dor, rankings de ativos e qualquer coisa que soe como recomendação. Meta em reais ("viver de R$ X") pode, desde que a conta mostre a pegadinha (IR, inflação).
+3. Público de quem já investe um pouco e de quem é um pouco leigo (ver "Público e linhas").
+4. Evitar: benefício abstrato que exige pensar, tema técnico sem dor, rankings de ativos e qualquer coisa que soe como recomendação. Meta em reais e "viver de renda" são prioridade (linha L4).
 Ao criar tema novo, siga a skill `.claude/skills/pauta/SKILL.md` (as 5 perguntas, o filtro de força e o formato da linha, com o título já sendo o gancho da skill `gancho`) e evite pegadinha já usada (confira a `SERIE.md`).
 
 | # | Tema | Curso-base | Categoria | Status |
@@ -123,3 +127,14 @@ Ao criar tema novo, siga a skill `.claude/skills/pauta/SKILL.md` (as 5 perguntas
 | 87 | [L2] Tem dinheiro investido: precisa declarar no IR? (ideia: sim, investimento entra na declaração; conferir o limite no dia) | Finanças Intermediário | mito | pendente |
 | 88 | [L3] Grupo de WhatsApp com "dica quente" de ação: golpe? (ideia: o grupo compra antes, manda você comprar e vende pra você) | Multiplicar Dinheiro com Risco Baixo | golpe | reservado para 03/01/2027 |
 | 89 | [L3] Ligaram dizendo que são do FGC e pediram uma taxa? (ideia: o FGC nunca liga nem cobra pra devolver) | Renda Fixa | golpe | pendente |
+| 90 | [L4] Quanto precisa ter investido pra receber R$ 500 por mês de dividendos? (ideia: uma conta só, rendimento hipotético dito na tela; dividendo varia) | Fundos Imobiliários | conceito | pendente |
+| 91 | [L4] Quanto precisa guardado pra viver com R$ 3 mil por mês de renda? (ideia: uma conta só, taxa da renda fixa conferida no dia) | Finanças Avançado | conceito | pendente |
+| 92 | [L4] R$ 100 mil na renda fixa pagam quanto de juros por mês? (ideia: o valor em reais, já sem o IR, com a taxa do dia) | Renda Fixa | conceito | pendente |
+| 93 | [L4] Quanto precisa em fundos imobiliários pra pagar um aluguel de R$ 1.500? (ideia: uma conta só, rendimento hipotético; não é garantido) | Fundos Imobiliários | conceito | pendente |
+| 94 | [L4] Quanto precisa em ações pra receber R$ 1.000 por ano de JCP? (ideia: JCP é uma parte do lucro que a empresa divide; conta hipotética) | Como Comprar uma Ação na B3 | conceito | pendente |
+| 95 | [L4] Quanto guardar por mês pra chegar a R$ 1 milhão? (ideia: com tempo, o juro faz boa parte do trabalho) | Finanças Avançado | conceito | pendente |
+| 96 | [L1] Você sabia que o FGC não protege todo investimento? (ideia: o que ele cobre e o que fica de fora, em 2 colunas) | Renda Fixa | mito | pendente |
+| 97 | [L1] Você está deixando dinheiro pra trás com o salário parado na conta? (ideia: na conta corrente ele não rende nada) | Finanças Básico | mito | pendente |
+| 98 | [L5] Você sabia que dá pra ser sócio de uma empresa com menos de R$ 50? (ideia: uma ação é um pedacinho da empresa) | Como Comprar uma Ação na B3 | conceito | pendente |
+| 99 | [L5] Você sabia que, num fundo, seu dinheiro fica junto com o de milhares de pessoas? (ideia: fundo é um condomínio de dinheiro com um gestor) | Finanças Intermediário | conceito | pendente |
+| 100 | [L5] Você sabia que a empresa pode te pagar uma parte do lucro? (ideia: isso é o dividendo) | Como Comprar uma Ação na B3 | conceito | pendente |

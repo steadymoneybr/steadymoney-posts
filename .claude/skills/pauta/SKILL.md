@@ -5,7 +5,7 @@ description: Transforma um assunto em pauta forte (ângulo, tensão, pegadinha) 
 
 # Pauta — do assunto ao ângulo
 
-**Quais linhas de tema a página cobre** (o que entra e o que sai da fila) fica no topo do `temas.md` e é decisão do Vini. **Desde 27/12/2026 são as 3 linhas fixas** ([L1] seu dinheiro "seguro" não é tão seguro, metade dos posts; [L2] imposto ou taxa em reais; [L3] golpe pouco conhecido, no máximo 1 por semana). A linha vem antes de qualquer alternância de categoria de capa, inclusive a dos prompts das tarefas: todo tema escolhido ou criado tem uma linha, e tema fora delas não entra. Esta skill não muda as linhas: ela ensina a transformar qualquer tema aprovado em uma pauta que segura, e a escrever os temas novos quando a fila for reposta.
+**Quais linhas de tema a página cobre** (o que entra e o que sai da fila) fica no topo do `temas.md` e é decisão do Vini. **Desde 29/12/2026 valem o público e as linhas de "Público e linhas" no `temas.md`** (público inclui quem é um pouco leigo; L1 dinheiro protegido e quanto rende, L4 simulações de renda, L5 curiosidades de ações e fundos, L2 imposto/taxa, L3 golpe no máximo 1 por semana). A linha vem antes de qualquer alternância de categoria de capa, inclusive a dos prompts das tarefas: todo tema escolhido ou criado tem uma linha, e tema fora delas não entra. Esta skill não muda as linhas: ela ensina a transformar qualquer tema aprovado em uma pauta que segura, e a escrever os temas novos quando a fila for reposta.
 
 ## Regra da ideia única (Vini, 29/12/2026 — vem antes de tudo nesta skill)
 
@@ -20,7 +20,7 @@ O vídeo fraco nasce de tema; o vídeo forte nasce de pauta. "FGC: o que cobre" 
 
 ## As 5 perguntas da pauta (responda antes de escrever o roteiro)
 
-1. **Quem é a pessoa?** Alguém que já investe, numa situação concreta (tem R$ 30 mil num CDB, recebeu uma oferta, vai declarar IR, viu um anúncio).
+1. **Quem é a pessoa?** Alguém que investe um pouco ou está começando, numa situação concreta (tem R$ 30 mil num CDB, recebeu uma oferta, vai declarar IR, viu um anúncio).
 2. **Que decisão ela está tomando?** Aplicar, resgatar, escolher, responder uma mensagem, assinar.
 3. **O que ela acha que é verdade?** A crença comum que faz a decisão parecer óbvia.
 4. **O que ela não está vendo?** A pegadinha, em uma frase.
@@ -32,7 +32,7 @@ Se alguma resposta ficar vaga, a pauta não está pronta. Troque o ângulo antes
 
 Nota de 1 a 3 em cada; pauta com menos de 10 de 15 não entra:
 - **Dor ou desejo concreto** (perder dinheiro, ser enganado, pagar imposto à toa; ou uma meta clara em reais).
-- **Contraintuitivo** (a resposta surpreende quem já investe, não só quem nunca investiu).
+- **Contraintuitivo** (a resposta surpreende quem já investe e prende quem é um pouco leigo; "Você sabia que…?" conta).
 - **Atual** (bate com notícia, regra nova ou assunto em alta das últimas 2 semanas no `MUSE.md`).
 - **Mandável** (alguém mandaria pro pai, pro amigo ou pro grupo da família).
 - **Visual** (dá pra mostrar com objeto, dinheiro mudando de lugar, celular, extrato; não só falado).

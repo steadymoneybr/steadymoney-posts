@@ -36,11 +36,14 @@ Número: ajuda quando é **um** valor concreto e redondo que a pessoa reconhece 
 | **Meta em reais** | Desejo concreto + "precisa de quanto?" | "Viver de R$ 4 mil por mês?" |
 | **Custo escondido** | Algo que parece grátis/sem juros + "quanto paga no fim?" | "Sem juros. Quanto você paga no fim?" |
 | **No meio da ação** | Abre com o fato acontecendo com "você" | "Caiu um Pix de R$ 4.800 que não é seu." |
-| **Erro de quem já investe** | Identificação + ameaça | "Se o seu CDB é de banco pequeno, olha isso." |
+| **Erro de quem investe (ou vai começar)** | Identificação + ameaça | "Se o seu CDB é de banco pequeno, olha isso." |
 | **Notícia que mexe no bolso** | Fato novo e real + "e o seu dinheiro?" | "LCI vai ter IR. O que muda pra quem já tem?" |
 | **Contagem até o impacto** | Algo prestes a acontecer com o dinheiro + contador regressivo visível; quase não precisa de fala | Pilha de R$ 10 mil, a "taxa" chegando perto, contador "DIAS ATÉ O RESGATE 30… 29…" |
 
-Proibidos no gancho: "Você sabia", "Hoje vou", saudação, definição, nome de conceito na abertura ("O que é come-cotas"), resposta entregue, porcentagem abstrata, dois números que exigem conta, clickbait que o vídeo não entrega, promessa de lucro, urgência falsa, marca real.
+| **Você sabia que…?** (Vini, 29/12/2026) | "Você sabia que" + o fato surpreendente na mesma frase | "Você sabia que o FGC não cobre o Tesouro Direto?" |
+| **Dinheiro deixado pra trás** (Vini, 29/12/2026) | O que a pessoa perde por não fazer algo simples | "Você está deixando dinheiro pra trás com o salário parado na conta." |
+
+Proibidos no gancho: "Você sabia" sozinho ou seguido de definição (só vale com o fato surpreendente na mesma frase, molde acima), "Hoje vou", saudação, definição, nome de conceito na abertura ("O que é come-cotas"), resposta entregue, porcentagem abstrata, dois números que exigem conta, clickbait que o vídeo não entrega, promessa de lucro, urgência falsa, marca real.
 
 ### Contagem até o impacto (referência do Vini, 27/12/2026)
 Veio de um Reel que o Vini mandou: no 1º quadro, um balão laranja e uma agulha descendo devagar, com um contador "FRAMES ATÉ O IMPACTO" caindo (468… 106… 46). A pessoa fica esperando o estouro, sem precisar ler nada. Quando estoura, a tela fala com ela: "Você ficou 8 segundos esperando o balão estourar", e depois "E ainda está aqui: 00:12". Funciona por **antecipação**: o cérebro quer ver o fim de uma ação que já começou.

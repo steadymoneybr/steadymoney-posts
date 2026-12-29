@@ -39,7 +39,7 @@ Desconfie antes de tirar lição:
 
 ## 5. Traduzir para a Steady Money
 
-- Escreva o mecanismo em 1 linha e aplique ao nosso público (quem já investe) e às 3 linhas fixas do `temas.md`.
+- Escreva o mecanismo em 1 linha e aplique ao nosso público (quem investe um pouco e quem é um pouco leigo) e às linhas de "Público e linhas" do `temas.md`.
 - Mostre 1 ou 2 exemplos de como ficaria num tema real da fila, usando o gerador atual (`tools/explicativo.py`; o que ele faz está no `EXPLICATIVO.md` e `EPISODIO.md` 6/6b). O visual atual fica como está (Vini, 27/12/2026): nada de cena gerada por IA.
 - **Filtro da marca (sempre):** nada que dependa de "comenta PALAVRA que eu te mando", "link na bio", promessa de lucro, urgência falsa, clickbait que o vídeo não entrega, recomendação de ativo, corretora ou aposta. Se a alavanca do viral for uma dessas, registre como "não serve pra nós".
 - **Ética:** inspiração, não plágio. Nunca reaproveitar texto, personagem, arte, música ou identidade visual da outra página.

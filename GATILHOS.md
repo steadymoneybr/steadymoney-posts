@@ -18,7 +18,7 @@ Fontes: MUSE.md (desempenho do @steadymoneybr de 19/11 a 19/12 e assuntos em alt
 | **Contradição / mito** | Afirmação que todo mundo acredita + "mas…" | "120% do CDI é sempre melhor?" | Formato do vídeo de 270 mil views do @ciclosdabolsa |
 | **Mistério cotidiano** | Pergunta sobre algo que a pessoa vê e não entende | "Por que esse banco paga tão caro pelo seu dinheiro?" | Mecanismo central do @financasnoesquema |
 | **Lista com número fechado** | "3…", "4…", "5…" no gancho | "3 ciladas da caixinha que rende 100% do CDI" | Listas numeradas foram formato forte de descoberta na semana (Muse) |
-| **Identificação direta** | Chamar quem tem o problema | "Se você tem CDB em banco pequeno, para tudo." | Fala com quem já investe (público da página) |
+| **Identificação direta** | Chamar quem tem o problema | "Se você tem CDB em banco pequeno, para tudo." | Fala com quem investe ou está começando (público da página desde 29/12/2026) |
 | **Laço aberto com recompensa prometida** | A pergunta sem resposta + "no fim eu mostro" | "…e no fim eu te mostro a regra pra nunca cair nisso." | Segura até o fim (retenção) |
 
 Combine 2 gatilhos no gancho sempre que der (ex.: promessa absurda + perda em reais; golpe + identificação).
