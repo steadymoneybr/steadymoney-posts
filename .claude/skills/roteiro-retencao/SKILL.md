@@ -35,13 +35,13 @@ No lista: cada item é um "só que…"; o item mais forte fica em 3º lugar (nã
 
 ## Storytelling (Vini, 29/12/2026 — vale para todo vídeo, respeitando a regra da ideia única do `temas.md`)
 
-Todo vídeo conta a história de **uma pessoa inventada** que quer algo ou vai tomar uma decisão com dinheiro. A ideia do vídeo é o que essa pessoa descobre.
-- **Quem é, em 1 linha:** nome comum + idade + situação ("Carla, 32 anos, quer R$ 1.000 por mês sem mexer no que guardou"). Na tela, o `cartao` com "personagem fictícia" embaixo do nome. Use "imagine" ou "a Carla" (3ª pessoa), nunca "aconteceu comigo", depoimento ou print: tem que ficar claro que é exemplo.
-- **As batidas:** (1) o que ela quer, já é o gancho → (2) o palpite ou o plano dela, que é o que quase todo mundo pensaria → (3) a descoberta: a conta, uma só, mostrada de uma vez → (4) o "só que…" que ela não esperava → (5) o que ela passa a fazer, que é a regra salvável → (6) a pergunta vira pra quem assiste ("E você, chutou quanto?").
+Todo vídeo conta a história do **Steady**, o personagem da marca (Vini, 29/12/2026: sempre ele), que quer algo ou vai tomar uma decisão com dinheiro. A ideia do vídeo é o que o Steady descobre.
+- **A situação, em 1 linha:** "O Steady quer receber R$ 1.000 por mês sem mexer no que guardou." O Steady é personagem de desenho, então já fica claro que é exemplo. Nunca "aconteceu comigo", depoimento, print ou nome de pessoa real; outros personagens só como "voz da tentação" (anúncio, ligação, balão).
+- **As batidas:** (1) o que ele quer, já é o gancho → (2) o palpite ou o plano dele, que é o que quase todo mundo pensaria → (3) a descoberta: a conta, uma só, mostrada de uma vez → (4) o "só que…" que ele não esperava → (5) o que ele passa a fazer, que é a regra salvável → (6) a pergunta vira pra quem assiste ("E você, chutou quanto?").
 - A história serve a **uma ideia só**. Comparar 3 produtos pode, se a ideia for uma frase só (ex.: "o mesmo dinheiro paga taxas bem diferentes") e cada produto tiver um único número, mostrado lado a lado.
-- O dinheiro dela aparece como coisa: saldo no celular, pilha de notas, contador. A reação dela (P14 susto, P09 ideia) marca cada batida.
+- O dinheiro dele aparece como coisa: saldo no celular, pilha de notas, contador. A reação do Steady (P14 susto, P09 ideia) marca cada batida.
 - **Termo certo:** use o nome financeiro correto (excedente, rendimento, aporte, resgate) e explique em até 5 palavras na primeira vez. Não troque por gíria ("sobra", "lucrinho").
-- O mesmo personagem pode voltar em outros vídeos (anote na `SERIE.md`), mas cada vídeo se entende sozinho.
+- Cada vídeo se entende sozinho, mesmo que o Steady já tenha aparecido em outras histórias (anote a situação na `SERIE.md` para não repetir).
 
 ## Frases
 
