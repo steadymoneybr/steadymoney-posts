@@ -8,6 +8,7 @@ O Vini achou os temas de 24 a 29/12 "muito embolados, complicados" (ex.: LCI de 
 2. **No máximo 1 termo técnico** (CDB, IOF, FGC...), e explicado em 5 palavras na primeira vez.
 3. **Uma conta só**, com números redondos (R$ 1.000, R$ 10 mil), mostrada de uma vez. Nada de comparar 3 cenários, duas alíquotas e um prazo no mesmo vídeo.
 4. **Sem "depende" e sem exceção da exceção**: se a resposta precisa de lei, artigo, data de corte ou regra de transição para ficar certa, o tema é complicado demais; corte o ângulo até sobrar uma verdade simples ou troque de tema.
+5. **Simples não é informal no termo (Vini, 29/12/2026):** linguagem simples nunca troca o termo financeiro certo por palavra do dia a dia. Use o nome oficial e, se precisar, explique em seguida ("excedente: o que o fundo rendeu acima do CDI"; "taxa de custódia (Tesouro Direto)"; "rendimento líquido"). Erro real: "sobra" no lugar de "excedente" na taxa de performance (post de 30/12).
 O título na fila é a pergunta simples que a pessoa faria, não o resumo do vídeo.
 
 ## PÚBLICO E LINHAS (Vini, 29/12/2026 — substitui "As 3 linhas fixas" de 27/12; a regra da ideia única acima continua valendo)
