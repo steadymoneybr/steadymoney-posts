@@ -7,7 +7,7 @@
   "quem_perde": "Quem aplica sem perguntar a taxa: R$ 100 por ano no Tesouro, R$ 235 no fundo e R$ 1.000 logo no aporte da previdência, nos exemplos",
   "conta_visual": "Cards 'TAXA 1 ?', 'TAXA 2 ?', 'TAXA 3 R$ 1.000'; número correndo até R$ 100 (custódia) e R$ 235 (performance); contador de R$ 50.000 caindo para R$ 49.000 com o dinheiro saindo (carregamento)",
   "regra": "Antes de aplicar, 3 perguntas: qual é a taxa? sobre o quê ela incide (saldo, lucro ou aporte)? quando ela sai (todo dia, na venda ou no aporte)?",
-  "frase_compartilhavel": "Não é quanto rende. É quanto sobra.",
+  "frase_compartilhavel": "O que importa é o rendimento líquido.",
   "pergunta_final": "Qual dessas você já pagou sem saber? Comenta 1, 2 ou 3",
   "fontes": [
    "https://b3.com.br/pt_br/produtos-e-servicos/tarifas/tarifas-de-tesouro-direto/ (custódia 0,20% a.a., provisionada diariamente, descontada na venda, no vencimento ou no cupom, pro rata; Tesouro Selic isento até R$ 10 mil por CPF; consultado em 24/12/2026)",
@@ -36,13 +36,13 @@
     "O app já mostra o valor descontado",
     "Exemplos hipotéticos com R$ 50 mil"
    ],
-   "quote": "Não é quanto rende.<br>É quanto sobra."
+   "quote": "O que importa é o<br>rendimento líquido."
   },
   {
    "type": "inner",
    "tag": "2 de 5 — Taxas sem boleto",
    "big": "0,20%",
-   "sub": "1. Custódia do Tesouro",
+   "sub": "1. Taxa de custódia (Tesouro Direto)",
    "bullets": [
     "Cobrada pela B3, ao ano, sobre o saldo",
     "Sai na venda, no vencimento ou nos juros",
@@ -58,8 +58,8 @@
    "sub": "2. Taxa de performance",
    "bullets": [
     "Parte do que o fundo rende acima do CDI",
-    "Fundo 16%, CDI 13,65%: sobra 2,35%",
-    "20% dessa sobra: R$ 235 em R$ 50 mil",
+    "Fundo 16%, CDI 13,65%: excedente 2,35 p.p.",
+    "20% do excedente: R$ 235 em R$ 50 mil",
     "Sai da cota: você só vê o líquido"
    ],
    "quote": "Só cobra quando ganha.<br>Mas cobra."
@@ -92,7 +92,7 @@
  ],
  "story": {
   "pontos": [
-   "O que importa é o que sobra",
+   "Importa o rendimento líquido",
    "Carregamento sai do aporte",
    "Pergunte: quanto e sobre o quê?"
   ]

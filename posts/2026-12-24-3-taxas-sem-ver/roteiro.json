@@ -10,7 +10,7 @@
   "quem_perde": "Quem aplica sem perguntar a taxa: R$ 100 por ano no Tesouro, R$ 235 no fundo e R$ 1.000 logo no aporte da previdência, nos exemplos",
   "conta_visual": "Cards 'TAXA 1 ?', 'TAXA 2 ?', 'TAXA 3 R$ 1.000'; número correndo até R$ 100 (custódia) e R$ 235 (performance); contador de R$ 50.000 caindo para R$ 49.000 com o dinheiro saindo (carregamento)",
   "regra": "Antes de aplicar, 3 perguntas: qual é a taxa? sobre o quê ela incide (saldo, lucro ou aporte)? quando ela sai (todo dia, na venda ou no aporte)?",
-  "frase_compartilhavel": "Não é quanto rende. É quanto sobra.",
+  "frase_compartilhavel": "O que importa é o rendimento líquido.",
   "pergunta_final": "Qual dessas você já pagou sem saber? Comenta 1, 2 ou 3",
   "fontes": [
    "https://b3.com.br/pt_br/produtos-e-servicos/tarifas/tarifas-de-tesouro-direto/ (custódia 0,20% a.a., provisionada diariamente, descontada na venda, no vencimento ou no cupom, pro rata; Tesouro Selic isento até R$ 10 mil por CPF; consultado em 24/12/2026)",
@@ -85,7 +85,7 @@
    ]
   },
   {
-   "fala": "Nenhuma chega como boleto. Não é quanto rende. É *quanto sobra*.",
+   "fala": "Nenhuma chega como boleto. O que importa é o *rendimento líquido*.",
    "visual": [
     {
      "tipo": "faixa",
@@ -125,8 +125,8 @@
     },
     {
      "tipo": "texto",
-     "texto": "Não é quanto rende. É quanto sobra.",
-     "tamanho": 66,
+     "texto": "O que importa é o rendimento líquido.",
+     "tamanho": 58,
      "cor": "navy",
      "y": 850,
      "em": 4
@@ -142,7 +142,7 @@
    "pausa": 0.1
   },
   {
-   "fala": "Um: *custódia* do Tesouro, *zero vírgula vinte* por cento ao ano, cobrada na venda.",
+   "fala": "Um: *taxa de custódia* do Tesouro Direto, *zero vírgula vinte* por cento ao ano, cobrada na venda.",
    "corte": "lateral",
    "visual": [
     {
@@ -150,7 +150,7 @@
      "id": "laco",
      "pergunta": "3 taxas que você não vê",
      "itens": [
-      "Custódia do Tesouro"
+      "Taxa de custódia (Tesouro Direto)"
      ],
      "total": 3,
      "y": 100,
@@ -184,7 +184,7 @@
      "id": "laco",
      "pergunta": "3 taxas que você não vê",
      "itens": [
-      "Custódia do Tesouro"
+      "Taxa de custódia (Tesouro Direto)"
      ],
      "total": 3,
      "y": 100
@@ -227,7 +227,7 @@
      "id": "laco",
      "pergunta": "3 taxas que você não vê",
      "itens": [
-      "Custódia do Tesouro",
+      "Taxa de custódia (Tesouro Direto)",
       "Taxa de performance"
      ],
      "total": 3,
@@ -276,14 +276,14 @@
    ]
   },
   {
-   "fala": "Sobram *dois vírgula trinta e cinco pontos*. O gestor leva *vinte por cento*.",
+   "fala": "O excedente sobre o CDI: *dois vírgula trinta e cinco pontos*. O gestor leva *vinte por cento* dele.",
    "visual": [
     {
      "tipo": "topo",
      "id": "laco",
      "pergunta": "3 taxas que você não vê",
      "itens": [
-      "Custódia do Tesouro",
+      "Taxa de custódia (Tesouro Direto)",
       "Taxa de performance"
      ],
      "total": 3,
@@ -311,7 +311,7 @@
     },
     {
      "tipo": "selo",
-     "texto": "Sobra: 2,35%",
+     "texto": "Excedente: 2,35 p.p.",
      "cor": "verde",
      "x": 540,
      "y": 1000,
@@ -343,7 +343,7 @@
      "id": "laco",
      "pergunta": "3 taxas que você não vê",
      "itens": [
-      "Custódia do Tesouro",
+      "Taxa de custódia (Tesouro Direto)",
       "Taxa de performance"
      ],
      "total": 3,
@@ -393,7 +393,7 @@
      "id": "laco",
      "pergunta": "3 taxas que você não vê",
      "itens": [
-      "Custódia do Tesouro",
+      "Taxa de custódia (Tesouro Direto)",
       "Taxa de performance",
       "Taxa de carregamento"
      ],
@@ -431,7 +431,7 @@
      "id": "laco",
      "pergunta": "3 taxas que você não vê",
      "itens": [
-      "Custódia do Tesouro",
+      "Taxa de custódia (Tesouro Direto)",
       "Taxa de performance",
       "Taxa de carregamento"
      ],
@@ -482,7 +482,7 @@
      "id": "laco",
      "pergunta": "3 taxas que você não vê",
      "itens": [
-      "Custódia do Tesouro",
+      "Taxa de custódia (Tesouro Direto)",
       "Taxa de performance",
       "Taxa de carregamento"
      ],
