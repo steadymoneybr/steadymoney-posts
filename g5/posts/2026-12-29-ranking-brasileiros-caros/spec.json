@@ -1,0 +1,91 @@
+{
+ "formato": "curiosidade",
+ "pilar": "RANKING",
+ "tag": "Ranking",
+ "vtag": "Ranking",
+ "vfoot": "Brasileiros mais caros",
+ "kicker": "Top 5 vendas de brasileiros",
+ "hook": "Neymar<br>aparece<br>3 vezes.",
+ "hook_size": 210,
+ "lead": "As 5 transferências mais caras de jogadores brasileiros da história, do 5º ao 1º, em euros.",
+ "date": "29.12.2026",
+ "source": "Transfermarkt / Terra / No Ataque",
+ "slides": [
+  {
+   "tag": "1 de 4 · 5º e 4º lugares",
+   "duelo": {
+    "a": "88",
+    "b": "90",
+    "na": "5º Neymar",
+    "nb": "4º Neymar"
+   },
+   "duelo_size": 270,
+   "title": "milhões de euros",
+   "text": "Santos → Barcelona (2013) e PSG → Al-Hilal (2023). Os dois são do Neymar."
+  },
+  {
+   "tag": "2 de 4 · 3º lugar",
+   "big": "95",
+   "title": "milhões de euros",
+   "text": "Antony, do Ajax para o Manchester United, em 2022."
+  },
+  {
+   "tag": "3 de 4 · 2º lugar",
+   "big": "135",
+   "title": "milhões de euros",
+   "text": "Philippe Coutinho, do Liverpool para o Barcelona, em janeiro de 2018."
+  },
+  {
+   "tag": "4 de 4 · 1º lugar",
+   "big": "222",
+   "title": "milhões de euros",
+   "text": "Neymar, do Barcelona para o PSG, em 2017. Até hoje, a maior transferência da história."
+  }
+ ],
+ "cta": "Neymar ou Coutinho?",
+ "beats": [
+  {
+   "big": "NEYMAR<br>APARECE<br>3 VEZES.",
+   "small": "Top 5 brasileiros mais caros",
+   "dur": 2.0,
+   "size": 200
+  },
+  {
+   "label": "5º e 4º lugares",
+   "duelo": {
+    "a": "88",
+    "b": "90",
+    "na": "Neymar",
+    "nb": "Neymar"
+   },
+   "size": 270,
+   "small": "milhões de euros",
+   "dur": 1.9
+  },
+  {
+   "big": "95",
+   "small": "milhões: Antony, 3º",
+   "dur": 1.6,
+   "size": 420
+  },
+  {
+   "big": "135",
+   "small": "milhões: Coutinho, 2º",
+   "dur": 1.6,
+   "size": 420
+  },
+  {
+   "big": "222",
+   "small": "milhões: Neymar, 1º",
+   "dur": 1.8,
+   "size": 420
+  },
+  {
+   "big": "NEYMAR OU<br>COUTINHO?",
+   "small": "Quem valeu mais? Um nome só",
+   "dur": 1.9,
+   "size": 200
+  }
+ ],
+ "theme": "azul"
+}

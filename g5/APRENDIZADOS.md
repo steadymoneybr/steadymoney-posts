@@ -2,6 +2,25 @@
 
 Toda segunda-feira, números dos últimos 7 dias no Metricool (marca 7750388), por pilar. Mais recente no topo.
 
+## Semana de 21 a 27/12/2026 (2ª semana da remodelagem; coleta em 28/12, 23:50)
+O Reel e o TikTok de 28/12 (Dadá Maravilha) e o carrossel de 28/12 ainda não aparecem no Metricool; ficam para a próxima coleta. O carrossel de 27/12 tinha só ~1 dia no ar.
+
+| Post | Pilar | Reel: views | Pulo | Tempo médio | Curtidas / coment. | Carrossel: views / curtidas | TikTok: views / curtidas / coment. |
+|---|---|---|---|---|---|---|---|
+| 21/12 Top 5 artilheiros da Seleção | RANKING | 42 | 86,7% | 2,4 s | 0 / 0 | 26 / 2 | 165 / 1 / 1 |
+| 22/12 Roberto Carlos x Marcelo | QUEM É MAIOR? | 22 | 100% | 3,6 s | 1 / 0 | 20 / 1 | 102 / 0 / 0 |
+| 23/12 Adivinha: Ronaldinho | ADIVINHA QUEM É | 96 | 71,9% | 4,4 s | 2 / 1 | 29 / 2 | 100 / 0 / 0 |
+| 24/12 Invasão Corintiana | ABSURDO | 38 | 92,3% | 2,7 s | 2 / 0 | 22 / 2 | 145 / 3 / 0 |
+| 25/12 Flamengo 81 x 2019 | QUEM É MAIOR? | 91 | 72,7% | 3,2 s | 1 / 0 | 14 / 1 | 157 / 1 / 0 |
+| 26/12 Top 5 artilheiros das Copas | RANKING | 113 | 72,7% | 4,0 s | 3 / 0 | 11 / 1 | 142 / 0 / 0 |
+| 27/12 Adivinha: Garrincha | ADIVINHA QUEM É | 58 | 75,5% | 2,8 s | 1 / 0 | 6 / 0 | 96 / 0 / 0 |
+
+- **Médias (7 posts):** Reel 65,7 views (semana anterior 47,2), 81,7% de pulo (antes 84,6%), 3,3 s de tempo médio (antes 2,9 s); carrossel 18,3 views (antes 23,7); TikTok 129,6 views (antes 131). Comentários: 2 (1 no Reel de Ronaldinho, 1 no TikTok do ranking da Seleção); zero compartilhamento. O TikTok não informa tempo médio.
+- **Seguidores:** Instagram 132 → 131 (−1); TikTok 11 → 11.
+- **Por pilar (Reels):** RANKING 77,5 views e 79,7% de pulo (2 posts; Top 5 das Copas foi o Reel mais visto, 113); ADIVINHA 77 views e 73,7% de pulo, melhor retenção (2); QUEM É MAIOR? 56,5 e 86,4% (2; Fla 81 x 2019 foi bem, RC x Marcelo foi o pior da semana); ABSURDO 38 e 92,3% (1).
+- **Leitura:** Reels subindo semana a semana (23,7 → 47,2 → 65,7) e o pulo caindo devagar, mas seguidores parados e quase nenhum comentário. Ganchos com virada/número ("Ronaldo caiu pro 4º") e quiz de craque famoso seguram mais; duelo de laterais e história antiga (1976) seguram menos.
+- **Pilares desta semana:** RANKING e ADIVINHA QUEM É na base, QUEM É MAIOR? só com nomes gigantes (Neymar, Ronaldo, Pelé, Flamengo), ABSURDO com número no gancho; JOGO GRANDE só se houver.
+
 ## Semana de 15 a 21/12/2026 (1ª semana da remodelagem, vídeos de ~10 s; coleta em 21/12, 23:45)
 O Reel e o TikTok de 21/12 (ranking da Seleção) ainda não aparecem no Metricool; o carrossel de 21/12 também não. Ficam para a próxima coleta.
 
