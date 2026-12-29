@@ -7,6 +7,10 @@ description: Estrutura o roteiro dos vídeos da Steady Money (episódio, explica
 
 O gancho (skill `gancho`) compra 3 segundos. O roteiro tem que recomprar a atenção várias vezes. A técnica de cada formato continua no `EPISODIO.md`, `EXPLICATIVO.md` e seção 2 do `FORMATOS.md`; esta skill diz **como as cenas se encadeiam**.
 
+## Ideia única (Vini, 29/12/2026 — prevalece sobre a espinha abaixo)
+
+Um vídeo = uma ideia (topo do `temas.md`). O 2º "só que…" só entra se for a mesma ideia vista de outro jeito, nunca um conceito novo; na dúvida, corte. Uma conta só, com números redondos. A regra salvável é **uma frase**, não uma lista. No lista, os itens são exemplos da mesma ideia, cada um entendido sem explicação extra. Se a pessoa precisaria pausar para entender, simplifique.
+
 ## A espinha (vale para os 3 formatos)
 
 | Tempo | Função | O que a pessoa pensa |

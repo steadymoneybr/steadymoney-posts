@@ -7,6 +7,10 @@ description: Transforma um assunto em pauta forte (ângulo, tensão, pegadinha) 
 
 **Quais linhas de tema a página cobre** (o que entra e o que sai da fila) fica no topo do `temas.md` e é decisão do Vini. **Desde 27/12/2026 são as 3 linhas fixas** ([L1] seu dinheiro "seguro" não é tão seguro, metade dos posts; [L2] imposto ou taxa em reais; [L3] golpe pouco conhecido, no máximo 1 por semana). A linha vem antes de qualquer alternância de categoria de capa, inclusive a dos prompts das tarefas: todo tema escolhido ou criado tem uma linha, e tema fora delas não entra. Esta skill não muda as linhas: ela ensina a transformar qualquer tema aprovado em uma pauta que segura, e a escrever os temas novos quando a fila for reposta.
 
+## Regra da ideia única (Vini, 29/12/2026 — vem antes de tudo nesta skill)
+
+Os temas de 24 a 29/12 ficaram "muito embolados". Antes das 5 perguntas, a pauta passa nos 4 testes do topo do `temas.md`: uma ideia só (frase de até 12 palavras), no máximo 1 termo técnico, uma conta só com números redondos, e nada de "depende", lei, data de corte ou exceção. Se o ângulo forte exige complicar, fique com o ângulo simples: simples e claro ganha de esperto e embolado. As 5 perguntas abaixo têm resposta curta; se a resposta da 4 ou da 5 precisa de mais de uma frase, a pauta está complicada.
+
 ## A diferença entre tema e pauta
 
 - **Tema** é o assunto: "come-cotas", "FGC", "taxa de carregamento".

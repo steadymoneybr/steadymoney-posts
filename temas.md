@@ -2,6 +2,14 @@
 
 Status: `pendente` ou `publicado AAAA-MM-DD`. Categoria da capa: `confronto`, `mito`, `golpe` ou `conceito` (ver "Categorias de capa" no CLAUDE.md). Linha do tema: `[L1]`, `[L2]` ou `[L3]` (ver "As 3 linhas fixas"). Base de conteúdo entre parênteses.
 
+## REGRA DA IDEIA ÚNICA (Vini, 29/12/2026 — prevalece sobre tudo abaixo e sobre as skills pauta e roteiro-retencao)
+O Vini achou os temas de 24 a 29/12 "muito embolados, complicados" (ex.: LCI de dezembro com emissão + integralização + renovação automática; PGBL com desconto + adiamento + regressiva x progressiva; 3 taxas diferentes num vídeo só). A partir de agora, todo tema passa nestes 4 testes, senão não entra na fila nem vira post:
+1. **Uma ideia só**, que cabe numa frase de até 12 palavras que a sua mãe entenderia ("Poupança rende menos que um CDB simples.").
+2. **No máximo 1 termo técnico** (CDB, IOF, FGC...), e explicado em 5 palavras na primeira vez.
+3. **Uma conta só**, com números redondos (R$ 1.000, R$ 10 mil), mostrada de uma vez. Nada de comparar 3 cenários, duas alíquotas e um prazo no mesmo vídeo.
+4. **Sem "depende" e sem exceção da exceção**: se a resposta precisa de lei, artigo, data de corte ou regra de transição para ficar certa, o tema é complicado demais; corte o ângulo até sobrar uma verdade simples ou troque de tema.
+O título na fila é a pergunta simples que a pessoa faria, não o resumo do vídeo.
+
 ## AS 3 LINHAS FIXAS (Vini, 27/12/2026 — prevalecem sobre os critérios de 19/12 abaixo e sobre qualquer alternância de categoria)
 Por quê: nos 59 vídeos do TikTok de 29/10 a 23/12/2026, a média de views por tipo foi: mito sobre algo que a pessoa acha seguro ou isento ~390 (Renda fixa dá prejuízo 582, Consórcio 477, LCI x CDB 398, Poupança 394, ETF sem isenção 377, FGC 340, 120% do CDI 330); golpe pouco conhecido com promessa absurda ~385 (12 palavras 690, 5% ao mês 479); conceito técnico/definição ~125; cartão e dívida ~110; golpe batido ~105. O revezamento obrigatório de categorias empurrava tema fraco para o calendário. Também foram bem: "Viver de R$ 4 mil por mês" (637) e "CDI, Selic e IPCA" (459), ambos "quanto rende de verdade".
 
@@ -70,7 +78,7 @@ Ao criar tema novo, siga a skill `.claude/skills/pauta/SKILL.md` (as 5 perguntas
 | 42 | Ganhar mais resolve as dívidas? | Finanças Compacto | mito | publicado 2026-12-06 |
 | 43 | Golpe da taxa pra liberar saque | Como Comprar uma Ação na B3 | golpe | publicado 2026-12-18 |
 | 44 | Juro nominal x juro real | Renda Fixa | confronto | publicado 2026-12-11 |
-| 45 | [L2] Quem investe pouco não precisa declarar no IR? | Finanças Intermediário | mito | pendente |
+| 45 | [L2] Quem investe pouco não precisa declarar no IR? | Finanças Intermediário | mito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
 | 46 | Golpe do airdrop e da cripto que "só sobe" (feito como lista: "3 sinais de golpe na cripto que só sobe: R$ 2 mil viram R$ 20 mil na tela e não dá pra vender") | Criptomoedas | golpe | publicado 2026-12-26 |
 | 47 | Ação x FII: dono de empresa ou de imóvel | Fundos Imobiliários | confronto | publicado 2026-12-16 |
 | 48 | Ação que caiu muito está barata? | Como Comprar uma Ação na B3 | mito | publicado 2026-12-08 |
@@ -82,23 +90,36 @@ Ao criar tema novo, siga a skill `.claude/skills/pauta/SKILL.md` (as 5 perguntas
 | 54 | Restituição do IR é dinheiro extra? | Finanças Básico | mito | publicado 2026-12-15 |
 | 55 | Cheque especial: o dinheiro mais caro do banco | Finanças Compacto | conceito | publicado 2026-12-14 |
 | 56 | 120% do CDI: por que alguém pagaria tão caro pelo seu dinheiro? (quem garante? FGC) — episódio piloto pronto em posts/_piloto-episodio/ | Renda Fixa | mito | rascunho 2026-12-21 (aguardando aprovação) |
-| 57 | [L2] Vendeu R$ 19 mil em ações sem IR. E se vender mais R$ 2 mil? (isenção de R$ 20 mil por mês) | Como Comprar uma Ação na B3 | mito | pendente |
+| 57 | [L2] Vendeu R$ 19 mil em ações sem IR. E se vender mais R$ 2 mil? (isenção de R$ 20 mil por mês) | Como Comprar uma Ação na B3 | mito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
 | 58 | LCI/LCA com IR em 2027: correr pra garantir isenção ou esperar taxa melhor? (confirmar a regra vigente antes) | Renda Fixa | confronto | publicado 2026-12-20 |
-| 59 | [L1] FII pagou 1,2% no mês: renda ou parte do seu próprio dinheiro de volta? (amortização x rendimento) | Fundos Imobiliários | mito | pendente |
-| 60 | [L1] Onde deixar o 13º: Tesouro Selic, caixinha ou poupança? Quanto cada um rende no mês, líquido | Renda Fixa | confronto | pendente |
+| 59 | [L1] FII pagou 1,2% no mês: renda ou parte do seu próprio dinheiro de volta? (amortização x rendimento) | Fundos Imobiliários | mito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 60 | [L1] Onde deixar o 13º: Tesouro Selic, caixinha ou poupança? Quanto cada um rende no mês, líquido | Renda Fixa | confronto | substituído 29/12/2026 (complicado demais; ver temas 77+) |
 | 61 | PGBL no fim do ano: desconto no IR de verdade ou só pra quem faz a declaração completa? | Previdência Privada | mito | publicado 2026-12-25 |
-| 62 | [L1] Comprar a ação antes do dividendo dá lucro? (data-com e o preço que cai no dia seguinte) | Como Comprar uma Ação na B3 | mito | pendente |
-| 63 | [L2] Fundo de renda fixa com taxa de 2% ao ano x Tesouro Selic: quem entrega mais em 5 anos? | Finanças Intermediário | confronto | pendente |
-| 64 | [L2] Resgatou o CDB com 20 dias: o IOF levou quanto do rendimento? (liquidez diária x IOF) | Renda Fixa | mito | pendente |
-| 65 | [L2] Vendeu o imóvel com lucro: reinvestir em 180 dias zera o imposto? (confirmar regra vigente) | Finanças Avançado | mito | pendente |
+| 62 | [L1] Comprar a ação antes do dividendo dá lucro? (data-com e o preço que cai no dia seguinte) | Como Comprar uma Ação na B3 | mito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 63 | [L2] Fundo de renda fixa com taxa de 2% ao ano x Tesouro Selic: quem entrega mais em 5 anos? | Finanças Intermediário | confronto | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 64 | [L2] Resgatou o CDB com 20 dias: o IOF levou quanto do rendimento? (liquidez diária x IOF) | Renda Fixa | mito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 65 | [L2] Vendeu o imóvel com lucro: reinvestir em 180 dias zera o imposto? (confirmar regra vigente) | Finanças Avançado | mito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
 | 66 | 3 taxas que você paga sem ver: a 3ª leva R$ 1.000 antes de render (custódia, performance, carregamento) | Finanças Intermediário | conceito | publicado 2026-12-30 (já agendado no Metricool pelo Vini em 27/12; não refazer) |
 | 67 | [L2] LCI/LCA comprada em dezembro: ainda é isenta? R$ 1.000 de rendimento viram R$ 950 (integralização até 31/12/2026 e renovação automática) | Renda Fixa | mito | publicado 2026-12-29 |
-| 68 | [L1] R$ 10 mil na poupança "sem imposto": perde quanto pro CDB com IR em 1 ano? (pegadinha: isenção não compensa rendimento menor; conferir Selic e TR no dia) | Renda Fixa | mito | pendente |
-| 69 | [L1] Debênture isenta de IR paga mais. E se a empresa quebrar? (pegadinha: isenta não é garantida, não tem FGC) | Renda Fixa | mito | pendente |
-| 70 | [L1] COE com "capital protegido": R$ 20 mil voltam R$ 20 mil depois de 5 anos? (pegadinha: protegido do valor nominal, não da inflação, e sem FGC se o emissor quebrar; conferir regra) | Multiplicar Dinheiro com Risco Baixo | mito | pendente |
-| 71 | [L1] Fundo DI "conservador" fechou o mês no negativo? (pegadinha: crédito privado dentro do fundo; nome não é garantia) | Finanças Intermediário | mito | pendente |
-| 72 | [L1] Viver de R$ 5 mil por mês com renda fixa: precisa de quanto, já com IR e inflação? (pegadinha: o rendimento bruto engana; parte tem que ficar para repor a inflação) | Finanças Avançado | conceito | pendente |
-| 73 | [L1] A Selic mudou: quanto seus R$ 50 mil no CDB passam a render por mês? (usar só depois de decisão do Copom, com a taxa conferida; pegadinha: pós-fixado acompanha, prefixado não) | Renda Fixa | confronto | pendente |
-| 74 | [L2] Dividendo agora tem IR? Quem recebe R$ 1.000 por mês paga quanto? (confirmar a regra vigente de 2026 na fonte oficial; pegadinha: o desconto só alcança quem passa do limite mensal) | Fundos Imobiliários | mito | pendente |
-| 75 | [L3] O banco quebrou e ligaram oferecendo "liberar seu FGC" por uma taxa. Golpe? (pegadinha: o FGC paga pelo app oficial, sem taxa e sem intermediário; não citar banco real) | Renda Fixa | golpe | pendente |
-| 76 | [L3] Ligaram oferecendo "portabilidade" da sua previdência com taxa menor e pediram o código do SMS. Golpe? (pegadinha: portabilidade se pede na instituição de destino; código é a chave da conta) | Previdência Privada | golpe | pendente |
+| 68 | [L1] R$ 10 mil na poupança "sem imposto": perde quanto pro CDB com IR em 1 ano? (pegadinha: isenção não compensa rendimento menor; conferir Selic e TR no dia) | Renda Fixa | mito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 69 | [L1] Debênture isenta de IR paga mais. E se a empresa quebrar? (pegadinha: isenta não é garantida, não tem FGC) | Renda Fixa | mito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 70 | [L1] COE com "capital protegido": R$ 20 mil voltam R$ 20 mil depois de 5 anos? (pegadinha: protegido do valor nominal, não da inflação, e sem FGC se o emissor quebrar; conferir regra) | Multiplicar Dinheiro com Risco Baixo | mito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 71 | [L1] Fundo DI "conservador" fechou o mês no negativo? (pegadinha: crédito privado dentro do fundo; nome não é garantia) | Finanças Intermediário | mito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 72 | [L1] Viver de R$ 5 mil por mês com renda fixa: precisa de quanto, já com IR e inflação? (pegadinha: o rendimento bruto engana; parte tem que ficar para repor a inflação) | Finanças Avançado | conceito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 73 | [L1] A Selic mudou: quanto seus R$ 50 mil no CDB passam a render por mês? (usar só depois de decisão do Copom, com a taxa conferida; pegadinha: pós-fixado acompanha, prefixado não) | Renda Fixa | confronto | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 74 | [L2] Dividendo agora tem IR? Quem recebe R$ 1.000 por mês paga quanto? (confirmar a regra vigente de 2026 na fonte oficial; pegadinha: o desconto só alcança quem passa do limite mensal) | Fundos Imobiliários | mito | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 75 | [L3] O banco quebrou e ligaram oferecendo "liberar seu FGC" por uma taxa. Golpe? (pegadinha: o FGC paga pelo app oficial, sem taxa e sem intermediário; não citar banco real) | Renda Fixa | golpe | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 76 | [L3] Ligaram oferecendo "portabilidade" da sua previdência com taxa menor e pediram o código do SMS. Golpe? (pegadinha: portabilidade se pede na instituição de destino; código é a chave da conta) | Previdência Privada | golpe | substituído 29/12/2026 (complicado demais; ver temas 77+) |
+| 77 | [L1] R$ 1.000 no CDB rendem quanto por mês? (ideia: é menos do que parece, e tudo bem; conferir o CDI no dia) | Renda Fixa | conceito | pendente |
+| 78 | [L1] Caixinha do banco é investimento? (ideia: por trás quase sempre tem um CDB; o que importa é quanto ela rende) | Renda Fixa | mito | pendente |
+| 79 | [L1] R$ 10 mil na poupança por 1 ano: quanto vira? (ideia: rende menos que um CDB simples, mesmo sem imposto) | Renda Fixa | mito | reservado para 01/01/2027 |
+| 80 | [L1] Quanto precisa investir pra ganhar R$ 1.000 por mês? (ideia: uma conta só, com a taxa de hoje) | Finanças Avançado | conceito | reservado para 31/12/2026 |
+| 81 | [L1] Dividendo é dinheiro de graça? (ideia: no dia seguinte a ação cai mais ou menos o mesmo valor) | Como Comprar uma Ação na B3 | mito | pendente |
+| 82 | [L1] R$ 200 por mês durante 10 anos viram quanto? (ideia: o tempo trabalha mais que o valor) | Finanças Avançado | conceito | pendente |
+| 83 | [L1] Dinheiro parado na conta corrente rende? (ideia: não rende nada e perde pra inflação) | Finanças Básico | mito | pendente |
+| 84 | [L2] CDB de 6 meses ou de 2 anos: qual paga menos imposto? (ideia: quanto mais tempo, menor o IR) | Renda Fixa | confronto | reservado para 04/01/2027 |
+| 85 | [L2] Tirou do CDB antes de 30 dias? (ideia: o IOF come quase todo o rendimento) | Renda Fixa | mito | pendente |
+| 86 | [L2] Vendeu ações com lucro: sempre paga imposto? (ideia: venda de até R$ 20 mil no mês é isenta) | Como Comprar uma Ação na B3 | mito | pendente |
+| 87 | [L2] Tem dinheiro investido: precisa declarar no IR? (ideia: sim, investimento entra na declaração; conferir o limite no dia) | Finanças Intermediário | mito | pendente |
+| 88 | [L3] Grupo de WhatsApp com "dica quente" de ação: golpe? (ideia: o grupo compra antes, manda você comprar e vende pra você) | Multiplicar Dinheiro com Risco Baixo | golpe | reservado para 03/01/2027 |
+| 89 | [L3] Ligaram dizendo que são do FGC e pediram uma taxa? (ideia: o FGC nunca liga nem cobra pra devolver) | Renda Fixa | golpe | pendente |
