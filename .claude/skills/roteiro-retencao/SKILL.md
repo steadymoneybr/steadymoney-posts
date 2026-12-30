@@ -26,6 +26,12 @@ Um vídeo = uma ideia (topo do `temas.md`). O 2º "só que…" só entra se for 
 
 No lista: cada item é um "só que…"; o item mais forte fica em 3º lugar (não em 1º, para a pessoa ficar), e a pegadinha é anunciada no gancho ("o 3º pega quase todo mundo").
 
+### A curva: vários picos, não um clímax só (referência do Vini, 30/12/2026)
+O roteiro "de escola" (começo, subida, clímax, descida, fim) perde a pessoa no começo, antes de a coisa esquentar. O que segura é uma **sequência de picos curtos**: tensão → alívio de 1 frase → tensão de novo. O 1º pico vem até 5 s (o gancho), e nenhum trecho fica mais de ~8 s sem subir de novo.
+- **Alívio curto:** depois de cada tensão, uma frase só que responde ou explica ("É que ninguém paga mais por bondade."). Nunca dois alívios seguidos: alívio longo é onde a pessoa sai.
+- **Ligue as cenas com "só que" ou "por isso", nunca com "e aí" ou "e também".** "Só que" cria um problema novo, "por isso" mostra a consequência. "E aí" é só uma lista, e lista não prende.
+- Os picos são **da mesma ideia** (regra da ideia única do `temas.md`): cada pico mostra um lado novo da mesma pegadinha, não um assunto novo.
+
 ## Recompras de atenção (obrigatórias)
 
 - **A cada 6–10 s uma virada falada**: "só que", "mas olha o detalhe", "e piora", "agora a parte que ninguém conta". Nunca duas cenas seguidas só explicando.

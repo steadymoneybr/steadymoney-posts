@@ -26,7 +26,7 @@ Teste das 4 perguntas (todas têm que ser SIM):
 
 Número: ajuda quando é **um** valor concreto e redondo que a pessoa reconhece (R$ 10 mil, R$ 4 mil por mês, 1% ao dia). Dois números lado a lado só quando a diferença é chocante à primeira vista sem conta. Porcentagem abstrata (446% x 194,7%: 87 views) não.
 
-## Os 9 moldes (rodar entre eles; nunca o mesmo molde 2 dias seguidos)
+## Os 10 moldes (rodar entre eles; nunca o mesmo molde 2 dias seguidos)
 
 | Molde | Estrutura | Exemplo (escreva o seu) |
 |---|---|---|
@@ -38,6 +38,7 @@ Número: ajuda quando é **um** valor concreto e redondo que a pessoa reconhece 
 | **No meio da ação** | Abre com o fato acontecendo com "você" | "Caiu um Pix de R$ 4.800 que não é seu." |
 | **Erro de quem investe (ou vai começar)** | Identificação + ameaça | "Se o seu CDB é de banco pequeno, olha isso." |
 | **Notícia que mexe no bolso** | Fato novo e real + "e o seu dinheiro?" | "LCI vai ter IR. O que muda pra quem já tem?" |
+| **Contraste** | Duas frases curtas que parecem se contradizer (referência do Vini, 30/12/2026) | "Rendeu mais. Ganhou menos." / "Investiu R$ 10 mil. Tem R$ 9 mil." |
 | **Contagem até o impacto** | Algo prestes a acontecer com o dinheiro + contador regressivo visível; quase não precisa de fala | Pilha de R$ 10 mil, a "taxa" chegando perto, contador "DIAS ATÉ O RESGATE 30… 29…" |
 
 | **Você sabia que…?** (Vini, 29/12/2026) | "Você sabia que" + o fato surpreendente na mesma frase | "Você sabia que o FGC não cobre o Tesouro Direto?" |
