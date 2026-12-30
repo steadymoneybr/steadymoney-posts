@@ -3,13 +3,13 @@
 🧠 Ele pôs R$ 50 mil no Tesouro Direto, R$ 50 mil num fundo e R$ 50 mil numa previdência, achando que "taxa é detalhe". Só que cada um cobrava uma taxa diferente.
 
 🟡 1. TAXA DE CUSTÓDIA (TESOURO DIRETO)
-O que a B3 cobra para guardar seus títulos: 0,20% ao ano sobre o saldo. Sai na venda, no vencimento ou quando o título paga juros. No Tesouro Selic, só sobre o que passar de R$ 10 mil por CPF.
+O que a B3, a bolsa do Brasil, cobra para guardar seus títulos: 0,20% ao ano sobre o saldo. Sai na venda, no vencimento ou quando o título paga juros. No Tesouro Selic, só sobre o que passar de R$ 10 mil por CPF.
 
 🟢 2. TAXA DE PERFORMANCE (FUNDO)
-Um prêmio para o gestor quando o fundo bate a meta, normalmente o CDI. O que passa da meta se chama excedente, e o gestor fica com uma parte dele (muitas vezes 20%). Sai direto da cota.
+Um prêmio para o gestor quando o fundo bate a meta, normalmente o CDI (a régua da renda fixa). O que passa da meta se chama excedente, e o gestor fica com uma parte dele (muitas vezes 20%). Sai direto da cota, que é o seu pedaço do fundo.
 
 🔴 3. TAXA DE CARREGAMENTO (PREVIDÊNCIA)
-Cobrada por alguns planos sobre cada aporte, que é o dinheiro que você coloca. Sai na entrada, antes de render.
+Cobrada por alguns planos sobre cada aporte, que é o dinheiro que você coloca. Na maioria, sai na entrada, antes de render (alguns cobram na saída).
 
 🧮 A CONTA (exemplo hipotético, R$ 50 mil em cada, simplificado, antes de IR):
 • Tesouro IPCA+ ou Prefixado: 0,20% → cerca de R$ 100 por ano
@@ -22,12 +22,12 @@ Cobrada por alguns planos sobre cada aporte, que é o dinheiro que você coloca.
 ⚠️ A PEGADINHA: o carregamento sai do aporte, então esses R$ 1.000 nunca rendem. Existe previdência com carregamento zero: confira no regulamento.
 
 📌 RESUMINDO
-1️⃣ Custódia: sobre o saldo no Tesouro Direto.
-2️⃣ Performance: sobre o excedente do fundo.
-3️⃣ Carregamento: sobre o aporte na previdência.
+🟡 Custódia: sobre o saldo no Tesouro Direto.
+🟢 Performance: sobre o excedente do fundo.
+🔴 Carregamento: sobre o aporte na previdência.
 
 💬 Comenta aqui: qual dessas você já pagou sem saber? 1, 2 ou 3?
 
-Salva pra conferir as 3 perguntas antes de investir 📎
+Salva esse post pra conferir as 3 perguntas antes de investir 📎
 
 #EducaçãoFinanceira #Investimentos #TesouroDireto #PrevidênciaPrivada #DicasFinanceiras

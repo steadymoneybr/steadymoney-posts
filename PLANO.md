@@ -30,7 +30,7 @@ Mix: 3 episódios, 2 explicativos, 2 listas; Instagram 4 Reels e 3 carrosséis. 
 | Data | Instagram | Vídeo (TikTok, e Reel se for dia de Reel) | Tema reservado | Por quê |
 |---|---|---|---|---|
 | ter 29/12 | carrossel | explicativo | 67 — LCI/LCA comprada em dezembro: ainda é isenta? **Criar o post normalmente hoje (nada agendado).** Ângulo NOVO, diferente do post de 22/12 (que comparou 88% isenta x 94% com IR): a pegadinha da data. Lei 15.588/2026: IR de 5% na fonte a partir de 01/01/2027 (art. 36); ficam de fora só os títulos **emitidos e integralizados até 31/12/2026** (art. 38), mesmo vendidos depois no secundário. Título comprado em dezembro mas liquidado em janeiro, ou letra que o banco renova sozinho, **pode** cair na regra nova: a Receita ainda não esclareceu, então dizer "pode", nunca "vai". Gancho de conta: "R$ 1.000 de rendimento viram R$ 950". Confira a lei antes (fontes na entrada de 26/12 do MUSE.md). Sem recomendar comprar ou não comprar. | Assunto nº 1 em alta (MUSE 26/12), prazo real até 31/12; carrossel com conta venceu fora |
-| qua 30/12 | carrossel | lista | **Já agendado em 27/12: 3 taxas que você paga sem ver (carrossel e story 10:00, TikTok 19:00), tema 66.** Não criar outro post hoje; só conferir se publicou. | Reposição do rascunho de 24/12, movido para abrir o dia 29 ao LCI |
+| qua 30/12 | carrossel | episódio | **Já agendado em 27/12: 3 taxas que você paga sem ver (carrossel e story 10:00, TikTok 19:00), tema 66.** Não criar outro post hoje; só conferir se publicou. | Reposição do rascunho de 24/12, movido para abrir o dia 29 ao LCI |
 
 ## Semana de 29/12/2026 a 04/01/2027 (Thiago, 28/12/2026)
 
@@ -41,7 +41,7 @@ Mix: 3 explicativos, 2 episódios, 2 listas; Instagram 4 carrosséis e 3 Reels. 
 | Data | Instagram | Vídeo (TikTok, e Reel se for dia de Reel) | Tema reservado | Por quê |
 |---|---|---|---|---|
 | ter 29/12 | carrossel | explicativo | 67 — LCI/LCA comprada em dezembro: ainda é isenta? (ver linha reservada acima) | Reservado pelo Vini; prazo real até 31/12 |
-| qua 30/12 | carrossel | lista | Já agendado: 3 taxas que você paga sem ver (tema 66). Só conferir se publicou. | Reservado pelo Vini; 1ª lista medida |
+| qua 30/12 | carrossel | episódio | Já agendado: 3 taxas que você paga sem ver (tema 66). Só conferir se publicou. | Reservado pelo Vini; 1ª lista medida |
 | qui 31/12 | Reel | episodio | 80 [L1] — Quanto precisa investir pra ganhar R$ 1.000 por mês? (uma conta só, taxa conferida no dia) | Começo de ano, meta em reais (o tipo do "Viver de R$ 4 mil", 637); trocado pelo Vini em 29/12 (o 59 era complicado) |
 | sex 01/01 (feriado, 14:00) | Reel | explicativo | 79 [L1] — R$ 10 mil na poupança por 1 ano: quanto vira? (só poupança x CDB simples, uma conta) | Poupança foi bem (394); versão simples do 68, trocado em 29/12 |
 | sáb 02/01 (14:00) | carrossel | lista | — (L2; Bruno escolhe pela fila um tema de imposto/taxa em reais que vire 3 itens; sem repetir as 3 taxas de 30/12) | 2ª lista da semana para ter 2 pontos de comparação; lista vira carrossel salvável |
