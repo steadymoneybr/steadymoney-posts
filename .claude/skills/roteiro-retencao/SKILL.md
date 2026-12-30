@@ -11,6 +11,8 @@ O gancho (skill `gancho`) compra 3 segundos. O roteiro tem que recomprar a aten�
 
 Um vídeo = uma ideia (topo do `temas.md`). O 2º "só que…" só entra se for a mesma ideia vista de outro jeito, nunca um conceito novo; na dúvida, corte. Uma conta só, com números redondos. A regra salvável é **uma frase**, não uma lista. No lista, os itens são exemplos da mesma ideia, cada um entendido sem explicação extra. Se a pessoa precisaria pausar para entender, simplifique.
 
+**Explicação detalhada (Vini, 30/12/2026):** os vídeos são educativos e investimento é difícil de entender, então a explicação é sempre detalhada. Cada termo que aparece é explicado passo a passo, em cenas seguidas: **o que é**, **por que existe** (quem cobra ou por que acontece), **quando sai ou quando acontece** e **a conta em reais**. O vídeo pode passar do tempo do formato (até cerca de 100 s) se for para explicar. Detalhado não é embolado: um assunto por vídeo, um passo por cena, nenhum conceito solto sem explicação, sempre contado como história do Steady. Se o tempo passar do formato, mantenha as recompras de atenção a cada 6–10 s; o que se corta é enchimento, nunca um passo da explicação.
+
 ## A espinha (vale para os 3 formatos)
 
 | Tempo | Função | O que a pessoa pensa |

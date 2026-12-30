@@ -42,7 +42,7 @@ Abra o `roteiro.json`, a `capa-video.jpg`, todos os `video-check*.jpg` e alguns 
 - **Sincronia:** cada elemento entra junto com a palavra que fala dele (campo `em`). A legenda na tela mostra 2 a 4 palavras por vez, sem palavra cortada, com 1 ou 2 palavras-chave em dourado.
 - **Visual:** nada sobreposto ou cortado; nada importante entre y≈1220 e 1400 (onde fica a legenda) nem abaixo de 1500 (interface do TikTok); toda cena tem faixa; números dos cartões e barras legíveis.
 - **Movimento:** abra 4 quadros seguidos de uma mesma cena (ex.: -ss 10, 10.5, 11, 11.5): eles têm que ser diferentes (câmera, elementos entrando). Cena que fica só com a faixa, ou mais de ~4 s sem nada novo entrando → AJUSTAR (média).
-- **Duração:** episodio 50–75 s, explicativo 40–60 s, lista 30–50 s (`ffprobe`), com áudio. Fala com mais de ~18 palavras numa cena → AJUSTAR (média).
+- **Duração:** episodio 50–75 s, explicativo 40–60 s, lista 30–50 s (`ffprobe`), com áudio; até ~100 s quando a explicação detalhada pedir (Vini, 30/12/2026). Fala com mais de ~18 palavras numa cena → AJUSTAR (média).
 
 ### 4c. Retenção e história (EPISODIO.md e GATILHOS.md, desde 19/12/2026)
 Antes de tudo, aplique o **teste de 3 segundos** e o **padrão profissional** do `GATILHOS.md` (seções 3 e 4): gancho sem tensão clara no 1º quadro, tela parada por mais de 3 s, mesma pose em 3 cenas seguidas, efeitos sonoros desligados sem motivo ou gatilho proibido (seção 2) → AJUSTAR (alta); gatilho proibido grave (promessa de lucro, escassez falsa, depoimento inventado) → REPROVADO.
@@ -54,6 +54,7 @@ Vale inteiro para o formato **episodio**; para **explicativo** e **lista**, vale
 - **Abstrato virou imagem?** Imposto, taxa, risco, liquidez e garantia aparecem como objeto/movimento/número (dinheiro saindo, cadeado, escudo, nota pegando fogo), não só falados. Cena que só "ilustra" sem contar nada → AJUSTAR (média).
 - **Frase compartilhável e regra salvável** existem e estão na tela (a regra como `lista` de até 3 itens ou número de corte). Faltou → AJUSTAR (média).
 - **Pergunta final de experiência**, com resposta de 1 palavra ("Já colocou dinheiro em algo só pela taxa? SIM ou NÃO"). Pergunta genérica ("o que achou?") → AJUSTAR (média).
+- **Explicação detalhada (Vini, 30/12/2026):** todo termo do vídeo precisa aparecer explicado (o que é, por que existe, quando sai, conta em reais). Termo citado sem explicação, ou passo pulado que um leigo não entenderia → AJUSTAR (alta). Duração acima do formato (até ~100 s) não é problema se for para explicar; enchimento é.
 - **Termo financeiro correto (Vini, 29/12/2026):** confira cada termo técnico na tela, na fala, nos slides, no story e na legenda. Palavra do dia a dia no lugar do termo oficial ("sobra" em vez de "excedente", "custódia do Tesouro" sem dizer que é a taxa de custódia do Tesouro Direto) → AJUSTAR (alta). Simples é explicar o termo certo, não trocá-lo.
 - **Público (Vini, 29/12/2026):** fala com quem investe um pouco e com quem é um pouco leigo; se um leigo não entende de primeira, AJUSTAR (média). Episódio de salário/orçamento/dívida sem ligação com decisão de investimento → AJUSTAR (média).
 - **Elenco:** personagens iguais ao `ELENCO.md` (sem pose estranha, sem cobrir número, faixa ou legenda). Nenhuma marca real em anúncio, celular, extrato ou balão (nomes inventados) → se tiver marca real, AJUSTAR (alta).
