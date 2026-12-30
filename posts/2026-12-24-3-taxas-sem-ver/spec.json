@@ -6,8 +6,8 @@
   "valor_exemplo": "R$ 50 mil em cada exemplo, hipotético. Custódia B3 de 0,20% a.a. pro rata sobre o saldo (Tesouro IPCA+/Prefixado; no Tesouro Selic só sobre o que passa de R$ 10 mil) ≈ R$ 100 no ano. Performance: fundo rendeu 16% no ano, CDI 13,65% (Selic 13,75%, Copom 09/12/2026), excedente 2,35 p.p., 20% disso = 0,47% = R$ 235 (simplificado, sem IR, taxa de adm. e linha d'água). Carregamento de 2% num aporte de R$ 50 mil = R$ 1.000",
   "quem_perde": "O Steady, no exemplo: cerca de R$ 1.335 em taxas no primeiro ano (R$ 100 de custódia, R$ 235 de performance e R$ 1.000 de carregamento)",
   "conta_visual": "Três cards de R$ 50 mil; calculadora 50.000 x 0,20% = R$ 100; cards fundo 16% x CDI 13,65% com selo do excedente 2,35 p.p. e número até R$ 235; contador de R$ 50.000 caindo para R$ 49.000 com o dinheiro saindo; cards finais com R$ 100, R$ 235 e R$ 1.000 e total de R$ 1.335",
-  "regra": "Antes de aplicar, 3 perguntas: qual é a taxa? sobre o quê ela incide (saldo, lucro ou aporte)? quando ela sai (todo dia, na venda ou no aporte)?",
-  "frase_compartilhavel": "O que importa é o rendimento líquido.",
+  "regra": "Antes de aplicar, 3 perguntas: qual é a taxa? sobre o quê ela incide (saldo, excedente ou aporte)? quando ela sai (na venda, na cota ou no aporte)?",
+  "frase_compartilhavel": "O que importa é o rendimento líquido: o que fica com você depois das taxas.",
   "pergunta_final": "Você já pagou alguma dessas sem saber? Comenta 1, 2 ou 3",
   "fontes": [
    "https://b3.com.br/pt_br/produtos-e-servicos/tarifas/tarifas-de-tesouro-direto/ (custódia 0,20% a.a., provisionada diariamente, descontada na venda, no vencimento ou no cupom, pro rata; Tesouro Selic isento até R$ 10 mil por CPF; consultado em 24/12/2026)",
@@ -16,7 +16,12 @@
    "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/ (Selic 13,75%, Copom 09/12/2026; consultado em 24/12/2026)",
    "https://brapi.dev/mercado/indicadores/cdi (CDI 13,65% a.a. em 22/12/2026; consultado em 24/12/2026)"
   ],
-  "historia": "Steady separa R$ 150 mil, põe R$ 50 mil em cada produto achando que taxa é detalhe, descobre uma taxa por produto (o que é, por que existe, quando sai, quanto custa) e passa a perguntar 3 coisas antes de investir"
+  "historia": "Steady separa R$ 150 mil, põe R$ 50 mil em cada produto achando que taxa é detalhe, descobre uma taxa por produto (o que é, por que existe, quando sai, quanto custa) e passa a perguntar 3 coisas antes de investir",
+  "gancho_molde": "no meio da ação",
+  "gancho_alternativas": [
+   "R$ 50 mil em 3 investimentos. Qual cobrou R$ 1.000 no 1º dia?",
+   "O Steady achou que taxa era detalhe. Custou R$ 1.335."
+  ]
  },
  "slides": [
   {
@@ -46,7 +51,7 @@
    "sub": "1. Taxa de custódia (Tesouro Direto)",
    "bullets": [
     "A B3 cobra pra guardar os títulos",
-    "0,20% ao ano sobre o saldo",
+    "0,20% ao ano (IPCA+ ou Prefixado)",
     "Sai na venda, no vencimento ou nos juros",
     "Tesouro Selic: só acima de R$ 10 mil"
    ],
@@ -86,7 +91,8 @@
    "bullets": [
     "Qual é a taxa?",
     "Sobre o quê: saldo, excedente ou aporte?",
-    "Quando sai: todo dia, na venda, no aporte?"
+    "Quando sai: na venda, na cota ou no aporte?",
+    "O que importa: o rendimento líquido"
    ],
    "cta": "💬 <b>Comenta aqui embaixo:</b><br>qual dessas você já pagou<br>sem saber? 1, 2 ou 3"
   }

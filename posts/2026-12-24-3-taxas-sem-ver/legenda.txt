@@ -1,40 +1,33 @@
-📊 O Steady investiu R$ 50 mil em 3 lugares. Um deles levou R$ 1.000 no primeiro dia. Neste post eu te conto a história, taxa por taxa, com a conta. 👇
+📊 O Steady investiu R$ 50 mil em 3 lugares. Um levou R$ 1.000 no 1º dia. A história, taxa por taxa, com a conta. 👇
 
-🧠 O Steady separou R$ 150 mil: R$ 50 mil no Tesouro Direto, R$ 50 mil num fundo e R$ 50 mil numa previdência. Ele pensou o que quase todo mundo pensa: "taxa é detalhe, o que importa é quanto rende". Só que cada produto cobrava uma taxa diferente, sobre uma coisa diferente.
+🧠 Ele pôs R$ 50 mil no Tesouro Direto, R$ 50 mil num fundo e R$ 50 mil numa previdência, achando que "taxa é detalhe". Só que cada um cobrava uma taxa diferente.
 
 🟡 1. TAXA DE CUSTÓDIA (TESOURO DIRETO)
-O que é: o que a B3 cobra para guardar os seus títulos do Tesouro.
-Quanto: 0,20% ao ano sobre o saldo, proporcional ao tempo.
-Quando sai: na venda, no vencimento ou quando o título paga juros. No Tesouro Selic, só sobre o que passar de R$ 10 mil por CPF.
+O que a B3 cobra para guardar seus títulos: 0,20% ao ano sobre o saldo. Sai na venda, no vencimento ou quando o título paga juros. No Tesouro Selic, só sobre o que passar de R$ 10 mil por CPF.
 
 🟢 2. TAXA DE PERFORMANCE (FUNDO)
-O que é: um prêmio para o gestor quando o fundo bate uma meta, normalmente o CDI.
-Como funciona: o que o fundo rende acima da meta se chama excedente. O gestor fica com uma parte dele, muitas vezes 20%.
-Quando sai: direto da cota, então você só vê o resultado já descontado.
+Um prêmio para o gestor quando o fundo bate a meta, normalmente o CDI. O que passa da meta se chama excedente, e o gestor fica com uma parte dele (muitas vezes 20%). Sai direto da cota.
 
 🔴 3. TAXA DE CARREGAMENTO (PREVIDÊNCIA)
-O que é: uma taxa que alguns planos cobram sobre cada aporte, que é o dinheiro que você coloca no plano.
-Quando sai: na entrada, antes de o dinheiro começar a render (alguns planos também cobram no resgate).
-Detalhe: existem planos com carregamento zero.
+Cobrada por alguns planos sobre cada aporte, que é o dinheiro que você coloca. Sai na entrada, antes de render.
 
-🧮 A CONTA DO STEADY (exemplo hipotético com R$ 50 mil em cada, simplificado, antes de IR):
-• Tesouro IPCA+ ou Prefixado: 0,20% de R$ 50 mil → cerca de R$ 100 por ano
-• Fundo: rendeu 16% no ano e o CDI 13,65% (CDI de hoje) → excedente de 2,35 pontos percentuais; 20% disso = 0,47% = R$ 235, descontados da cota
-• Previdência: carregamento de 2% no aporte → R$ 1.000 saem no primeiro dia; só R$ 49 mil começam a render
-• ⚖️ Total no primeiro ano: cerca de R$ 1.335 em taxas
+🧮 A CONTA (exemplo hipotético, R$ 50 mil em cada, simplificado, antes de IR):
+• Tesouro IPCA+ ou Prefixado: 0,20% → cerca de R$ 100 por ano
+• Fundo: 16% no ano contra CDI de 13,65% → excedente de 2,35 pontos percentuais; 20% disso = 0,47% = R$ 235
+• Previdência: carregamento de 2% → R$ 1.000 no 1º dia; só R$ 49 mil começam a render
+• ⚖️ Total no 1º ano: cerca de R$ 1.335
 
-💡 A pergunta certa, então, não é "quanto rende?". É: qual é a taxa, sobre o quê ela incide (saldo, excedente ou aporte) e quando ela sai?
+💡 A pergunta certa não é "quanto rende?". O que importa é o rendimento líquido, o que fica com você depois das taxas. Antes de investir: qual é a taxa, sobre o quê incide (saldo, excedente ou aporte) e quando sai?
 
-⚠️ A PEGADINHA: a taxa de carregamento
-Ela sai do aporte, então os R$ 1.000 descontados nunca rendem nada, nem no primeiro ano nem nos seguintes. Antes de contratar uma previdência, confira no regulamento se o plano cobra carregamento e de quanto.
+⚠️ A PEGADINHA: o carregamento sai do aporte, então esses R$ 1.000 nunca rendem. Existe previdência com carregamento zero: confira no regulamento.
 
 📌 RESUMINDO
-1️⃣ Taxa de custódia: sobre o saldo no Tesouro Direto.
-2️⃣ Taxa de performance: sobre o excedente do fundo acima da meta.
-3️⃣ Taxa de carregamento: sobre o aporte na previdência; existe plano com taxa zero.
+1️⃣ Custódia: sobre o saldo no Tesouro Direto.
+2️⃣ Performance: sobre o excedente do fundo.
+3️⃣ Carregamento: sobre o aporte na previdência.
 
 💬 Comenta aqui: qual dessas você já pagou sem saber? 1, 2 ou 3?
 
-Salva esse post pra conferir as 3 perguntas antes de investir em Tesouro, fundo ou previdência 📎
+Salva pra conferir as 3 perguntas antes de investir 📎
 
 #EducaçãoFinanceira #Investimentos #TesouroDireto #PrevidênciaPrivada #DicasFinanceiras
