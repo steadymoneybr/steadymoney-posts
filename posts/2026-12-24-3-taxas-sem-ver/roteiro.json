@@ -32,7 +32,7 @@
   },
   "cenas": [
     {
-      "fala": "O Steady investiu *cinquenta mil* em três lugares. Um deles levou *mil reais* no primeiro dia.",
+      "fala": "O Steady investiu *cinquenta mil* em cada um de três lugares. Um deles levou *mil reais* no primeiro dia.",
       "visual": [
         {
           "tipo": "faixa",
@@ -276,7 +276,7 @@
       ]
     },
     {
-      "fala": "Ela é descontada quando ele vende, no vencimento ou quando o título paga juros. E no *Tesouro Selic*, outro tipo de título, só sobre o que passar de dez mil.",
+      "fala": "Ela é descontada quando ele vende, no vencimento ou quando o título paga juros. Só que no *Tesouro Selic*, outro tipo de título, ela só vale sobre o que passar de dez mil.",
       "visual": [
         {
           "tipo": "topo",
@@ -381,14 +381,14 @@
               "valor": "16%",
               "nota": "no ano",
               "cor": "navy",
-              "em": 15
+              "em": 33
             },
             {
               "rotulo": "CDI (META)",
               "valor": "13,65%",
               "nota": "no ano",
               "cor": "verde",
-              "em": 7
+              "em": 21
             }
           ],
           "largura": 900
@@ -457,7 +457,7 @@
       ]
     },
     {
-      "fala": "O gestor fica com *vinte por cento* do excedente. Em cinquenta mil, *duzentos e trinta e cinco reais*, descontados da *cota*, que é o seu pedaço do fundo.",
+      "fala": "Só que esse prêmio sai do dinheiro dele: o gestor fica com *vinte por cento* do excedente. Em cinquenta mil, *duzentos e trinta e cinco reais*, descontados da *cota*, o seu pedaço do fundo.",
       "visual": [
         {
           "tipo": "topo",

@@ -152,14 +152,15 @@ class Cards(El):
         s.meio = e.get('meio')
         s.cy = e.get('y', 600)
         s.dur = POP + 0.12 * (n - 1)
+        s.atr = [0.12 * i for i in range(n)]  # atraso de cada cartão (o 'em' de cada item ajusta)
 
     def sprite(s, p):
         tot = s.n * s.cw + (s.n - 1) * s.gap; x0 = (W - tot) / 2
         im = Image.new('RGBA', (W, 520), (0, 0, 0, 0))
         for i, c in enumerate(s.cards):
-            q = ease((p * s.dur - 0.12 * i) / POP) if s.dur else 1
+            q = ease((p * s.dur - s.atr[i]) / POP) if s.dur else 1
             if q <= 0: continue
-            k = 0.6 + 0.4 * back((p * s.dur - 0.12 * i) / POP)
+            k = 0.6 + 0.4 * back((p * s.dur - s.atr[i]) / POP)
             cc = c.resize((max(1, int(c.width * k)), max(1, int(c.height * k))), Image.BICUBIC) if k != 1 else c
             cx = x0 + i * (s.cw + s.gap) + s.cw / 2
             im.alpha_composite(cc, (int(cx - cc.width / 2), int(260 - cc.height / 2)))
@@ -921,7 +922,7 @@ def montar(cenas):
             o.t0 = 0 if not o.novo else tsi(em)
             if e['tipo'] == 'lista':
                 o.t_itens = [k['ts'][min(it.get('em', 0), len(k['ts']) - 1)] if o.novo else -9 for it in e['itens']]
-            if e['tipo'] == 'barras' and o.novo and any('em' in it for it in e['itens']):
+            if e['tipo'] in ('barras', 'cards') and o.novo and any('em' in it for it in e['itens']):
                 o.atr = [max(0.0, k['ts'][min(it['em'], len(k['ts']) - 1)] - o.t0) if 'em' in it else 0.1 * n
                          for n, it in enumerate(e['itens'])]
                 o.dur = max(o.dur, max(o.atr) + 0.8)
