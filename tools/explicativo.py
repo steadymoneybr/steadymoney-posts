@@ -716,9 +716,9 @@ class Titulo(El):
 class Contador(El):
     """Contador que sobe (como "COCÔ ×348" ou o saldo "R$ 40.263 → R$ 48.000"): de, ate, prefixo, sufixo, rotulo,
     x, y, tamanho, cor (navy), caixa (true = dentro de pílula verde, como o saldo de app)."""
-    def __init__(s, e): super().__init__(e); s.dur = e.get('duracao', 1.4)
+    def __init__(s, e): super().__init__(e); s.cd = s.dur = e.get('duracao', 1.4); s.atr = 0.0  # conta_em: palavra em que começa a contar
     def sprite(s, p):
-        e = s.e; v = e.get('de', 0) + (e['ate'] - e.get('de', 0)) * ease(p)
+        e = s.e; v = e.get('de', 0) + (e['ate'] - e.get('de', 0)) * ease(max(0.0, min(1.0, (p * s.dur - s.atr) / s.cd)))
         t = f"{e.get('prefixo', '')}{brl(v, e.get('casas', 0))}{e.get('sufixo', '')}"
         tf = f"{e.get('prefixo', '')}{brl(e['ate'], e.get('casas', 0))}{e.get('sufixo', '')}"
         f = A(e.get('tamanho', 110)); w = int(tw(tf, f) + 90); h = int(f.size * 1.5) + (60 if e.get('rotulo') else 0)
@@ -872,6 +872,8 @@ def key(e): return json.dumps({k: v for k, v in e.items() if k != 'em'}, sort_ke
 def preparar(rot, pasta):
     """Narração (com tempos por palavra) e duração de cada cena."""
     voz = narracao.ativa(); cenas = []
+    if rot.get('velocidade_fala'):  # ElevenLabs aceita 0,7–1,2; menor = fala mais calma (Vini, 30/12/2026: vídeo corrido)
+        narracao.SETTINGS['speed'] = float(rot['velocidade_fala'])
     for i, c in enumerate(rot['cenas']):
         ws = palavras(c['fala']); mp3, al = None, None
         if voz:
@@ -918,6 +920,8 @@ def montar(cenas):
             if isinstance(o, Topo) and o.antigo is None: o.novos_de = 0; o.t_novo = tsi(em)
             if isinstance(o, Topo) and e.get('em_itens'): o.t_itens = [tsi(n) for n in e['em_itens']]
             if isinstance(o, Calculadora) and 'resultado_em' in e: o.t_res_abs = tsi(e['resultado_em'])
+            if isinstance(o, Contador) and 'conta_em' in e and kk not in ant:
+                o.atr = max(0.0, tsi(e['conta_em']) - tsi(em)); o.dur = o.atr + o.cd
             if isinstance(o, Botao) and 'trava_em' in e: o.t_trava_abs = tsi(e['trava_em'])
             o.t0 = 0 if not o.novo else tsi(em)
             if e['tipo'] == 'lista':
