@@ -1,0 +1,120 @@
+{
+ "formato": "curiosidade",
+ "pilar": "QUEM É MAIOR?",
+ "tag": "Duelo de goleiros",
+ "vtag": "Quem é maior?",
+ "vfoot": "Quem é maior?",
+ "kicker": "Quem é maior?",
+ "hook": "Ceni<br>ou<br>Marcos?",
+ "hook_size": 200,
+ "lead": "Dois goleiros campeões do mundo em 2002, lado a lado em quatro números. Quem decide é você.",
+ "date": "30.12.2026",
+ "source": "Lance / Placar / palmeiras.com.br / Wikipedia / RSSSF",
+ "slides": [
+  {
+   "tag": "1 de 4 · Clube",
+   "duelo": {
+    "a": "1.237",
+    "b": "532",
+    "na": "Ceni",
+    "nb": "Marcos",
+    "sa": "São Paulo",
+    "sb": "Palmeiras"
+   },
+   "duelo_size": 230,
+   "title": "Jogos pelo clube do coração",
+   "text": "Ceni tem o recorde de jogos por um só clube. Marcos ficou de 1992 a 2011 no Palmeiras."
+  },
+  {
+   "tag": "2 de 4 · Copa do Mundo",
+   "duelo": {
+    "a": "1",
+    "b": "7",
+    "na": "Ceni",
+    "nb": "Marcos",
+    "sa": "em 2006",
+    "sb": "em 2002"
+   },
+   "title": "Jogos em Copa do Mundo",
+   "text": "Os dois foram campeões em 2002. Marcos foi titular nos 7 jogos. Ceni era reserva e só entrou em 2006, nos 10 minutos finais contra o Japão."
+  },
+  {
+   "tag": "3 de 4 · Mundial de clubes",
+   "duelo": {
+    "a": "1",
+    "b": "0",
+    "na": "Ceni",
+    "nb": "Marcos",
+    "sa": "2005",
+    "sb": "1999"
+   },
+   "title": "Mundiais conquistados como titular",
+   "text": "Ceni foi o melhor jogador do Mundial de 2005, 1 a 0 no Liverpool (em 1993 era reserva). Marcos perdeu a final de 1999 para o Manchester United, 1 a 0 em Tóquio."
+  },
+  {
+   "tag": "4 de 4 · Libertadores",
+   "duelo": {
+    "a": "1",
+    "b": "1",
+    "na": "Ceni",
+    "nb": "Marcos",
+    "sa": "2005",
+    "sb": "1999"
+   },
+   "title": "Libertadores conquistadas como titular",
+   "text": "Aqui dá empate: Ceni levantou a de 2005 pelo São Paulo e Marcos, a de 1999 pelo Palmeiras."
+  }
+ ],
+ "cta": "Ceni ou Marcos?",
+ "beats": [
+  {
+   "big": "CENI OU<br>MARCOS?",
+   "small": "Quem é maior? Você decide.",
+   "dur": 2.0,
+   "size": 190
+  },
+  {
+   "label": "Jogos pelo clube",
+   "duelo": {
+    "a": "1.237",
+    "b": "532",
+    "na": "Ceni",
+    "nb": "Marcos"
+   },
+   "size": 230,
+   "small": "São Paulo x Palmeiras",
+   "dur": 2.0
+  },
+  {
+   "label": "Jogos em Copa",
+   "duelo": {
+    "a": "1",
+    "b": "7",
+    "na": "Ceni",
+    "nb": "Marcos"
+   },
+   "size": 300,
+   "small": "os dois campeões em 2002",
+   "dur": 1.9
+  },
+  {
+   "label": "Mundial de clubes",
+   "duelo": {
+    "a": "1",
+    "b": "0",
+    "na": "Ceni",
+    "nb": "Marcos"
+   },
+   "size": 300,
+   "small": "títulos ganhos como titular",
+   "dur": 1.9
+  },
+  {
+   "big": "QUEM?",
+   "small": "Ceni ou Marcos? Comenta um só",
+   "dur": 2.0,
+   "size": 300
+  }
+ ],
+ "theme": "escuro"
+}
