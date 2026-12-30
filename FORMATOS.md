@@ -10,7 +10,7 @@
 
 | Formato | Onde | Duração | Quando usar | Estrutura |
 |---|---|---|---|---|
-| **episodio** — episódio com história | Reel + TikTok | 50–75 s (até ~100 s se a explicação pedir) | Golpe, promessa sedutora, decisão com armadilha, taxa/imposto escondido, caso real. É o formato que mais tende a viralizar e ser compartilhado. | `EPISODIO.md` (personagem, voz da tentação, uma pegadinha, conta visual, regra, pergunta de experiência) |
+| **episodio** — episódio com história | Reel + TikTok | 50–75 s (nunca mais que isso) | Golpe, promessa sedutora, decisão com armadilha, taxa/imposto escondido, caso real. É o formato que mais tende a viralizar e ser compartilhado. | `EPISODIO.md` (personagem, voz da tentação, uma pegadinha, conta visual, regra, pergunta de experiência) |
 | **explicativo** — conta direta | Reel + TikTok | 40–60 s | Confronto A x B com dois números ("15% ou 7,7%?", "CDB ou LCI depois do IR?"), ponto de empate, "vale a pena?". Mais rápido e técnico. | `EXPLICATIVO.md` (gancho com dois números → virada → explicação → conta em reais → regra/empate → pegadinha → pergunta) |
 | **lista** — lista rápida numerada | Reel + TikTok | 30–50 s | "3 ciladas da caixinha", "4 sinais de golpe no Pix", "3 taxas que você paga sem ver". Número fechado no gancho (formato forte de descoberta em dez/2026, MUSE.md). | Seção 2 abaixo |
 | **carrossel** — 6 slides | Instagram (o vídeo do dia vai só pro TikTok) | — | Conteúdo pra salvar e consultar: checklist, tabela, comparação com vários números, passo a passo de conferência. | CLAUDE.md (capa + 5 slides) com a capa sendo o gancho com número e o slide 6 a regra salvável |
