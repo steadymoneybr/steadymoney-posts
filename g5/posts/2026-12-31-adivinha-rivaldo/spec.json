@@ -1,0 +1,73 @@
+{
+ "formato": "curiosidade",
+ "pilar": "ADIVINHA QUEM É",
+ "tag": "Adivinha quem é",
+ "vtag": "Adivinha quem é",
+ "vfoot": "Adivinha quem é",
+ "kicker": "Adivinha quem é",
+ "hook": "Perdeu os dentes<br>de fome.",
+ "hook_size": 170,
+ "lead": "Infância pobre em Pernambuco, carreira de melhor do mundo. Três pistas, resposta no último slide.",
+ "date": "31.12.2026",
+ "source": "FC Barcelona / CBF / Goal / El Gráfico / Wikipedia",
+ "slides": [
+  {
+   "tag": "1 de 4 · Pista 1",
+   "big": "3",
+   "title": "gols no último jogo do Espanhol",
+   "text": "Em 2001, fez os 3 do 3 a 2 no Valencia, o último de bicicleta no fim, e pôs o Barcelona na Champions."
+  },
+  {
+   "tag": "2 de 4 · Pista 2",
+   "big": "1999",
+   "title": "melhor do mundo",
+   "text": "No mesmo ano, ganhou a Bola de Ouro e o prêmio de melhor do mundo da FIFA."
+  },
+  {
+   "tag": "3 de 4 · Pista 3",
+   "big": "5",
+   "title": "gols na Copa de 2002",
+   "text": "Camisa 10 do penta, jogou os 7 jogos e fez o gol de empate na virada sobre a Inglaterra."
+  },
+  {
+   "tag": "4 de 4 · Resposta",
+   "big": "<span style='font-size:190px'>Rivaldo</span>",
+   "title": "o craque de Pernambuco",
+   "text": "A fome da infância levou vários dentes. Anos depois, era o melhor do mundo e o camisa 10 do penta."
+  }
+ ],
+ "cta": "Acertou antes da última pista?",
+ "beats": [
+  {
+   "big": "PERDEU OS<br>DENTES DE FOME",
+   "small": "Infância pobre em Pernambuco",
+   "dur": 1.9,
+   "size": 140
+  },
+  {
+   "big": "BICICLETA NO<br>ÚLTIMO JOGO",
+   "small": "3 gols e o Barça na Champions",
+   "dur": 1.9,
+   "size": 150
+  },
+  {
+   "big": "MELHOR DO<br>MUNDO EM 1999",
+   "small": "Bola de Ouro e prêmio da FIFA",
+   "dur": 1.9,
+   "size": 150
+  },
+  {
+   "big": "CAMISA 10<br>DO PENTA",
+   "small": "5 gols na Copa de 2002. Já sabe?",
+   "dur": 1.9,
+   "size": 180
+  },
+  {
+   "big": "RIVALDO!",
+   "small": "Acertou antes da última pista?",
+   "dur": 1.9,
+   "size": 200
+  }
+ ],
+ "theme": "claro"
+}
