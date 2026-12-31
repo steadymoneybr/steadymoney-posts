@@ -1,0 +1,582 @@
+{
+  "titulo": "R$ 1.000 por mês. Precisa de quanto?",
+  "category": "conceito",
+  "tag": "Educação Financeira",
+  "legenda": {
+    "estilo": "karaoke",
+    "palavras": 3
+  },
+  "velocidade_fala": 0.9,
+  "ficha": {
+    "formato": "episodio",
+    "linha": "L1",
+    "decisao": "O Steady quer receber R$ 1.000 por mês de rendimento, sem mexer no que guardou, e faz a conta de quanto precisa investir",
+    "pegadinha": "Ele faz a conta com o rendimento bruto e esquece o imposto de renda: com R$ 93 mil, caem no máximo R$ 850 por mês, não R$ 1.000",
+    "valor_exemplo": "Hipotético: investimento de renda fixa a 100% do CDI; CDI de 13,65% ao ano (29/12/2026) = 1,07% ao mês. Bruto: 1.000 ÷ 1,07% ≈ R$ 93,3 mil. Com IR de 15% (a menor alíquota da tabela regressiva, para mais de 720 dias): 1,07% x 0,85 = 0,91% ao mês líquido → 1.000 ÷ 0,91% ≈ R$ 109,7 mil (cerca de R$ 110 mil). Com R$ 93,3 mil, o líquido é ≈ R$ 850",
+    "quem_perde": "O Steady: esperava R$ 1.000 e recebe no máximo R$ 850 por mês; faltavam mais de R$ 16 mil investidos (R$ 110 mil é o piso, com IR de 15%; com 22,5% seriam cerca de R$ 120 mil)",
+    "conta_visual": "Cards CDI 13,65% ao ano → 1,07% ao mês; calculadora 1.000 ÷ 1,07% = R$ 93 mil; contador do mês 1.000 → 850 com dinheiro saindo e selo do imposto; calculadora 1.000 ÷ 0,91% = R$ 110 mil; barras R$ 93 mil (sem imposto) x R$ 110 mil (depois do imposto)",
+    "regra": "Para saber quanto precisa, divida o que quer por mês pelo rendimento líquido (o que sobra depois do imposto).",
+    "frase_compartilhavel": "Conta de renda se faz depois do imposto.",
+    "pergunta_final": "Você já fez essa conta esquecendo o imposto? Comenta sim ou não",
+    "fontes": [
+      "https://brapi.dev/mercado/indicadores/cdi (CDI 13,65% a.a. em 29/12/2026; consultado em 31/12/2026)",
+      "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/ (Selic 13,75%, Copom 09/12/2026, última reunião de 2026; consultado em 31/12/2026)",
+      "https://blocktrends.com.br/cdb-100-cdi-bate-lci-ir-2027-renda-fixa-selic/ (CDB segue a tabela regressiva: 22,5% até 180 dias, 15% acima de 720 dias; a Lei 15.588/2026 só criou IR para LCI/LCA/CRI/CRA/LIG; consultado em 31/12/2026)",
+      "https://borainvestir.b3.com.br/glossario/tabela-regressiva-do-imposto-de-renda/ (tabela regressiva do IR na renda fixa; consultado em 31/12/2026)"
+    ],
+    "historia": "Steady quer R$ 1.000 por mês sem mexer no que guardou; acha a taxa de hoje (CDI), divide e chega a R$ 93 mil; no mês caem no máximo R$ 850 porque o imposto de renda sai do rendimento (no mínimo 15%); refaz a conta com o rendimento líquido e chega a cerca de R$ 110 mil; aprende a dividir pelo rendimento depois do imposto",
+    "gancho_molde": "meta em reais",
+    "gancho_alternativas": [
+      "Esperava R$ 1.000 por mês. Caiu R$ 850. (contraste)",
+      "Fez a conta da sua renda sem o imposto? Olha isso. (erro de quem investe)"
+    ]
+  },
+  "cenas": [
+    {
+      "fala": "*Mil reais por mês*, sem mexer no que você guardou. Precisa de quanto?",
+      "pausa": 0.1,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "R$ 1.000 por mês. Precisa de quanto?"
+        },
+        {
+          "tipo": "cards",
+          "id": "gancho",
+          "y": 620,
+          "meio": "?",
+          "itens": [
+            {
+              "rotulo": "QUER POR MÊS",
+              "valor": "R$ 1.000",
+              "cor": "gold"
+            },
+            {
+              "rotulo": "PRECISA TER",
+              "valor": "R$ ???",
+              "cor": "navy"
+            }
+          ]
+        },
+        {
+          "tipo": "steady",
+          "pose": "P03",
+          "x": 540,
+          "base": 1190,
+          "altura": 340
+        }
+      ]
+    },
+    {
+      "fala": "O Steady fez essa conta e *errou*. Já já eu te mostro onde.",
+      "pausa": 0.1,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "R$ 1.000 por mês. Precisa de quanto?"
+        },
+        {
+          "tipo": "cards",
+          "id": "gancho",
+          "y": 620,
+          "meio": "?",
+          "itens": [
+            {
+              "rotulo": "QUER POR MÊS",
+              "valor": "R$ 1.000",
+              "cor": "gold"
+            },
+            {
+              "rotulo": "PRECISA TER",
+              "valor": "R$ ???",
+              "cor": "navy"
+            }
+          ]
+        },
+        {
+          "tipo": "selo",
+          "texto": "Ele errou",
+          "cor": "vermelho",
+          "x": 760,
+          "y": 960,
+          "em": 5,
+          "impacto": true
+        },
+        {
+          "tipo": "steady",
+          "pose": "P04",
+          "x": 300,
+          "base": 1190,
+          "altura": 320
+        }
+      ]
+    },
+    {
+      "fala": "O plano: um investimento que rende *cem por cento do CDI*, a taxa-base da renda fixa.",
+      "pausa": 0.1,
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "O plano do Steady"
+        },
+        {
+          "tipo": "texto",
+          "texto": "100% do CDI",
+          "tamanho": 120,
+          "cor": "gold",
+          "y": 560,
+          "em": 6
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "CDI: a taxa-base da renda fixa",
+          "x": 540,
+          "y": 760,
+          "cor": "gold",
+          "alvo": [
+            540,
+            640
+          ],
+          "em": 11
+        },
+        {
+          "tipo": "steady",
+          "pose": "P12",
+          "x": 540,
+          "base": 1190,
+          "altura": 320
+        }
+      ]
+    },
+    {
+      "fala": "Hoje, isso dá *um vírgula zero sete por cento* ao mês. Parece fácil: é só dividir.",
+      "pausa": 0.1,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Quanto rende hoje"
+        },
+        {
+          "tipo": "cards",
+          "id": "taxa",
+          "y": 620,
+          "meio": "=",
+          "itens": [
+            {
+              "rotulo": "CDI HOJE",
+              "valor": "13,65%",
+              "nota": "ao ano",
+              "cor": "navy"
+            },
+            {
+              "rotulo": "POR MÊS",
+              "valor": "≈ 1,07%",
+              "nota": "ao mês",
+              "cor": "gold",
+              "em": 3
+            }
+          ]
+        },
+        {
+          "tipo": "steady",
+          "pose": "P28",
+          "x": 540,
+          "base": 1190,
+          "altura": 300
+        }
+      ]
+    },
+    {
+      "fala": "Mil dividido por um vírgula zero sete por cento: *noventa e três mil*.",
+      "pausa": 0.5,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "A conta do Steady"
+        },
+        {
+          "tipo": "calculadora",
+          "conta": "1.000 ÷ 1,07%",
+          "resultado": "R$ 93 mil",
+          "resultado_em": 9,
+          "x": 540,
+          "y": 640,
+          "altura": 520
+        },
+        {
+          "tipo": "texto",
+          "texto": "Exemplo hipotético",
+          "tamanho": 44,
+          "cor": "navy",
+          "y": 980
+        },
+        {
+          "tipo": "steady",
+          "pose": "P07",
+          "x": 900,
+          "base": 1190,
+          "altura": 250,
+          "em": 9,
+          "anim": "pula"
+        }
+      ]
+    },
+    {
+      "fala": "Ele investe tudo e espera o rendimento do mês.",
+      "pausa": 0.3,
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "O rendimento do mês"
+        },
+        {
+          "tipo": "contador",
+          "id": "mes",
+          "de": 0,
+          "ate": 1000,
+          "prefixo": "R$ ",
+          "rotulo": "esperado por mês",
+          "x": 540,
+          "y": 620,
+          "tamanho": 130,
+          "conta_em": 1
+        },
+        {
+          "tipo": "personagem",
+          "quem": "steady",
+          "pose": "O20",
+          "x": 860,
+          "base": 1000,
+          "altura": 220,
+          "em": 3
+        },
+        {
+          "tipo": "steady",
+          "pose": "P34",
+          "x": 300,
+          "base": 1190,
+          "altura": 320
+        }
+      ]
+    },
+    {
+      "fala": "Só que caem, no máximo, *oitocentos e cinquenta*. O *imposto de renda* levou o resto.",
+      "pausa": 0.3,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "O rendimento do mês",
+          "cor": "vermelho"
+        },
+        {
+          "tipo": "contador",
+          "id": "mes2",
+          "de": 1000,
+          "ate": 850,
+          "prefixo": "R$ ",
+          "rotulo": "cai na conta",
+          "x": 540,
+          "y": 620,
+          "tamanho": 130,
+          "conta_em": 5
+        },
+        {
+          "tipo": "dinheiro",
+          "de": [
+            700,
+            640
+          ],
+          "para": [
+            980,
+            1100
+          ],
+          "img": "O03",
+          "some": true,
+          "em": 5
+        },
+        {
+          "tipo": "selo",
+          "texto": "PEGADINHA",
+          "cor": "vermelho",
+          "x": 540,
+          "y": 880,
+          "em": 9,
+          "impacto": true
+        },
+        {
+          "tipo": "steady",
+          "pose": "P36",
+          "x": 240,
+          "base": 1190,
+          "altura": 300,
+          "anim": "treme"
+        }
+      ]
+    },
+    {
+      "fala": "Num investimento com imposto de renda, como esse, ele sai do *rendimento*, quando você tira o dinheiro.",
+      "pausa": 0.1,
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "De onde sai o imposto"
+        },
+        {
+          "tipo": "cards",
+          "id": "ir",
+          "y": 620,
+          "meio": "→",
+          "itens": [
+            {
+              "rotulo": "RENDIMENTO",
+              "valor": "R$ 1.000",
+              "cor": "navy"
+            },
+            {
+              "rotulo": "IMPOSTO",
+              "valor": "−R$ 150",
+              "nota": "15%",
+              "cor": "vermelho",
+              "cor_valor": "vermelho",
+              "em": 3
+            }
+          ]
+        },
+        {
+          "tipo": "steady",
+          "pose": "P24",
+          "x": 540,
+          "base": 1190,
+          "altura": 320
+        }
+      ]
+    },
+    {
+      "fala": "Mas olha o detalhe: *no mínimo quinze por cento*, mesmo deixando mais de dois anos.",
+      "pausa": 0.1,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "De onde sai o imposto"
+        },
+        {
+          "tipo": "lista",
+          "y": 460,
+          "itens": [
+            {
+              "texto": "Até 6 meses: 22,5%",
+              "cor": "vermelho",
+              "em": 4
+            },
+            {
+              "texto": "Mais de 2 anos: 15%",
+              "cor": "verde",
+              "em": 11
+            }
+          ]
+        },
+        {
+          "tipo": "selo",
+          "texto": "No mínimo 15%",
+          "cor": "vermelho",
+          "x": 540,
+          "y": 900,
+          "em": 6
+        },
+        {
+          "tipo": "steady",
+          "pose": "P12",
+          "x": 900,
+          "base": 1190,
+          "altura": 240
+        }
+      ]
+    },
+    {
+      "fala": "A conta certa usa o rendimento *líquido*, depois do imposto. Por mês: *zero vírgula nove um por cento*.",
+      "pausa": 0.5,
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "A conta certa",
+          "cor": "gold"
+        },
+        {
+          "tipo": "calculadora",
+          "conta": "1.000 ÷ 0,91%",
+          "resultado": "R$ 110 mil",
+          "resultado_em": 17,
+          "x": 540,
+          "y": 640,
+          "altura": 520
+        },
+        {
+          "tipo": "texto",
+          "texto": "Tirando 15% de IR: 1,07% → 0,91%",
+          "tamanho": 42,
+          "cor": "navy",
+          "y": 960,
+          "em": 7
+        },
+        {
+          "tipo": "steady",
+          "pose": "P28",
+          "x": 150,
+          "base": 1190,
+          "altura": 200
+        }
+      ]
+    },
+    {
+      "fala": "Dá pelo menos *cento e dez mil*. Faltavam mais de *dezesseis mil reais*.",
+      "pausa": 0.3,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "A conta certa",
+          "cor": "gold"
+        },
+        {
+          "tipo": "barras",
+          "y": 1120,
+          "max": 120000,
+          "coroa": [
+            1
+          ],
+          "itens": [
+            {
+              "rotulo": "Sem imposto",
+              "valor": 93285,
+              "texto": "R$ 93 mil",
+              "cor": "vermelho"
+            },
+            {
+              "rotulo": "Depois do imposto",
+              "valor": 109747,
+              "texto": "R$ 110 mil",
+              "cor": "verde"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fala": "Conta de renda se faz *depois do imposto*: divide o que quer pelo rendimento líquido.",
+      "pausa": 0.1,
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Conta de renda: depois do imposto",
+          "cor": "gold"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Quanto quero por mês\n÷\nrendimento líquido",
+          "tamanho": 78,
+          "cor": "navy",
+          "y": 600
+        },
+        {
+          "tipo": "destaque",
+          "x": 540,
+          "y": 690,
+          "largura": 760,
+          "altura": 120,
+          "cor": "gold",
+          "em": 13
+        },
+        {
+          "tipo": "steady",
+          "pose": "P09",
+          "x": 540,
+          "base": 1190,
+          "altura": 300,
+          "em": 1
+        }
+      ]
+    },
+    {
+      "fala": "Então, mil reais por mês? Com o CDI de hoje, pelo menos: *cento e dez mil*.",
+      "pausa": 0.1,
+      "corte": "zoom",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "R$ 1.000 por mês. Precisa de quanto?"
+        },
+        {
+          "tipo": "cards",
+          "id": "gancho2",
+          "y": 620,
+          "meio": "=",
+          "itens": [
+            {
+              "rotulo": "QUER POR MÊS",
+              "valor": "R$ 1.000",
+              "cor": "gold"
+            },
+            {
+              "rotulo": "PRECISA TER",
+              "valor": "R$ 110 mil",
+              "nota": "com IR de 15%",
+              "cor": "verde",
+              "em": 10
+            }
+          ]
+        },
+        {
+          "tipo": "steady",
+          "pose": "P10",
+          "x": 540,
+          "base": 1190,
+          "altura": 320
+        }
+      ]
+    },
+    {
+      "fala": "Você já fez essa conta esquecendo o imposto? Comenta *sim* ou *não*.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "R$ 1.000 por mês. Precisa de quanto?"
+        },
+        {
+          "tipo": "selo",
+          "texto": "Sim ou não?",
+          "cor": "vermelho",
+          "x": 540,
+          "y": 640,
+          "impacto": true,
+          "em": 6
+        },
+        {
+          "tipo": "steady",
+          "pose": "P04",
+          "x": 540,
+          "base": 1190,
+          "altura": 320
+        }
+      ]
+    },
+    {
+      "fala": "Segue a Steady Money.",
+      "visual": [
+        {
+          "tipo": "marca",
+          "y": 560
+        },
+        {
+          "tipo": "steady",
+          "pose": "P30",
+          "altura": 330,
+          "base": 1180
+        }
+      ]
+    }
+  ]
+}

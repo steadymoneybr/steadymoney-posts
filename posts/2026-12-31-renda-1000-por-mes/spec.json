@@ -1,0 +1,104 @@
+{
+  "ficha": {
+    "formato": "Reel (Instagram) + episodio (TikTok); slides só de referência, não publicados",
+    "linha": "L1",
+    "decisao": "O Steady quer receber R$ 1.000 por mês de rendimento, sem mexer no que guardou, e faz a conta de quanto precisa investir",
+    "pegadinha": "Ele faz a conta com o rendimento bruto e esquece o imposto de renda: com R$ 93 mil, caem no máximo R$ 850 por mês, não R$ 1.000",
+    "valor_exemplo": "Hipotético: investimento de renda fixa a 100% do CDI; CDI de 13,65% ao ano (29/12/2026) = 1,07% ao mês. Bruto: 1.000 ÷ 1,07% ≈ R$ 93,3 mil. Com IR de 15% (a menor alíquota da tabela regressiva, para mais de 720 dias): 1,07% x 0,85 = 0,91% ao mês líquido → 1.000 ÷ 0,91% ≈ R$ 109,7 mil (cerca de R$ 110 mil). Com R$ 93,3 mil, o líquido é ≈ R$ 850",
+    "quem_perde": "O Steady: esperava R$ 1.000 e recebe no máximo R$ 850 por mês; faltavam mais de R$ 16 mil investidos (R$ 110 mil é o piso, com IR de 15%; com 22,5% seriam cerca de R$ 120 mil)",
+    "conta_visual": "Cards CDI 13,65% ao ano → 1,07% ao mês; calculadora 1.000 ÷ 1,07% = R$ 93 mil; contador do mês 1.000 → 850 com dinheiro saindo e selo do imposto; calculadora 1.000 ÷ 0,91% = R$ 110 mil; barras R$ 93 mil (sem imposto) x R$ 110 mil (depois do imposto)",
+    "regra": "Para saber quanto precisa, divida o que quer por mês pelo rendimento líquido (o que sobra depois do imposto).",
+    "frase_compartilhavel": "Conta de renda se faz depois do imposto.",
+    "pergunta_final": "Você já fez essa conta esquecendo o imposto? Comenta sim ou não",
+    "fontes": [
+      "https://brapi.dev/mercado/indicadores/cdi (CDI 13,65% a.a. em 29/12/2026; consultado em 31/12/2026)",
+      "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/ (Selic 13,75%, Copom 09/12/2026, última reunião de 2026; consultado em 31/12/2026)",
+      "https://blocktrends.com.br/cdb-100-cdi-bate-lci-ir-2027-renda-fixa-selic/ (CDB segue a tabela regressiva: 22,5% até 180 dias, 15% acima de 720 dias; a Lei 15.588/2026 só criou IR para LCI/LCA/CRI/CRA/LIG; consultado em 31/12/2026)",
+      "https://borainvestir.b3.com.br/glossario/tabela-regressiva-do-imposto-de-renda/ (tabela regressiva do IR na renda fixa; consultado em 31/12/2026)"
+    ],
+    "historia": "Steady quer R$ 1.000 por mês sem mexer no que guardou; acha a taxa de hoje (CDI), divide e chega a R$ 93 mil; no mês caem no máximo R$ 850 porque o imposto de renda sai do rendimento (no mínimo 15%); refaz a conta com o rendimento líquido e chega a cerca de R$ 110 mil; aprende a dividir pelo rendimento depois do imposto",
+    "gancho_molde": "meta em reais",
+    "gancho_alternativas": [
+      "Esperava R$ 1.000 por mês. Caiu R$ 850. (contraste)",
+      "Fez a conta da sua renda sem o imposto? Olha isso. (erro de quem investe)"
+    ]
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Educação Financeira",
+      "title": "R$ 1.000 por mês.<br>Precisa de quanto?",
+      "sub": "A conta que quase todo mundo faz<br>esquece o imposto.",
+      "category": "conceito"
+    },
+    {
+      "type": "inner",
+      "tag": "1 de 5 — O plano",
+      "big": "100% do CDI",
+      "sub": "O plano do Steady",
+      "bullets": [
+        "Quer R$ 1.000 por mês de rendimento",
+        "Sem mexer no que guardou",
+        "CDI: a taxa-base da renda fixa",
+        "Hoje: 13,65% ao ano ≈ 1,07% ao mês"
+      ],
+      "quote": "Parece só dividir."
+    },
+    {
+      "type": "inner",
+      "tag": "2 de 5 — A conta dele",
+      "big": "R$ 93 mil",
+      "sub": "A conta sem imposto",
+      "bullets": [
+        "R$ 1.000 ÷ 1,07% ≈ R$ 93 mil",
+        "Ele investe e espera o 1º mês",
+        "Exemplo hipotético"
+      ],
+      "quote": "Parece fechado."
+    },
+    {
+      "type": "inner",
+      "tag": "3 de 5 — A pegadinha",
+      "big": "R$ 850",
+      "sub": "O que cai, no máximo",
+      "bullets": [
+        "No CDB, o IR sai do rendimento",
+        "Até 6 meses: 22,5%",
+        "Mais de 2 anos: 15% (o mínimo)",
+        "R$ 1.000 − 15% = R$ 850"
+      ],
+      "quote": "O imposto levou o resto."
+    },
+    {
+      "type": "inner",
+      "tag": "4 de 5 — A conta certa",
+      "big": "R$ 110 mil",
+      "sub": "No mínimo, depois do imposto",
+      "bullets": [
+        "Rendimento líquido: 0,91% ao mês",
+        "R$ 1.000 ÷ 0,91% ≈ R$ 110 mil (piso)",
+        "Faltavam mais de R$ 16 mil"
+      ],
+      "quote": "Líquido é o que sobra<br>depois do imposto."
+    },
+    {
+      "type": "inner",
+      "tag": "5 de 5 — A regra",
+      "big": "÷ líquido",
+      "sub": "Conta de renda",
+      "bullets": [
+        "Quanto quero por mês",
+        "Dividido pelo rendimento líquido",
+        "Refaça quando o CDI mudar"
+      ],
+      "cta": "💬 <b>Comenta aqui embaixo:</b><br>já fez essa conta<br>esquecendo o imposto? Sim ou não"
+    }
+  ],
+  "story": {
+    "pontos": [
+      "Conta de renda é depois do IR",
+      "Sem IR, a conta dá R$ 93 mil",
+      "Com IR, pelo menos R$ 110 mil"
+    ]
+  }
+}

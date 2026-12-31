@@ -1,0 +1,28 @@
+📊 R$ 1.000 por mês. Precisa de quanto? A conta que quase todo mundo faz dá R$ 93 mil, mas esquece o imposto. Neste vídeo, o Steady faz a conta certa. 👇
+
+🧠 A confusão comum: pegar a taxa do investimento, dividir e pronto. Só que essa taxa é bruta, e o imposto de renda sai do rendimento.
+
+🟡 A CONTA SEM IMPOSTO
+O Steady pensou num investimento com imposto de renda (como um CDB) que rende 100% do CDI (a taxa-base da renda fixa). Hoje o CDI está em 13,65% ao ano, cerca de 1,07% ao mês. R$ 1.000 ÷ 1,07% ≈ R$ 93 mil.
+
+🟢 A CONTA DEPOIS DO IMPOSTO
+Em investimentos como o CDB, o imposto de renda sai do rendimento, no resgate: 22,5% até 6 meses e 15% depois de 2 anos (a menor alíquota). Mesmo com os 15%, sobram cerca de 0,91% ao mês. R$ 1.000 ÷ 0,91% ≈ R$ 110 mil, no mínimo (com 22,5%, seriam cerca de R$ 120 mil).
+
+🧮 A CONTA (exemplo hipotético, 100% do CDI, CDI de 13,65% ao ano em 29/12/2026, IR de 15%, sem contar a inflação):
+• Sem imposto → R$ 93 mil investidos ❌ caem no máximo R$ 850 por mês
+• Depois do imposto → pelo menos R$ 110 mil ✅ caem R$ 1.000 por mês (com IR de 15%, depois de 2 anos)
+• ⚖️ Diferença: mais de R$ 16 mil
+
+💡 A pergunta certa não é "quanto rende ao ano?". É: quanto sobra por mês depois do imposto? Divida o que você quer por mês pelo rendimento líquido.
+
+⚠️ A PEGADINHA: com R$ 93 mil, o Steady esperava R$ 1.000 e recebeu no máximo R$ 850. E o CDI muda: se ele cair, a mesma renda pede mais dinheiro investido. Rendimento não é garantido.
+
+📌 RESUMINDO
+🟡 Sem imposto: R$ 93 mil (conta errada).
+🟢 Depois do imposto: pelo menos R$ 110 mil.
+
+💬 Comenta aqui: você já fez essa conta esquecendo o imposto? Sim ou não?
+
+Salva esse post pra refazer a conta da sua meta de renda com o CDI do dia 📎
+
+#EducaçãoFinanceira #RendaPassiva #RendaFixa #FinançasPessoais #DicasFinanceiras
