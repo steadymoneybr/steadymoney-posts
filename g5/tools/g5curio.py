@@ -2,8 +2,8 @@
 
 Gera, a partir de um spec.json com "formato": "curiosidade":
   - carrossel 1080x1350 (slide1..5 .png/.jpg): capa com o gancho + 4 slides "N de 4" (o último com o CTA);
-  - video.mp4 1080x1920 DINÂMICO (8–12 s): frases curtas em "beats" de ~1,5–2,6 s, texto gigante
-    entrando com zoom/punch, flash entre cortes, barra de progresso no topo e trilha padrão;
+  - video.mp4 1080x1920 DINÂMICO (8–15 s): frases curtas em "beats" de ~1,5–2,6 s, texto gigante
+    entrando com zoom/punch, flash entre cortes, barra de progresso no topo, trilha padrão e narração opcional;
   - story.jpg (1º quadro do vídeo, 9:16) e video-check*.jpg (um por beat, só para conferência; não subir).
 
 Uso:
@@ -24,21 +24,28 @@ Formato do spec (ver g5/exemplo-curiosidade/spec.json):
  "source": "FIFA / ge",
  "slides": [ {"tag": "1 de 4 · O feito", "big": "13", "title": "gols em 6 jogos", "text": "..."}, ... ],
  "cta": "Alguém bate esse recorde?",
- "beats": [ {"big": "13 GOLS", "small": "em uma única Copa"}, ... ],   # vídeo: 4–6 beats, o 1º é o gancho (até 7 palavras)
+ "beats": [ {"big": "13 GOLS", "small": "em uma única Copa", "fala": "Treze gols numa Copa só!"}, ... ],   # vídeo: 4–6 beats, o 1º é o gancho (até 7 palavras)
  "theme": "escuro|claro|laranja"            # opcional; sem ele segue o rodízio do g5render
 }
 Pilar QUEM É MAIOR? (14/12/2026): no slide (no lugar de "big") e no beat, use
   "duelo": {"a": "55", "b": "62", "na": "Romário", "nb": "Ronaldo", "sa": "em 70 jogos", "sb": "em 98 jogos"}
 No slide, "duelo_size" (padrão 350) diminui o duelo quando os números têm 3 dígitos (use ~270).
 No beat, "label" é a linha curta acima do duelo (ex.: "Gols pela Seleção"). "dur" força a duração do beat.
-Duração alvo do vídeo desde 14/12/2026: 8 a 12 s, 4 a 6 beats.
+Duração alvo do vídeo desde 31/12/2026: 8 a 15 s, 4 a 6 beats.
+
+Narração (Vini, 31/12/2026): cada beat pode ter "fala", o texto que a voz diz quando a tela entra (regras no G5.md).
+  Usa o tools/narracao.py (ElevenLabs, voz Lucas) com a chave em ELEVENLABS_API_KEY, NUNCA no repositório.
+  A tela dura o maior valor entre a duração normal e a da fala + 0,25 s. Sem chave, sem "fala" ou com erro no
+  ElevenLabs, o vídeo sai só com a trilha. A última linha impressa diz "NARRAÇÃO: sim" ou "NARRAÇÃO: não (motivo)".
 """
-import asyncio, json, os, shutil, subprocess, sys
+import asyncio, json, math, os, shutil, subprocess, sys
 from playwright.async_api import async_playwright
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+sys.path.append(os.path.join(HERE, '..', '..', 'tools'))
 from g5render import FONTS, THEMES, theme_vars, auto_theme, TRACK  # noqa: E402
+import narracao  # noqa: E402
 
 CSS = FONTS + """
 *{margin:0;padding:0;box-sizing:border-box}
@@ -136,6 +143,33 @@ def beat_dur(b, first):
     return round(min(max(d, 1.4), 2.6), 2)
 
 
+FPS = 30
+FOLGA_FALA = 0.25        # respiro depois de cada fala, em segundos
+MARCADOR = 'COLE_A_CHAVE_AQUI'
+
+
+def motivo_erro(e):
+    """Descreve o erro sem imprimir a mensagem original, que pode trazer a chave (ex.: cabeçalho inválido)."""
+    return f'{type(e).__name__} {getattr(e, "code", "")}'.strip()
+
+
+def gerar_falas(beats, pasta):
+    """Devolve ([mp3 ou None por beat], motivo). motivo = '' quando há narração."""
+    textos = [(b.get('fala') or '').strip() for b in beats]
+    if not any(textos):
+        return None, 'nenhum beat tem "fala"'
+    chave = os.environ.get('ELEVENLABS_API_KEY', '').strip()
+    if chave == MARCADOR:
+        return None, 'a chave do ElevenLabs ainda não foi colada'
+    os.environ['ELEVENLABS_API_KEY'] = chave
+    if not narracao.ativa():
+        return None, 'sem ELEVENLABS_API_KEY'
+    try:
+        return [narracao.tts(t, pasta) if t else None for t in textos], ''
+    except Exception as e:
+        return None, f'erro no ElevenLabs: {motivo_erro(e)}'
+
+
 # Vídeo colorido (Vini, 17/11/2026: "muito escuro"): cada beat troca de fundo, nunca o escuro.
 VPAL = {
     'laranja': dict(bg='#FF5A1F', fg='#FFFFFF', sub='#FFE9DF', mut='#FFD6C4', faint='#FFE3D6', acc='#111417', gridc='rgba(255,255,255,.08)'),
@@ -171,8 +205,15 @@ async def render(spec_path, video_only=False):
     beats = spec['beats']
     n = len(beats)
     durs = [beat_dur(b, i == 0) for i, b in enumerate(beats)]
+    fps = FPS
+    mp3s, sem_voz = gerar_falas(beats, out)
+    if mp3s:
+        try:     # arredonda para cima até o quadro, para a voz entrar junto com a tela
+            durs = [math.ceil(max(d, narracao.duracao(m) + FOLGA_FALA if m else 0) * fps - 1e-6) / fps
+                    for d, m in zip(durs, mp3s)]
+        except Exception as e:
+            mp3s, sem_voz = None, f'áudio da fala ilegível: {motivo_erro(e)}'
     total = sum(durs)
-    fps = 30
     async with async_playwright() as p:
         br = await p.chromium.launch()
         pg = await br.new_page(viewport={'width': 1080, 'height': 1350})
@@ -224,9 +265,23 @@ async def render(spec_path, video_only=False):
             '-movflags', '+faststart', '-t', f'{total:.2f}', vid]
     subprocess.run(cmd, check=True)
     shutil.rmtree(frames_dir, ignore_errors=True)
+    if mp3s:     # o vídeo só com a trilha já está pronto; a versão narrada entra no lugar dele se a mixagem der certo
+        falas = [(sum(durs[:i]), m) for i, m in enumerate(mp3s) if m]
+        tmp = os.path.join(out, '_narrado.mp4')
+        try:
+            narracao.mixar(vid, tmp, falas, round(total, 2), TRACK)
+            os.replace(tmp, vid)
+        except Exception as e:
+            sem_voz = f'erro na mixagem: {motivo_erro(e)}'
+            if os.path.exists(tmp):
+                os.remove(tmp)
     print(f'ok: {len(pages)} slides, {n} beats, vídeo {total:.1f}s -> {out}')
-    if not 8 <= total <= 12:
-        print(f'ATENÇÃO: vídeo com {total:.1f}s; o alvo é 8–12 s (ajuste o nº de beats ou o texto).')
+    if not 8 <= total <= 15:
+        print(f'ATENÇÃO: vídeo com {total:.1f}s; o alvo é 8–15 s (ajuste o nº de beats, o texto ou as falas).')
+    letras = sum(len((b.get('fala') or '').strip()) for b in beats)
+    if letras and not 150 <= letras <= 200:
+        print(f'ATENÇÃO: falas com {letras} caracteres; o alvo é 150–200 no vídeo todo.')
+    print(f'NARRAÇÃO: não ({sem_voz}); o vídeo saiu só com a trilha.' if sem_voz else 'NARRAÇÃO: sim')
 
 
 if __name__ == '__main__':

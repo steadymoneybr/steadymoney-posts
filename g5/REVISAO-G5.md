@@ -7,9 +7,20 @@ Leia `g5/G5.md` (regras) e depois abra TUDO na pasta do post: cada `slide*.png`,
 O revisor é o Marcelo. Leia a seção "Remodelagem 14/12/2026" do `g5/G5.md` e confira também:
 - **Pilar:** campo `"pilar"` no spec é um dos cinco e não repete o de nenhum dos 2 posts anteriores; o conteúdo cumpre a regra do pilar (duelo sem veredito; quiz sem entregar a resposta antes do fim nem na legenda; ranking 5 → 1; jogo grande das últimas 24 h).
 - **Público:** interessa ao torcedor brasileiro comum. Jogo europeu de meio de tabela = REPROVADO.
-- **Vídeo:** 8 a 12 s (confira com `ffprobe`), 4 a 6 beats, 1º beat com até 7 palavras no quadro 0, sem liga/rodada/data/"Você sabia"; último beat com a pergunta de uma palavra ou a resposta do quiz.
+- **Vídeo:** 8 a 15 s (confira com `ffprobe`), 4 a 6 beats, 1º beat com até 7 palavras no quadro 0, sem liga/rodada/data/"Você sabia"; último beat com a pergunta de uma palavra ou a resposta do quiz.
 - **Legenda:** gancho, no máximo 3 linhas curtas de números, pergunta que se responde com uma palavra ou um nome, chamada do grupo gratuito, 3 a 5 hashtags. Sem parágrafo longo. (Substitui "exatamente 5 hashtags" e os padrões antigos.)
 - **Rodízio análise/curiosidade, vídeo de 15–20 s e horários antigos:** não valem mais.
+
+## Narração 31/12/2026
+Leia a seção "Narração 31/12/2026" do `g5/G5.md`. O Gustavo informa a linha `NARRAÇÃO: sim` ou `NARRAÇÃO: não (motivo)` que o gerador mostrou. Confira a `"fala"` de cada beat no spec:
+- **Números:** tudo que a voz diz bate com a tela do mesmo beat, com os slides e com as fontes. Número errado = REPROVADO.
+- **Texto natural:** leia em voz alta. Soa como torcedor conversando, complementa a tela em vez de ler tudo, tem números por extenso e soma 150 a 200 caracteres.
+- **Adivinha quem é:** a resposta só aparece na fala do último beat. Entregou antes = REPROVADO.
+- **Apostas:** a Regra nº 1 vale para a fala.
+- **Áudio no vídeo:** rode `ffmpeg -hide_banner -nostats -i video.mp4 -af ebur128 -f null - 2>&1 | grep "I:" | tail -1`. Com voz, o volume fica perto de -15 LUFS; só com a trilha, perto de -22. Se o gerador disse "sim" e o volume está perto de -22, a voz não entrou: AJUSTAR.
+- **Sem narração:** se o gerador disse "não", o vídeo sai só com a trilha. Isso não reprova o post; confira as falas mesmo assim.
+- **Sem som:** o gancho escrito está no quadro 0 e o vídeo se entende no mudo.
+- **Chave:** nenhum arquivo da pasta tem chave do ElevenLabs. Se tiver = REPROVADO.
 
 ## Checklist
 1. **Apostas (reprova na hora):** qualquer palavra ou ideia de aposta/palpite listada em G5.md, previsão com cara de dica, menção a casa de aposta ou grupo de palpites, escudo/logo/foto. → REPROVADO
@@ -26,7 +37,7 @@ O revisor é o Marcelo. Leia a seção "Remodelagem 14/12/2026" do `g5/G5.md` e 
   - **Fatos:** cada fato, data e número da curiosidade confirmado em pelo menos 2 fontes (faça buscas). Se for recorde, confirme que ainda vale hoje. Erro de fato = REPROVADO.
   - **Repetição:** a curiosidade não está em `g5/curiosidades.md` como já usada.
   - **Formato:** capa com gancho + 4 slides "N de 4", CTA no último. Legenda no padrão de curiosidade do G5.md, com exatamente 5 hashtags.
-- **Vídeo (todo dia):** é o vídeo dinâmico de beats (15–20 s), com o gancho no 1º quadro, sem texto cortado nos `video-check*.jpg` e com os mesmos números do carrossel.
+- **Vídeo (todo dia):** é o vídeo dinâmico de beats (8 a 15 s), com o gancho no 1º quadro, sem texto cortado nos `video-check*.jpg` e com os mesmos números do carrossel.
 
 ## Resposta (exatamente neste formato)
 ```
