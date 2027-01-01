@@ -1,11 +1,18 @@
-# Gol no palito: o vídeo diário da G5 (Vini, 01/01/2027)
+# Gol no palito: o vídeo principal da G5 (Vini, 01/01/2027)
 
-Todo dia sai **um gol recriado com bonecos de palito e narrado**, no Reel e no TikTok. Não existe vídeo de texto de reserva. Se ficar ruim, refaz até ficar bom. **Vídeo reprovado pelo Marcelo nunca é publicado.**
+Dia sim, dia não sai **um gol recriado com bonecos de palito e narrado**, no Reel e no TikTok. Não existe vídeo de texto de reserva. Se ficar ruim, refaz até ficar bom. **Vídeo reprovado pelo Marcelo nunca é publicado.**
 Este arquivo prevalece sobre o `G5.md` e o `REVISAO-G5.md` no que for diferente (pilares, duração, "beats", voz do Google, teste de ganchos). A Regra nº 1 (nada de apostas) vale igual.
+
+## Calendário: dia sim, dia não (Vini, 01/01/2027)
+Gol sai em dias alternados, contando de 02/01/2027: 02, 04, 06, 08, 10/01... A conta atravessa a virada do mês. Para saber se uma data é dia de gol:
+`python3 -c "from datetime import date as d; print('GOL' if (d.fromisoformat('AAAA-MM-DD')-d(2027,1,2)).days%2==0 else 'INTERVALO')"`
+- **Dia de intervalo:** não sai gol nem vídeo de texto no lugar. Fica vazio até o Vini aprovar o conteúdo desses dias.
+- Na noite antes de um dia de intervalo, a tarefa repõe o estoque (1 gol por noite, até ter 3).
+- Já agendados: Pet (02/01), Carlos Alberto 1970 (04/01), Gabigol 2019 (06/01), Ronaldinho 2002 (08/01). O próximo gol novo é o de 10/01.
 
 ## Escolher o gol
 - Prioridade: futebol brasileiro, Seleção e craques que todo brasileiro conhece. Jogo grande das últimas 24 h com golaço também vale (Flamengo primeiro).
-- Não repetir gol: confira `curiosidades.md`, `posts/` e `estoque/`. Varie time, época e tipo de lance em relação aos 2 dias anteriores.
+- Não repetir gol: confira `curiosidades.md`, `posts/` e `estoque/`. Varie time, época e tipo de lance em relação aos 2 gols anteriores.
 - Prefira lance simples de contar: 1 ou 2 passes, arrancada, falta, cabeçada, pênalti, bicicleta, por cobertura.
 - **Cada fato dito ou escrito precisa de 2 fontes** (placar antes e depois, minuto, quem passou, quem fez, como foi, o que valia). Se as fontes divergem, não diga: troque por algo certo ("ACRÉSCIMOS" no lugar do minuto).
 - O que o desenho obriga a escolher e tem 1 fonte ou nenhuma (lado, canto, número de jogadores na barreira) fica o mais neutro possível e **nunca** vai para texto, voz ou legenda.
@@ -13,7 +20,7 @@ Este arquivo prevalece sobre o `G5.md` e o `REVISAO-G5.md` no que for diferente 
 
 ## Passo a passo
 1. Uma vez por máquina: `bash g5/tools/gol/instalar.sh` (cerca de 2 minutos; voz Kokoro, grátis e sem chave).
-2. Crie `g5/posts/AAAA-MM-DD-slug/spec.json`. Copie o de um gol parecido: falta em `posts/2027-01-02-gol-do-pet`, falta por cobertura em `estoque/ronaldinho-inglaterra-2002` (ou em `posts/`, se já saiu), jogada com passes em `carlos-alberto-italia-1970`, lançamento e chute em `gabigol-river-2019`.
+2. Crie `g5/posts/AAAA-MM-DD-slug/spec.json`. Copie o de um gol parecido: falta em `posts/2027-01-02-gol-do-pet`, falta por cobertura em `posts/2027-01-08-ronaldinho-inglaterra-2002`, jogada com passes em `posts/2027-01-04-carlos-alberto-italia-1970`, lançamento e chute em `posts/2027-01-06-gabigol-river-2019`.
 3. `~/.g5gol/venv/bin/python g5/tools/gol/gol.py <pasta>/spec.json --previa` e abra o `check.jpg` com Read. Ajuste até o lance se entender sem som.
 4. O mesmo comando sem `--previa` gera `video.mp4`, `story.jpg`, `capa.jpg` (capa do Reel) e `check.jpg`.
 5. Leia a saída: precisa dizer `NARRAÇÃO: sim`. Compare a `TRANSCRIÇÃO` com as falas. O transcritor erra nomes e troca palavras de som igual; mas se uma palavra comum sai trocada, a voz embolou: reescreva a frase.
@@ -48,7 +55,7 @@ Ordem que funciona: gancho em movimento → o que estava em jogo → a jogada �
 
 ## Estoque
 `g5/estoque/<slug>/` guarda gols prontos e **já aprovados pelo Marcelo**, para o dia em que o novo não ficar bom a tempo. Meta: 3.
-- Usou um? Mova a pasta para `g5/posts/AAAA-MM-DD-slug/`, registre em `curiosidades.md`, avise o Vini em 1 linha e reponha na primeira execução em que sobrar tempo.
+- Usou um? Mova a pasta para `g5/posts/AAAA-MM-DD-slug/`, registre em `curiosidades.md`, avise o Vini em 1 linha e reponha na próxima noite de intervalo.
 - Só entra no estoque o que tem APROVADO. Use primeiro o mais antigo.
 
 ## O que o Marcelo confere

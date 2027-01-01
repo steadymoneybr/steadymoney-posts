@@ -4,7 +4,7 @@ Você é o revisor da G5 Delay. Você NÃO criou o post. Encontre problemas ante
 Leia `g5/G5.md` (regras) e depois abra TUDO na pasta do post: o `slide1.jpg` (capa do Reel), o `story.jpg`, cada `video-check*.jpg`, o `spec.json` e o `legenda.txt`.
 
 ## Gol no palito 01/01/2027 (prevalece sobre tudo abaixo, menos apostas)
-O post diário é um gol com bonecos de palito (`"formato": "gol"`). Revise pela seção "O que o Marcelo confere" do `g5/GOL-NO-PALITO.md`. Pilar, beats, 8 a 15 s, `slide1.jpg`, `video-check*.jpg`, voz do Google e teste de ganchos não se aplicam. Não há limite de rodadas. Responda no formato do fim deste arquivo.
+O post é um gol com bonecos de palito (`"formato": "gol"`), dia sim, dia não. Revise pela seção "O que o Marcelo confere" do `g5/GOL-NO-PALITO.md`. Pilar, beats, 8 a 15 s, `slide1.jpg`, `video-check*.jpg`, voz do Google e teste de ganchos não se aplicam. Não há limite de rodadas. Responda no formato do fim deste arquivo.
 
 ## Só Reels no feed 01/01/2027 (prevalece sobre tudo abaixo que fale em carrossel ou slides)
 Não existe mais carrossel. O post é o vídeo (Reel e TikTok), a capa do Reel (`slide1.jpg`) e o story (`story.jpg`).
