@@ -1,0 +1,198 @@
+{
+ "formato": "gol",
+ "pilar": "GOL NO PALITO",
+ "gol": "Carlos Alberto, Brasil 4x1 Itália, final da Copa de 1970",
+ "source": "Folha PE / Gazeta SP / Trivela / FourFourTwo / FIFA",
+ "times": {
+  "a": {
+   "sigla": "BRA",
+   "padrao": "gola",
+   "cores": [
+    "#FFD400",
+    "#0B8F3F"
+   ],
+   "calcao": "#1B4FBF",
+   "meiao": "#FFFFFF",
+   "torcida": [
+    "#FFD400",
+    "#0B8F3F"
+   ],
+   "arquibancada": "#0B4A28",
+   "numero": "#0B8F3F",
+   "borda_numero": "#FFFFFF"
+  },
+  "b": {
+   "sigla": "ITA",
+   "padrao": "lisa",
+   "cores": [
+    "#1F4FA8"
+   ],
+   "calcao": "#FFFFFF",
+   "meiao": "#1F4FA8",
+   "torcida": [
+    "#1F6FD0",
+    "#F5F5F5"
+   ],
+   "arquibancada": "#22344f"
+  }
+ },
+ "placar_antes": [
+  3,
+  1
+ ],
+ "placar_depois": [
+  4,
+  1
+ ],
+ "tempo": "41’ 2ºT",
+ "pronuncia": {},
+ "cenas": [
+  {
+   "tipo": "arrancada",
+   "de": [
+    -10,
+    -82
+   ],
+   "para": [
+    -14,
+    -52
+   ],
+   "marcadores": 4,
+   "num": "5",
+   "titulo": [
+    [
+     "O GOL MAIS BONITO",
+     165
+    ],
+    [
+     "DA SELEÇÃO?",
+     200
+    ]
+   ],
+   "fala": "Na final de mil novecentos e setenta, o Clodoaldo passa driblando os italianos."
+  },
+  {
+   "tipo": "passe",
+   "de": [
+    -16,
+    -50
+   ],
+   "para": [
+    -20,
+    -24
+   ],
+   "altura": 0.6,
+   "num": "11",
+   "num2": "7",
+   "titulo": [
+    [
+     "RIVELLINO",
+     200
+    ],
+    [
+     "PRO JAIRZINHO",
+     150
+    ]
+   ],
+   "fala": "Ele toca no Rivellino, que lança o Jairzinho."
+  },
+  {
+   "tipo": "passe",
+   "de": [
+    -15,
+    -21
+   ],
+   "para": [
+    -1,
+    -20
+   ],
+   "altura": 0.2,
+   "corre": 1.5,
+   "num": "7",
+   "num2": "10",
+   "titulo": [
+    [
+     "PELÉ",
+     300
+    ],
+    [
+     "NA ENTRADA DA ÁREA",
+     120
+    ]
+   ],
+   "fala": "A bola chega no Pelé, que espera."
+  },
+  {
+   "tipo": "chute",
+   "modo": "chute",
+   "de": [
+    8.5,
+    -15
+   ],
+   "alvo": [
+    -2.9,
+    0.55
+   ],
+   "vem_de": [
+    -1,
+    -20
+   ],
+   "num": "4",
+   "perseguidor": false,
+   "titulo": [
+    [
+     "CARLOS ALBERTO",
+     160
+    ],
+    [
+     "VEM NA DIREITA",
+     150
+    ]
+   ],
+   "fala": "E rola pra direita, onde vem o Carlos Alberto.",
+   "fala2": "Ele bateu de primeira, uma bomba cruzada!",
+   "titulo_gol": [
+    [
+     "DE PRIMEIRA!",
+     220
+    ]
+   ]
+  },
+  {
+   "tipo": "comemoracao",
+   "titulo": [
+    [
+     "GOOOOL!",
+     330
+    ]
+   ],
+   "fala": "É gol do Brasil! Quatro a um!"
+  },
+  {
+   "tipo": "festa",
+   "taca": true,
+   "fundo": "#0B8F3F",
+   "titulo": [
+    [
+     "TRI MUNDIAL",
+     215
+    ],
+    [
+     "1958 · 1962 · 1970",
+     118
+    ]
+   ],
+   "fala": "E o Brasil é tricampeão do mundo!",
+   "pergunta": [
+    [
+     "O MAIS BONITO?",
+     170
+    ],
+    [
+     "SIM OU NÃO?",
+     190
+    ]
+   ]
+  }
+ ]
+}

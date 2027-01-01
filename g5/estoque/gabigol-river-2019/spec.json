@@ -1,0 +1,202 @@
+{
+ "formato": "gol",
+ "pilar": "GOL NO PALITO",
+ "gol": "Gabigol (2º), Flamengo 2x1 River Plate, final da Libertadores 2019",
+ "source": "Trivela / ESPN / O Povo / Goal",
+ "times": {
+  "a": {
+   "sigla": "FLA",
+   "padrao": "faixas_h",
+   "cores": [
+    "#D7141A",
+    "#151515"
+   ],
+   "calcao": "#FFFFFF",
+   "meiao": "#D7141A",
+   "torcida": [
+    "#D7141A",
+    "#151515"
+   ],
+   "arquibancada": "#4A1418"
+  },
+  "b": {
+   "sigla": "RIV",
+   "padrao": "faixa_diagonal",
+   "cores": [
+    "#F7F7F7",
+    "#D7141A"
+   ],
+   "calcao": "#111417",
+   "meiao": "#FFFFFF",
+   "torcida": [
+    "#F5F5F5",
+    "#D7141A"
+   ],
+   "arquibancada": "#3b4048",
+   "goleiro": "#7EC8F0"
+  }
+ },
+ "placar_antes": [
+  1,
+  1
+ ],
+ "placar_depois": [
+  2,
+  1
+ ],
+ "tempo": "ACRÉSCIMOS",
+ "pronuncia": {
+  "River": "xˈiveɾ",
+  "Gabigol": "ɡˌabiɡˈow"
+ },
+ "cenas": [
+  {
+   "tipo": "passe",
+   "de": [
+    -12,
+    -9
+   ],
+   "para": [
+    1,
+    -5
+   ],
+   "altura": 0.2,
+   "corre": 3,
+   "num": "14",
+   "num2": "9",
+   "placar": [
+    0,
+    1
+   ],
+   "tempo": "FIM DO 2ºT",
+   "titulo": [
+    [
+     "GABIGOL",
+     260
+    ],
+    [
+     "VIROU NO FIM",
+     165
+    ]
+   ],
+   "fala": "Na final da Libertadores, o River ganhava até quase o fim."
+  },
+  {
+   "tipo": "cartaz",
+   "grupo": "a",
+   "humor": "feliz",
+   "frente": "b",
+   "fundo": "#C4121A",
+   "placar": [
+    1,
+    1
+   ],
+   "tempo": "FIM DO 2ºT",
+   "titulo": [
+    [
+     "GABIGOL EMPATA",
+     170
+    ],
+    [
+     "1 A 1",
+     210
+    ]
+   ],
+   "fala": "Aí o Arrascaeta cruzou, e o Gabigol empatou."
+  },
+  {
+   "tipo": "passe",
+   "de": [
+    -2,
+    -62
+   ],
+   "para": [
+    1,
+    -22
+   ],
+   "altura": 7,
+   "corre": 7,
+   "num": "10",
+   "num2": "9",
+   "titulo": [
+    [
+     "LANÇAMENTO",
+     200
+    ],
+    [
+     "DO DIEGO",
+     170
+    ]
+   ],
+   "fala": "Nos acréscimos, o Diego lança lá de trás."
+  },
+  {
+   "tipo": "chute",
+   "modo": "chute",
+   "de": [
+    0,
+    -15
+   ],
+   "alvo": [
+    -2.3,
+    1.3
+   ],
+   "pe": "esquerdo",
+   "num": "9",
+   "titulo": [
+    [
+     "ELE GANHOU",
+     190
+    ],
+    [
+     "DA ZAGA",
+     190
+    ]
+   ],
+   "fala": "O Gabigol ganha da zaga e fica na cara do gol.",
+   "fala2": "Ele bateu forte, com a perna esquerda!",
+   "titulo_gol": [
+    [
+     "DE ESQUERDA!",
+     220
+    ]
+   ]
+  },
+  {
+   "tipo": "comemoracao",
+   "titulo": [
+    [
+     "GOOOOL!",
+     330
+    ]
+   ],
+   "fala": "É gol do Flamengo! Virou o jogo!"
+  },
+  {
+   "tipo": "festa",
+   "taca": true,
+   "fundo": "#C4121A",
+   "titulo": [
+    [
+     "LIBERTADORES",
+     200
+    ],
+    [
+     "1981 · 2019",
+     130
+    ]
+   ],
+   "fala": "Flamengo campeão da América depois de trinta e oito anos!",
+   "pergunta": [
+    [
+     "GABIGOL É ÍDOLO?",
+     155
+    ],
+    [
+     "SIM OU NÃO?",
+     190
+    ]
+   ]
+  }
+ ]
+}

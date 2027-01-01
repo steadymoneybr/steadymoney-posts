@@ -1,0 +1,181 @@
+{
+ "formato": "gol",
+ "pilar": "GOL NO PALITO",
+ "gol": "Ronaldinho, Brasil 2x1 Inglaterra, Copa 2002",
+ "source": "FIFA / Fox Sports / Trivela / Goal / Itatiaia",
+ "times": {
+  "a": {
+   "sigla": "BRA",
+   "padrao": "gola",
+   "cores": [
+    "#1F4FD0",
+    "#FFFFFF"
+   ],
+   "calcao": "#FFFFFF",
+   "meiao": "#1F4FD0",
+   "torcida": [
+    "#FFD400",
+    "#0B8F3F"
+   ],
+   "arquibancada": "#0B4A28",
+   "numero": "#FFFFFF",
+   "borda_numero": "#111417"
+  },
+  "b": {
+   "sigla": "ING",
+   "padrao": "lisa",
+   "cores": [
+    "#F7F7F7"
+   ],
+   "calcao": "#1B2A5B",
+   "meiao": "#F7F7F7",
+   "manga": "#F7F7F7",
+   "torcida": [
+    "#F5F5F5",
+    "#C8102E"
+   ],
+   "arquibancada": "#3b4048"
+  }
+ },
+ "placar_antes": [
+  1,
+  1
+ ],
+ "placar_depois": [
+  2,
+  1
+ ],
+ "tempo": "5’ 2ºT",
+ "pronuncia": {
+  "Seaman": "sˈimɐ̃",
+  "Kléberson": "klˈɛbeɾsoŋ"
+ },
+ "cenas": [
+  {
+   "tipo": "corrida",
+   "fim": "falta",
+   "titulo": [
+    [
+     "RONALDINHO",
+     215
+    ],
+    [
+     "CALOU A INGLATERRA",
+     140
+    ]
+   ],
+   "fala": "Na Copa de dois mil e dois, tudo igual contra a Inglaterra.",
+   "titulo2": [
+    [
+     "FALTA!",
+     300
+    ],
+    [
+     "NO KLÉBERSON",
+     130
+    ]
+   ],
+   "fala2": "Derrubaram o Kléberson lá longe."
+  },
+  {
+   "tipo": "cartaz",
+   "grupo": "b",
+   "humor": "feliz",
+   "frente": "a",
+   "fundo": "#1B2A5B",
+   "titulo": [
+    [
+     "LONGE DEMAIS",
+     190
+    ],
+    [
+     "PRA CHUTAR?",
+     190
+    ]
+   ],
+   "fala": "De tão longe, será que dá pra chutar direto?"
+  },
+  {
+   "tipo": "chute",
+   "modo": "falta",
+   "de": [
+    13,
+    -33
+   ],
+   "alvo": [
+    -2.9,
+    2.15
+   ],
+   "altura": 4.2,
+   "curva": -0.8,
+   "barreira": 2,
+   "goleiro": "volta",
+   "goleiro_adiantado": 4,
+   "linha": false,
+   "num": "11",
+   "titulo": [
+    [
+     "O GOLEIRO",
+     215
+    ],
+    [
+     "SAIU DO GOL",
+     150
+    ]
+   ],
+   "titulo2": [
+    [
+     "RONALDINHO",
+     200
+    ],
+    [
+     "VIU",
+     170
+    ]
+   ],
+   "fala": "Só que o goleiro inglês estava adiantado, e o Ronaldinho viu.",
+   "fala2": "Ele mandou por cima, a bola foi caindo, e entrou no ângulo!",
+   "titulo_gol": [
+    [
+     "POR CIMA!",
+     240
+    ]
+   ]
+  },
+  {
+   "tipo": "comemoracao",
+   "titulo": [
+    [
+     "GOOOOL!",
+     330
+    ]
+   ],
+   "fala": "É gol do Brasil! Que golaço!"
+  },
+  {
+   "tipo": "festa",
+   "fundo": "#0B8F3F",
+   "titulo": [
+    [
+     "BRASIL 2 X 1",
+     215
+    ],
+    [
+     "E DEPOIS VEIO O PENTA",
+     120
+    ]
+   ],
+   "fala": "O Brasil virou o jogo e depois foi penta.",
+   "pergunta": [
+    [
+     "FOI CHUTE",
+     200
+    ],
+    [
+     "OU CRUZAMENTO?",
+     150
+    ]
+   ]
+  }
+ ]
+}
