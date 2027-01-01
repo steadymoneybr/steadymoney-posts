@@ -43,6 +43,7 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 | 2026-12-30 | [QUEM É MAIOR?] Rogério Ceni x Marcos: jogos pelo clube 1.237 (São Paulo, recorde por um só clube) x 532 (Palmeiras, 1992–2011; Lance e página de craques do clube dizem 533); jogos em Copa 1 (10 min x Japão, 4x1 em 2006) x 7 (titular em todos em 2002, os dois campeões); Mundiais conquistados como titular 1 (2005, 1x0 Liverpool, melhor jogador; reserva em 1993) x 0 (perdeu a final de 1999, 0x1 Man United em Tóquio); Libertadores conquistadas como titular 1 (2005) x 1 (1999) | Lance, Placar, palmeiras.com.br, Guinness, Jornal de Brasília, RSSSF, Wikipedia |
 | 2026-12-31 | [ADIVINHA QUEM É] Rivaldo: infância pobre em Pernambuco (nascido em Recife, criado em Paulista), a desnutrição levou vários dentes (Wikipedia; El Gráfico 1999: "os dentes apodreceram e tiveram que tirar"); 17/06/2001, última rodada do Espanhol, Barcelona 3x2 Valencia, 3 gols dele, o último de bicicleta no fim (FC Barcelona diz 87', Wikipedia 89'), Barça 4º e na Champions; 1999 Bola de Ouro e melhor do mundo da FIFA; camisa 10 do penta, 7 jogos e 5 gols em 2002, gol de empate no 2x1 sobre a Inglaterra (quartas) | FC Barcelona, FourFourTwo, CBF, Goal, Trivela, Folha PE, El Gráfico, Wikipedia |
 | 2027-01-01 | [ABSURDO] Gol de placa: 05/03/1961, Maracanã, Santos 3x1 Fluminense (2 gols de Pelé); Pelé arrancou da área/campo de defesa do Santos driblando até marcar (nº de dribles varia por fonte, competição diverge entre Rio-São Paulo e amistoso, por isso fora do post); Joelmir Beting (O Esporte) pediu placa de bronze no Maracanã: "o tento mais bonito da história do Maracanã"; origem da expressão "gol de placa" | FIFA, Goal, Lance, Gazeta Esportiva |
+| 2027-01-02 | [GOL NO PALITO] Petkovic, Flamengo 3x1 Vasco (27/05/2001, final do Carioca, Maracanã): falta no Edílson a ~25 m, aos 43' do 2º tempo, no ângulo esquerdo do Hélton; com 2x1 o título era do Vasco (ida 2x1 e melhor campanha); tri 1999/2000/2001. Uniforme do Fla com mangas pretas. Lado da cobrança e nº na barreira só em 1 fonte (fora do texto) | Lance, Imortais do Futebol, Trivela, O Curioso do Futebol, Terra, Mantos do Futebol |
 
 ## Banco de ideias (confirmar os números antes de usar)
 - A Copa de 1950 não teve final (quadrangular) e o Maracanazo (já pronta em g5/exemplo-curiosidade/)
@@ -58,3 +59,10 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 - A maior sequência invicta da história de um clube brasileiro (Botafogo 52 jogos/Renato Sá já usado em 10/12/2026)
 - Gol 1000 de Pelé já usado em 30/11/2026; do Romário em 05/12/2026
 - Goleiros artilheiros (Rogério Ceni já usado em 17/11/2026; Chilavert em 08/12/2026)
+
+## Gols para o palito (confirmar os fatos em 2 fontes antes de usar; os do estoque ficam em g5/estoque/)
+- Falta: Zico, Flamengo x Cobreloa (final da Libertadores de 1981); Roberto Carlos x França (1997); Juninho Pernambucano, River x Vasco (1998); Branco x Holanda (Copa de 1994); Marcelinho Carioca; Neto
+- Arrancada: Ronaldo x Compostela (1996); Neymar, Santos x Flamengo (2011); Maradona x Inglaterra (1986)
+- Jogada e chute: Pelé na final de 1958; Ronaldo na final de 2002; Bebeto x Holanda (1994); Adriano x Argentina (Copa América de 2004); Nelinho x Itália (1978)
+- Cabeça, bicicleta, barriga: Renato Gaúcho, Fla-Flu de 1995 (barriga: só se o desenho der conta); Rivaldo, Barcelona x Valencia (2001); gols decisivos de clubes grandes
+- Clubes: Paulinho, Corinthians x Vasco (2012); Adriano Gabiru, Inter x Barcelona (2006); Raí, São Paulo x Barcelona (1992); Deyverson, Palmeiras x Flamengo (2021)

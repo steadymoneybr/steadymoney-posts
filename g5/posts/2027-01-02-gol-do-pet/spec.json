@@ -1,0 +1,175 @@
+{
+ "formato": "gol",
+ "pilar": "GOL NO PALITO",
+ "gol": "Petkovic, Flamengo 3x1 Vasco, Carioca 2001",
+ "source": "Imortais do Futebol / Lance / Trivela / O Curioso do Futebol / Goal / Mantos do Futebol (uniforme)",
+ "times": {
+  "a": {
+   "sigla": "FLA",
+   "padrao": "faixas_h",
+   "cores": [
+    "#D7141A",
+    "#151515"
+   ],
+   "calcao": "#FFFFFF",
+   "meiao": "#D7141A",
+   "torcida": [
+    "#D7141A",
+    "#151515"
+   ],
+   "arquibancada": "#4A1418",
+   "manga": "#151515"
+  },
+  "b": {
+   "sigla": "VAS",
+   "padrao": "faixa_diagonal",
+   "cores": [
+    "#F7F7F7",
+    "#151515"
+   ],
+   "calcao": "#111417",
+   "meiao": "#FFFFFF",
+   "torcida": [
+    "#F5F5F5",
+    "#151515"
+   ],
+   "arquibancada": "#3b4048"
+  }
+ },
+ "placar_antes": [
+  2,
+  1
+ ],
+ "placar_depois": [
+  3,
+  1
+ ],
+ "tempo": "43’ 2ºT",
+ "pronuncia": {
+  "Edílson": "edʒˈiʊsoŋ",
+  "Petkovic": "pˈɛtkovitʃ"
+ },
+ "cenas": [
+  {
+   "tipo": "corrida",
+   "fim": "falta",
+   "titulo": [
+    [
+     "FALTA 1 GOL",
+     230
+    ],
+    [
+     "PRO FLA SER TRI",
+     165
+    ]
+   ],
+   "fala": "Quarenta e três do segundo tempo! Falta um gol pro tri do Flamengo.",
+   "titulo2": [
+    [
+     "FALTA!",
+     300
+    ],
+    [
+     "NO EDÍLSON",
+     130
+    ]
+   ],
+   "fala2": "E derrubaram o Edílson! É falta."
+  },
+  {
+   "tipo": "cartaz",
+   "grupo": "b",
+   "humor": "feliz",
+   "frente": "a",
+   "taca": true,
+   "fundo": "#1F5CFF",
+   "titulo": [
+    [
+     "COM 2 A 1",
+     210
+    ],
+    [
+     "DÁ VASCO",
+     230
+    ]
+   ],
+   "fala": "Com dois a um, o título é do Vasco."
+  },
+  {
+   "tipo": "chute",
+   "modo": "falta",
+   "de": [
+    -1.5,
+    -25
+   ],
+   "alvo": [
+    3.28,
+    2.14
+   ],
+   "curva": 1.6,
+   "altura": 1.75,
+   "barreira": 5,
+   "num": "10",
+   "titulo": [
+    [
+     "25 METROS",
+     215
+    ]
+   ],
+   "titulo2": [
+    [
+     "É O PET",
+     240
+    ],
+    [
+     "NA BOLA",
+     165
+    ]
+   ],
+   "fala": "É de longe, vinte e cinco metros. Quem bate é o Petkovic.",
+   "fala2": "Bateu com curva, a bola passou da barreira, e entrou no ângulo!",
+   "titulo_gol": [
+    [
+     "NO ÂNGULO!",
+     230
+    ]
+   ]
+  },
+  {
+   "tipo": "comemoracao",
+   "titulo": [
+    [
+     "GOOOOL!",
+     330
+    ]
+   ],
+   "fala": "É gol do Flamengo!"
+  },
+  {
+   "tipo": "festa",
+   "taca": true,
+   "fundo": "#C4121A",
+   "titulo": [
+    [
+     "TRI CARIOCA",
+     215
+    ],
+    [
+     "1999 · 2000 · 2001",
+     118
+    ]
+   ],
+   "fala": "Três a um! O Flamengo é tricampeão carioca!",
+   "pergunta": [
+    [
+     "MAIOR GOL DO FLA?",
+     150
+    ],
+    [
+     "SIM OU NÃO?",
+     170
+    ]
+   ]
+  }
+ ]
+}
