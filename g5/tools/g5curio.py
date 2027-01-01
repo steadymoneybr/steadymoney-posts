@@ -6,6 +6,8 @@ Gera, a partir de um spec.json com "formato": "curiosidade":
     entrando com zoom/punch, flash entre cortes, barra de progresso no topo, trilha padrão e narração opcional;
   - story.jpg (1º quadro do vídeo, 9:16) e video-check*.jpg (um por beat, só para conferência; não subir).
 
+Desde 01/01/2027 (Vini) não há carrossel: use "slides": [] no spec. Sai só o slide1 (capa do Reel), o vídeo e o story.
+
 Uso:
   python3 g5/tools/g5curio.py g5/posts/AAAA-MM-DD-slug/spec.json
   python3 g5/tools/g5curio.py g5/posts/AAAA-MM-DD-slug/spec.json --video-only
@@ -99,10 +101,12 @@ def duelo_html(d, size):
 
 
 def cover(spec):
+    # sem slides internos (só Reel, 01/01/2027) a imagem é a capa do Reel: não convida a arrastar
+    pe = 'Arrasta pro lado →' if spec.get('slides') else '@g5delay'
     kick = f"<div class=kicker>{spec['kicker']}</div>" if spec.get('kicker') else ''
     return head(spec.get('tag', 'Curiosidade')) + f"""<div class=stripe></div>{kick}
 <div class=hook style='font-size:{spec.get('hook_size', 150)}px'>{spec['hook']}</div><p class=lead>{spec.get('lead', '')}</p>
-<div class=foot><span>Arrasta pro lado →</span><span>{spec.get('date', '')}</span></div></div>"""
+<div class=foot><span>{pe}</span><span>{spec.get('date', '')}</span></div></div>"""
 
 
 def inner(spec, s, last):
@@ -229,7 +233,7 @@ async def render(spec_path, video_only=False):
     from PIL import Image
     frames_dir = os.path.join(out, '_frames')
     shutil.rmtree(frames_dir, ignore_errors=True); os.makedirs(frames_dir)
-    pages = [] if video_only else [cover(spec)] + [inner(spec, s, i == len(spec['slides']) - 1) for i, s in enumerate(spec['slides'])]
+    pages = [] if video_only else [cover(spec)] + [inner(spec, s, i == len(spec.get('slides', [])) - 1) for i, s in enumerate(spec.get('slides', []))]
     beats = spec['beats']
     n = len(beats)
     durs = [beat_dur(b, i == 0) for i, b in enumerate(beats)]

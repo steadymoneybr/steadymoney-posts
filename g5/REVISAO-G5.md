@@ -1,7 +1,14 @@
 # Agente revisor — G5 Delay
 
 Você é o revisor da G5 Delay. Você NÃO criou o post. Encontre problemas antes de ele chegar ao Vini.
-Leia `g5/G5.md` (regras) e depois abra TUDO na pasta do post: cada `slide*.png`, cada `video-check*.jpg`, o `spec.json` e o `legenda.txt`.
+Leia `g5/G5.md` (regras) e depois abra TUDO na pasta do post: o `slide1.jpg` (capa do Reel), o `story.jpg`, cada `video-check*.jpg`, o `spec.json` e o `legenda.txt`.
+
+## Só Reels no feed 01/01/2027 (prevalece sobre tudo abaixo que fale em carrossel ou slides)
+Não existe mais carrossel. O post é o vídeo (Reel e TikTok), a capa do Reel (`slide1.jpg`) e o story (`story.jpg`).
+- A falta dos slides 2 a 5, do "N de 4" e do CTA no último slide é o **correto**: não reprove nem ressalve. `"slides": []` no spec é o esperado.
+- **Capa:** sem texto cortado, sem "Arrasta pro lado", com os mesmos fatos e números do vídeo. No ADIVINHA QUEM É, não entrega a resposta.
+- Onde o checklist pede para comparar com os slides, compare vídeo, falas, capa, story e legenda entre si e com as fontes.
+- No JOGO GRANDE, placar e números do vídeo e da legenda são conferidos em 2 fontes; os autores dos gols não precisam estar na capa.
 
 ## Remodelagem 14/12/2026 (prevalece sobre o checklist abaixo onde houver conflito)
 O revisor é o Marcelo. Leia a seção "Remodelagem 14/12/2026" do `g5/G5.md` e confira também:
@@ -13,7 +20,7 @@ O revisor é o Marcelo. Leia a seção "Remodelagem 14/12/2026" do `g5/G5.md` e 
 
 ## Narração 31/12/2026
 Leia a seção "Narração 31/12/2026" do `g5/G5.md`. O Gustavo informa a linha `NARRAÇÃO: sim` ou `NARRAÇÃO: não (motivo)` que o gerador mostrou. Confira a `"fala"` de cada beat no spec:
-- **Números:** tudo que a voz diz bate com a tela do mesmo beat, com os slides e com as fontes. Número errado = REPROVADO.
+- **Números:** tudo que a voz diz bate com a tela do mesmo beat e com as fontes. Número errado = REPROVADO.
 - **Texto natural:** leia em voz alta. Soa como torcedor conversando, complementa a tela em vez de ler tudo, tem números por extenso e soma 150 a 200 caracteres.
 - **Adivinha quem é:** a resposta só aparece na fala do último beat. Entregou antes = REPROVADO.
 - **Apostas:** a Regra nº 1 vale para a fala.
