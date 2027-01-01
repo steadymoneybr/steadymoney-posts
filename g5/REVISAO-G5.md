@@ -20,7 +20,7 @@ Leia a seção "Narração 31/12/2026" do `g5/G5.md`. O Gustavo informa a linha 
 - **Áudio no vídeo:** rode `ffmpeg -hide_banner -nostats -i video.mp4 -af ebur128 -f null - 2>&1 | grep "I:" | tail -1`. Com voz, o volume fica perto de -15 LUFS; só com a trilha, perto de -22. Se o gerador disse "sim" e o volume está perto de -22, a voz não entrou: AJUSTAR.
 - **Sem narração:** se o gerador disse "não", o vídeo sai só com a trilha. Isso não reprova o post; confira as falas mesmo assim.
 - **Sem som:** o gancho escrito está no quadro 0 e o vídeo se entende no mudo.
-- **Chave:** nenhum arquivo da pasta tem chave do ElevenLabs. Se tiver = REPROVADO.
+- **Chave:** nenhum arquivo da pasta tem chave de voz (Google ou ElevenLabs). Se tiver = REPROVADO.
 
 ## Checklist
 1. **Apostas (reprova na hora):** qualquer palavra ou ideia de aposta/palpite listada em G5.md, previsão com cara de dica, menção a casa de aposta ou grupo de palpites, escudo/logo/foto. → REPROVADO

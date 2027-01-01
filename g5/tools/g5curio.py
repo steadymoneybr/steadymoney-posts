@@ -34,11 +34,13 @@ No beat, "label" é a linha curta acima do duelo (ex.: "Gols pela Seleção"). "
 Duração alvo do vídeo desde 31/12/2026: 8 a 15 s, 4 a 6 beats.
 
 Narração (Vini, 31/12/2026): cada beat pode ter "fala", o texto que a voz diz quando a tela entra (regras no G5.md).
-  Usa o tools/narracao.py (ElevenLabs, voz Lucas) com a chave em ELEVENLABS_API_KEY, NUNCA no repositório.
+  Voz do Google (Chirp 3 HD, grátis até 1 milhão de caracteres por mês) com a chave em GOOGLE_TTS_API_KEY; ou do
+  ElevenLabs (voz Lucas, tools/narracao.py) com a chave em ELEVENLABS_API_KEY. Com as duas, vale o Google.
+  A chave NUNCA vai para o repositório. Voz do Google: VOZ_GOOGLE abaixo (ou a variável G5_VOZ, para testar outra).
   A tela dura o maior valor entre a duração normal e a da fala + 0,25 s. Sem chave, sem "fala" ou com erro no
-  ElevenLabs, o vídeo sai só com a trilha. A última linha impressa diz "NARRAÇÃO: sim" ou "NARRAÇÃO: não (motivo)".
+  serviço de voz, o vídeo sai só com a trilha. A última linha impressa diz "NARRAÇÃO: sim" ou "NARRAÇÃO: não (motivo)".
 """
-import asyncio, json, math, os, shutil, subprocess, sys
+import asyncio, base64, hashlib, json, math, os, shutil, subprocess, sys, urllib.request
 from playwright.async_api import async_playwright
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -146,6 +148,7 @@ def beat_dur(b, first):
 FPS = 30
 FOLGA_FALA = 0.25        # respiro depois de cada fala, em segundos
 MARCADOR = 'COLE_A_CHAVE_AQUI'
+VOZ_GOOGLE = 'pt-BR-Chirp3-HD-Charon'
 
 
 def motivo_erro(e):
@@ -153,21 +156,46 @@ def motivo_erro(e):
     return f'{type(e).__name__} {getattr(e, "code", "")}'.strip()
 
 
+def chave(nome):
+    return os.environ.get(nome, '').strip()
+
+
+def tts_google(texto, pasta, key):
+    """Como narracao.tts(), com a voz do Google Cloud Text-to-Speech. Mesmo cache (<pasta>/.narracao)."""
+    voz = os.environ.get('G5_VOZ') or VOZ_GOOGLE
+    cache = os.path.join(pasta, '.narracao'); os.makedirs(cache, exist_ok=True)
+    out = os.path.join(cache, hashlib.sha1(f'google|{voz}|{texto}'.encode()).hexdigest()[:16] + '.mp3')
+    if os.path.exists(out) and os.path.getsize(out) > 1000:
+        return out
+    body = json.dumps({'input': {'text': texto}, 'voice': {'languageCode': 'pt-BR', 'name': voz},
+                       'audioConfig': {'audioEncoding': 'MP3', 'sampleRateHertz': 44100}}).encode()
+    req = urllib.request.Request('https://texttospeech.googleapis.com/v1/text:synthesize', data=body,
+                                 headers={'X-Goog-Api-Key': key, 'Content-Type': 'application/json'})
+    audio = base64.b64decode(json.loads(urllib.request.urlopen(req, timeout=90).read())['audioContent'])
+    with open(out, 'wb') as f:
+        f.write(audio)
+    return out
+
+
 def gerar_falas(beats, pasta):
     """Devolve ([mp3 ou None por beat], motivo). motivo = '' quando há narração."""
     textos = [(b.get('fala') or '').strip() for b in beats]
     if not any(textos):
         return None, 'nenhum beat tem "fala"'
-    chave = os.environ.get('ELEVENLABS_API_KEY', '').strip()
-    if chave == MARCADOR:
-        return None, 'a chave do ElevenLabs ainda não foi colada'
-    os.environ['ELEVENLABS_API_KEY'] = chave
-    if not narracao.ativa():
-        return None, 'sem ELEVENLABS_API_KEY'
+    google, eleven = chave('GOOGLE_TTS_API_KEY'), chave('ELEVENLABS_API_KEY')
+    if MARCADOR in (google, eleven):
+        google, eleven = google.replace(MARCADOR, ''), eleven.replace(MARCADOR, '')
+        if not (google or eleven):
+            return None, 'a chave da voz ainda não foi colada'
+    os.environ['ELEVENLABS_API_KEY'] = eleven
+    if not (google or narracao.ativa()):
+        return None, 'sem chave de voz'
+    servico = 'Google' if google else 'ElevenLabs'
     try:
-        return [narracao.tts(t, pasta) if t else None for t in textos], ''
+        return [(tts_google(t, pasta, google) if google else narracao.tts(t, pasta)) if t else None
+                for t in textos], ''
     except Exception as e:
-        return None, f'erro no ElevenLabs: {motivo_erro(e)}'
+        return None, f'erro no {servico}: {motivo_erro(e)}'
 
 
 # Vídeo colorido (Vini, 17/11/2026: "muito escuro"): cada beat troca de fundo, nunca o escuro.
