@@ -1,0 +1,73 @@
+{
+ "formato": "curiosidade",
+ "pilar": "ABSURDO",
+ "tag": "Absurdo",
+ "vtag": "Absurdo",
+ "vfoot": "Pelé, Maracanã, 1961",
+ "kicker": "Santos x Fluminense · 1961",
+ "hook": "Um gol<br>que ganhou<br>placa.",
+ "hook_size": 165,
+ "lead": "Maracanã, 1961. Pelé fez um gol tão bonito que virou placa de bronze e expressão do futebol.",
+ "date": "01.01.2027",
+ "source": "FIFA / Goal / Lance / Gazeta Esportiva",
+ "slides": [
+  {
+   "tag": "1 de 4 · O jogo",
+   "big": "1961",
+   "title": "Santos x Fluminense",
+   "text": "5 de março, no Maracanã. O Santos venceu por 3 a 1, com 2 gols de Pelé."
+  },
+  {
+   "tag": "2 de 4 · O lance",
+   "big": "<span style='font-size:170px'>Lá de trás</span>",
+   "title": "até o gol",
+   "text": "Pelé pegou a bola perto da área do Santos e foi driblando quem aparecia até marcar."
+  },
+  {
+   "tag": "3 de 4 · A placa",
+   "big": "<span style='font-size:190px'>Bronze</span>",
+   "title": "placa no Maracanã",
+   "text": "O jornalista Joelmir Beting pediu a homenagem: \"o tento mais bonito da história do Maracanã\"."
+  },
+  {
+   "tag": "4 de 4 · A expressão",
+   "big": "<span style='font-size:150px'>Gol de placa</span>",
+   "title": "nasceu ali",
+   "text": "Desde então, todo golaço no Brasil é \"gol de placa\". E o primeiro foi de Pelé."
+  }
+ ],
+ "cta": "Quem fez o gol mais bonito que você já viu? Um nome.",
+ "beats": [
+  {
+   "big": "UM GOL QUE<br>GANHOU PLACA",
+   "small": "De tão bonito",
+   "fala": "Esse gol foi tão bonito que ganhou placa.",
+   "size": 160
+  },
+  {
+   "big": "MARACANÃ,<br>1961",
+   "small": "Santos 3 x 1 Fluminense",
+   "fala": "Mil novecentos e sessenta e um, no Maracanã.",
+   "size": 180
+  },
+  {
+   "big": "PELÉ,<br>LÁ DE TRÁS",
+   "small": "Driblando quem aparecia",
+   "fala": "Pelé arrancou lá de trás e foi driblando.",
+   "size": 175
+  },
+  {
+   "big": "NASCEU O<br>GOL DE PLACA",
+   "small": "Placa de bronze no estádio",
+   "fala": "Daí nasceu o gol de placa.",
+   "size": 160
+  },
+  {
+   "big": "QUEM FEZ O<br>MAIS BONITO?",
+   "small": "Que você já viu. Um nome.",
+   "fala": "E o gol mais bonito que você viu, de quem foi?",
+   "size": 160
+  }
+ ],
+ "theme": "laranja"
+}
