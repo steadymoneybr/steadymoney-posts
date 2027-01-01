@@ -1,0 +1,104 @@
+{
+  "ficha": {
+    "formato": "Reel (Instagram) + explicativo (TikTok); slides só de referência, não publicados",
+    "linha": "L1",
+    "decisao": "O Steady vai deixar R$ 10 mil parados por 1 ano e acha que a poupança é a melhor escolha porque não tem imposto de renda",
+    "pegadinha": "Sem imposto não quer dizer que rende mais: um CDB simples a 100% do CDI, mesmo pagando 17,5% de IR, deixa cerca de R$ 300 a mais no mesmo ano",
+    "valor_exemplo": "Hipotético, R$ 10 mil por 12 meses, taxas de hoje mantidas o ano todo. Poupança: 0,5% ao mês + TR (regra com Selic acima de 8,5%; Selic 13,75%), TR de 1,95% em 12 meses → 1,005^12 x 1,0195 − 1 = 8,24% → R$ 824, isento de IR → R$ 10.824. CDB a 100% do CDI, CDI de 13,65% ao ano (30/12/2026): rendimento bruto R$ 1.365; IR de 17,5% (de 361 a 720 dias) = R$ 239; líquido R$ 1.126 → R$ 11.126. Diferença: R$ 302 (cerca de R$ 300). Empate: o CDB precisaria render só cerca de 73% do CDI para empatar com a poupança",
+    "quem_perde": "O Steady: deixa cerca de R$ 300 na mesa em 1 ano com R$ 10 mil parados na poupança, comparando com um CDB simples",
+    "conta_visual": "Contador R$ 10.000 → R$ 10.824 (poupança); cards rendimento R$ 1.365 → IR −R$ 239 com dinheiro saindo; contador R$ 10.000 → R$ 11.126 (CDB); barras R$ 824 x R$ 1.126 com coroa no CDB; selo +R$ 300",
+    "regra": "Compare o que sobra depois do imposto, não a fama de 'sem imposto'.",
+    "frase_compartilhavel": "Sem imposto não quer dizer que rende mais.",
+    "pergunta_final": "Você também achava que sem imposto rendia mais? Comenta sim ou não",
+    "fontes": [
+      "https://captario.com.br/indicadores/tr (TR de dezembro/2026: 0,1705% no mês e 1,95% em 12 meses; consultado em 01/01/2027)",
+      "https://brapi.dev/mercado/indicadores/cdi (CDI 13,65% a.a. em 30/12/2026; consultado em 01/01/2027)",
+      "https://rankia.com.br/copom-mantem-selic-13-75-dezembro-2026/ (Selic 13,75% mantida pelo Copom em dezembro/2026; consultado em 01/01/2027)",
+      "https://www.infinitepay.io/blog/quanto-rende-1-milhao-na-poupanca (regra da poupança: com Selic acima de 8,5%, 0,5% ao mês + TR, isenta de IR; consultado em 01/01/2027)",
+      "https://borainvestir.b3.com.br/glossario/tabela-regressiva-do-imposto-de-renda/ (tabela regressiva do IR na renda fixa: 17,5% de 361 a 720 dias; consultado em 01/01/2027)",
+      "https://borainvestir.b3.com.br/colunistas/professor-mira/o-que-muda-no-fgc-a-partir-de-2026-e-como-isso-afeta-seus-investimentos/ (FGC: R$ 250 mil por CPF por instituição, cobre poupança e CDB; consultado em 01/01/2027)"
+    ],
+    "historia": "Steady tem R$ 10 mil pra deixar 1 ano e escolhe a poupança porque não tem imposto; vê que vira R$ 10.824; compara com um CDB simples a 100% do CDI; o CDB tem IR de 17,5%, e mesmo assim sobram R$ 1.126; cerca de R$ 300 a mais; aprende a comparar o que sobra depois do imposto",
+    "gancho_molde": "erro de quem investe (ou vai começar)",
+    "gancho_alternativas": [
+      "Poupança não tem imposto. Então rende mais?",
+      "Sem imposto. E rendeu menos."
+    ]
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Educação Financeira",
+      "title": "Escolheu poupança porque<br>não tem imposto?",
+      "sub": "R$ 10 mil por 1 ano: a conta<br>que quase ninguém faz.",
+      "category": "mito"
+    },
+    {
+      "type": "inner",
+      "tag": "1 de 5 — A poupança",
+      "big": "0,5% ao mês",
+      "sub": "Mais a TR",
+      "bullets": [
+        "Regra com os juros de hoje",
+        "TR: uma correção pequena",
+        "Sem imposto de renda"
+      ],
+      "quote": "Parece ótimo."
+    },
+    {
+      "type": "inner",
+      "tag": "2 de 5 — Em 1 ano",
+      "big": "R$ 824",
+      "sub": "Poupança, R$ 10 mil",
+      "bullets": [
+        "R$ 10 mil viram R$ 10.824",
+        "TR de 1,95% em 12 meses",
+        "Exemplo hipotético"
+      ],
+      "quote": "Sem imposto nenhum."
+    },
+    {
+      "type": "inner",
+      "tag": "3 de 5 — O CDB",
+      "big": "R$ 1.126",
+      "sub": "CDB simples, depois do IR",
+      "bullets": [
+        "100% do CDI: 13,65% ao ano",
+        "Rendimento bruto: R$ 1.365",
+        "IR de 17,5% em 1 ano: −R$ 239"
+      ],
+      "quote": "Mesmo pagando imposto."
+    },
+    {
+      "type": "inner",
+      "tag": "4 de 5 — A pegadinha",
+      "big": "+R$ 300",
+      "sub": "No mesmo ano",
+      "bullets": [
+        "Poupança: R$ 824",
+        "CDB simples: R$ 1.126",
+        "Sem imposto não é render mais"
+      ],
+      "quote": "A poupança começa<br>rendendo menos."
+    },
+    {
+      "type": "inner",
+      "tag": "5 de 5 — A regra",
+      "big": "Depois do IR",
+      "sub": "Compare o que sobra",
+      "bullets": [
+        "Olhe o rendimento líquido",
+        "Não a fama de isento",
+        "Refaça quando os juros mudarem"
+      ],
+      "cta": "💬 <b>Comenta aqui embaixo:</b><br>achava que sem imposto<br>rendia mais? Sim ou não"
+    }
+  ],
+  "story": {
+    "pontos": [
+      "Sem imposto não é render mais",
+      "Poupança: R$ 824 em 1 ano",
+      "CDB: R$ 1.126 depois do IR"
+    ]
+  }
+}

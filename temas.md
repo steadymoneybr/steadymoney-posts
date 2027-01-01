@@ -118,7 +118,7 @@ Ao criar tema novo, siga a skill `.claude/skills/pauta/SKILL.md` (as 5 perguntas
 | 76 | [L3] Ligaram oferecendo "portabilidade" da sua previdência com taxa menor e pediram o código do SMS. Golpe? (pegadinha: portabilidade se pede na instituição de destino; código é a chave da conta) | Previdência Privada | golpe | substituído 29/12/2026 (complicado demais; ver temas 77+) |
 | 77 | [L1] R$ 1.000 no CDB rendem quanto por mês? (ideia: é menos do que parece, e tudo bem; conferir o CDI no dia) | Renda Fixa | conceito | pendente |
 | 78 | [L1] Caixinha do banco é investimento? (ideia: por trás quase sempre tem um CDB; o que importa é quanto ela rende) | Renda Fixa | mito | pendente |
-| 79 | [L1] R$ 10 mil na poupança por 1 ano: quanto vira? (ideia: rende menos que um CDB simples, mesmo sem imposto) | Renda Fixa | mito | reservado para 01/01/2027 |
+| 79 | [L1] R$ 10 mil na poupança por 1 ano: quanto vira? (ideia: rende menos que um CDB simples, mesmo sem imposto) | Renda Fixa | mito | publicado 2027-01-01 |
 | 80 | [L1] Quanto precisa investir pra ganhar R$ 1.000 por mês? (ideia: uma conta só, com a taxa de hoje) | Finanças Avançado | conceito | publicado 2026-12-31 |
 | 81 | [L1] Dividendo é dinheiro de graça? (ideia: no dia seguinte a ação cai mais ou menos o mesmo valor) | Como Comprar uma Ação na B3 | mito | pendente |
 | 82 | [L1] R$ 200 por mês durante 10 anos viram quanto? (ideia: o tempo trabalha mais que o valor) | Finanças Avançado | conceito | pendente |

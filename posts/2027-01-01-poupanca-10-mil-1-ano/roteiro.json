@@ -1,0 +1,564 @@
+{
+  "titulo": "Escolheu poupança porque não tem imposto?",
+  "category": "mito",
+  "tag": "Educação Financeira",
+  "legenda": {
+    "estilo": "karaoke",
+    "palavras": 3
+  },
+  "velocidade_fala": 0.9,
+  "ficha": {
+    "formato": "explicativo",
+    "linha": "L1",
+    "decisao": "O Steady vai deixar R$ 10 mil parados por 1 ano e acha que a poupança é a melhor escolha porque não tem imposto de renda",
+    "pegadinha": "Sem imposto não quer dizer que rende mais: um CDB simples a 100% do CDI, mesmo pagando 17,5% de IR, deixa cerca de R$ 300 a mais no mesmo ano",
+    "valor_exemplo": "Hipotético, R$ 10 mil por 12 meses, taxas de hoje mantidas o ano todo. Poupança: 0,5% ao mês + TR (regra com Selic acima de 8,5%; Selic 13,75%), TR de 1,95% em 12 meses → 1,005^12 x 1,0195 − 1 = 8,24% → R$ 824, isento de IR → R$ 10.824. CDB a 100% do CDI, CDI de 13,65% ao ano (30/12/2026): rendimento bruto R$ 1.365; IR de 17,5% (de 361 a 720 dias) = R$ 239; líquido R$ 1.126 → R$ 11.126. Diferença: R$ 302 (cerca de R$ 300). Empate: o CDB precisaria render só cerca de 73% do CDI para empatar com a poupança",
+    "quem_perde": "O Steady: deixa cerca de R$ 300 na mesa em 1 ano com R$ 10 mil parados na poupança, comparando com um CDB simples",
+    "conta_visual": "Contador R$ 10.000 → R$ 10.824 (poupança); cards rendimento R$ 1.365 → IR −R$ 239 com dinheiro saindo; contador R$ 10.000 → R$ 11.126 (CDB); barras R$ 824 x R$ 1.126 com coroa no CDB; selo +R$ 300",
+    "regra": "Compare o que sobra depois do imposto, não a fama de 'sem imposto'.",
+    "frase_compartilhavel": "Sem imposto não quer dizer que rende mais.",
+    "pergunta_final": "Você também achava que sem imposto rendia mais? Comenta sim ou não",
+    "fontes": [
+      "https://captario.com.br/indicadores/tr (TR de dezembro/2026: 0,1705% no mês e 1,95% em 12 meses; consultado em 01/01/2027)",
+      "https://brapi.dev/mercado/indicadores/cdi (CDI 13,65% a.a. em 30/12/2026; consultado em 01/01/2027)",
+      "https://rankia.com.br/copom-mantem-selic-13-75-dezembro-2026/ (Selic 13,75% mantida pelo Copom em dezembro/2026; consultado em 01/01/2027)",
+      "https://www.infinitepay.io/blog/quanto-rende-1-milhao-na-poupanca (regra da poupança: com Selic acima de 8,5%, 0,5% ao mês + TR, isenta de IR; consultado em 01/01/2027)",
+      "https://borainvestir.b3.com.br/glossario/tabela-regressiva-do-imposto-de-renda/ (tabela regressiva do IR na renda fixa: 17,5% de 361 a 720 dias; consultado em 01/01/2027)",
+      "https://borainvestir.b3.com.br/colunistas/professor-mira/o-que-muda-no-fgc-a-partir-de-2026-e-como-isso-afeta-seus-investimentos/ (FGC: R$ 250 mil por CPF por instituição, cobre poupança e CDB; consultado em 01/01/2027)"
+    ],
+    "historia": "Steady tem R$ 10 mil pra deixar 1 ano e escolhe a poupança porque não tem imposto; vê que vira R$ 10.824; compara com um CDB simples a 100% do CDI; o CDB tem IR de 17,5%, e mesmo assim sobram R$ 1.126; cerca de R$ 300 a mais; aprende a comparar o que sobra depois do imposto",
+    "gancho_molde": "erro de quem investe (ou vai começar)",
+    "gancho_alternativas": [
+      "Poupança não tem imposto. Então rende mais?",
+      "Sem imposto. E rendeu menos."
+    ]
+  },
+  "cenas": [
+    {
+      "fala": "Escolheu a poupança porque *não tem imposto*? Olha a conta com *dez mil reais*.",
+      "pausa": 0.1,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Escolheu poupança porque não tem imposto?"
+        },
+        {
+          "tipo": "cards",
+          "id": "gancho",
+          "y": 620,
+          "meio": "→",
+          "itens": [
+            {
+              "rotulo": "HOJE",
+              "valor": "R$ 10 mil",
+              "cor": "gold"
+            },
+            {
+              "rotulo": "EM 1 ANO",
+              "valor": "R$ ???",
+              "cor": "navy"
+            }
+          ]
+        },
+        {
+          "tipo": "steady",
+          "pose": "P37",
+          "x": 540,
+          "base": 1190,
+          "altura": 340
+        }
+      ]
+    },
+    {
+      "fala": "O Steady pensou igual. Só que deixou *dinheiro na mesa*.",
+      "pausa": 0.1,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Escolheu poupança porque não tem imposto?"
+        },
+        {
+          "tipo": "cards",
+          "id": "gancho",
+          "y": 620,
+          "meio": "→",
+          "itens": [
+            {
+              "rotulo": "HOJE",
+              "valor": "R$ 10 mil",
+              "cor": "gold"
+            },
+            {
+              "rotulo": "EM 1 ANO",
+              "valor": "R$ ???",
+              "cor": "navy"
+            }
+          ]
+        },
+        {
+          "tipo": "selo",
+          "texto": "Sem imposto!",
+          "cor": "verde",
+          "x": 760,
+          "y": 960,
+          "em": 2
+        },
+        {
+          "tipo": "steady",
+          "pose": "P18",
+          "x": 300,
+          "base": 1190,
+          "altura": 320
+        }
+      ]
+    },
+    {
+      "fala": "A poupança rende *meio por cento ao mês*, mais a TR, uma correção pequena.",
+      "pausa": 0.1,
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Quanto a poupança rende"
+        },
+        {
+          "tipo": "texto",
+          "texto": "0,5% ao mês",
+          "tamanho": 120,
+          "cor": "gold",
+          "y": 540,
+          "em": 3
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "+ TR (Taxa Referencial): correção pequena",
+          "x": 540,
+          "y": 760,
+          "cor": "gold",
+          "alvo": [
+            540,
+            620
+          ],
+          "em": 8
+        },
+        {
+          "tipo": "steady",
+          "pose": "P12",
+          "x": 540,
+          "base": 1190,
+          "altura": 300
+        }
+      ]
+    },
+    {
+      "fala": "Em um ano, *oitocentos e vinte e quatro reais*. Sem imposto nenhum.",
+      "pausa": 0.4,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Poupança em 1 ano"
+        },
+        {
+          "tipo": "contador",
+          "id": "poup",
+          "de": 10000,
+          "ate": 10824,
+          "prefixo": "R$ ",
+          "rotulo": "poupança, em 1 ano",
+          "x": 540,
+          "y": 620,
+          "tamanho": 130,
+          "conta_em": 3
+        },
+        {
+          "tipo": "texto",
+          "texto": "Exemplo hipotético: taxas de hoje por 1 ano",
+          "tamanho": 44,
+          "cor": "navy",
+          "y": 820
+        },
+        {
+          "tipo": "steady",
+          "pose": "P07",
+          "x": 880,
+          "base": 1190,
+          "altura": 220,
+          "em": 3,
+          "anim": "pula"
+        }
+      ]
+    },
+    {
+      "fala": "Só que ele comparou com um *CDB simples*: você empresta pro banco e recebe juros.",
+      "pausa": 0.1,
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "A comparação"
+        },
+        {
+          "tipo": "cards",
+          "id": "lados",
+          "y": 620,
+          "meio": "x",
+          "itens": [
+            {
+              "rotulo": "POUPANÇA",
+              "valor": "R$ 10 mil",
+              "cor": "navy"
+            },
+            {
+              "rotulo": "CDB SIMPLES",
+              "valor": "R$ 10 mil",
+              "cor": "gold",
+              "em": 6
+            }
+          ]
+        },
+        {
+          "tipo": "steady",
+          "pose": "P28",
+          "x": 540,
+          "base": 1190,
+          "altura": 300
+        }
+      ]
+    },
+    {
+      "fala": "Ele rende *cem por cento do CDI*, a taxa-base: hoje, *treze vírgula sessenta e cinco* ao ano.",
+      "pausa": 0.1,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Quanto o CDB rende"
+        },
+        {
+          "tipo": "texto",
+          "texto": "100% do CDI",
+          "tamanho": 110,
+          "cor": "gold",
+          "y": 520,
+          "em": 2
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "CDI: a taxa-base da renda fixa",
+          "x": 540,
+          "y": 700,
+          "cor": "gold",
+          "alvo": [
+            540,
+            580
+          ],
+          "em": 7
+        },
+        {
+          "tipo": "texto",
+          "texto": "Hoje: 13,65% ao ano",
+          "tamanho": 60,
+          "cor": "navy",
+          "y": 880,
+          "em": 9
+        },
+        {
+          "tipo": "steady",
+          "pose": "P12",
+          "x": 900,
+          "base": 1190,
+          "altura": 230
+        }
+      ]
+    },
+    {
+      "fala": "Mas o CDB tem *imposto de renda*: no resgate, dezessete e meio por cento só do rendimento, em um ano.",
+      "pausa": 0.2,
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "O imposto do CDB",
+          "cor": "vermelho"
+        },
+        {
+          "tipo": "cards",
+          "id": "ir",
+          "y": 620,
+          "meio": "→",
+          "itens": [
+            {
+              "rotulo": "RENDIMENTO",
+              "valor": "R$ 1.365",
+              "cor": "navy"
+            },
+            {
+              "rotulo": "IMPOSTO",
+              "valor": "−R$ 239",
+              "nota": "17,5%",
+              "cor": "vermelho",
+              "cor_valor": "vermelho",
+              "em": 4
+            }
+          ]
+        },
+        {
+          "tipo": "dinheiro",
+          "de": [
+            800,
+            960
+          ],
+          "para": [
+            980,
+            1150
+          ],
+          "img": "O03",
+          "some": true,
+          "em": 4
+        },
+        {
+          "tipo": "steady",
+          "pose": "P36",
+          "x": 240,
+          "base": 1190,
+          "altura": 300,
+          "anim": "treme"
+        }
+      ]
+    },
+    {
+      "fala": "Mesmo pagando imposto, sobram *mil cento e vinte e seis reais*.",
+      "pausa": 0.4,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "CDB em 1 ano, depois do imposto"
+        },
+        {
+          "tipo": "contador",
+          "id": "cdb",
+          "de": 10000,
+          "ate": 11126,
+          "prefixo": "R$ ",
+          "rotulo": "CDB, em 1 ano",
+          "x": 540,
+          "y": 620,
+          "tamanho": 130,
+          "conta_em": 3
+        },
+        {
+          "tipo": "steady",
+          "pose": "P14",
+          "x": 880,
+          "base": 1190,
+          "altura": 260,
+          "em": 4
+        }
+      ]
+    },
+    {
+      "fala": "Cerca de *trezentos reais a mais*, com o mesmo dinheiro.",
+      "pausa": 0.3,
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Rendimento em 1 ano"
+        },
+        {
+          "tipo": "barras",
+          "y": 1120,
+          "max": 1200,
+          "coroa": [
+            1
+          ],
+          "itens": [
+            {
+              "rotulo": "Poupança",
+              "valor": 824,
+              "texto": "R$ 824",
+              "cor": "vermelho"
+            },
+            {
+              "rotulo": "CDB simples",
+              "valor": 1126,
+              "texto": "R$ 1.126",
+              "cor": "verde"
+            }
+          ]
+        },
+        {
+          "tipo": "selo",
+          "texto": "+R$ 300",
+          "cor": "verde",
+          "x": 540,
+          "y": 420,
+          "em": 2,
+          "impacto": true
+        }
+      ]
+    },
+    {
+      "fala": "A pegadinha: *sem imposto* não quer dizer que rende mais. A poupança começa rendendo menos.",
+      "pausa": 0.1,
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "A pegadinha",
+          "cor": "vermelho"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Sem imposto\nnão é\nrender mais",
+          "tamanho": 76,
+          "cor": "navy",
+          "y": 470,
+          "em": 2
+        },
+        {
+          "tipo": "cards",
+          "id": "taxas",
+          "y": 900,
+          "meio": "x",
+          "itens": [
+            {
+              "rotulo": "POUPANÇA",
+              "valor": "8,2%",
+              "nota": "ao ano, sem IR",
+              "cor": "navy"
+            },
+            {
+              "rotulo": "CDB SIMPLES",
+              "valor": "13,65%",
+              "nota": "ao ano, antes do IR",
+              "cor": "gold"
+            }
+          ],
+          "em": 11
+        },
+        {
+          "tipo": "steady",
+          "pose": "P14",
+          "x": 170,
+          "base": 640,
+          "altura": 220,
+          "em": 4
+        }
+      ]
+    },
+    {
+      "fala": "A regra: compare o que *sobra depois do imposto*, não a fama de isento.",
+      "pausa": 0.1,
+      "corte": "lateral",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "A regra",
+          "cor": "gold"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Compare o que sobra\ndepois do imposto",
+          "tamanho": 80,
+          "cor": "navy",
+          "y": 600
+        },
+        {
+          "tipo": "destaque",
+          "x": 540,
+          "y": 650,
+          "largura": 800,
+          "altura": 120,
+          "cor": "gold",
+          "em": 4
+        },
+        {
+          "tipo": "steady",
+          "pose": "P09",
+          "x": 540,
+          "base": 1190,
+          "altura": 300,
+          "em": 1
+        }
+      ]
+    },
+    {
+      "fala": "Então, poupança só porque *não tem imposto*? Deixa uns *trezentos reais* na mesa.",
+      "pausa": 0.1,
+      "corte": "zoom",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Escolheu poupança porque não tem imposto?"
+        },
+        {
+          "tipo": "cards",
+          "id": "gancho2",
+          "y": 620,
+          "meio": "x",
+          "itens": [
+            {
+              "rotulo": "POUPANÇA",
+              "valor": "R$ 10.824",
+              "nota": "em 1 ano",
+              "cor": "navy"
+            },
+            {
+              "rotulo": "CDB SIMPLES",
+              "valor": "R$ 11.126",
+              "nota": "em 1 ano, depois do IR",
+              "cor": "verde",
+              "em": 6
+            }
+          ]
+        },
+        {
+          "tipo": "steady",
+          "pose": "P10",
+          "x": 540,
+          "base": 1190,
+          "altura": 320
+        }
+      ]
+    },
+    {
+      "fala": "Você também achava que sem imposto rendia mais? Comenta *sim* ou *não*.",
+      "visual": [
+        {
+          "tipo": "faixa",
+          "texto": "Escolheu poupança porque não tem imposto?"
+        },
+        {
+          "tipo": "selo",
+          "texto": "Sim ou não?",
+          "cor": "vermelho",
+          "x": 540,
+          "y": 640,
+          "impacto": true,
+          "em": 4
+        },
+        {
+          "tipo": "steady",
+          "pose": "P04",
+          "x": 540,
+          "base": 1190,
+          "altura": 320
+        }
+      ]
+    },
+    {
+      "fala": "Segue a Steady Money.",
+      "visual": [
+        {
+          "tipo": "marca",
+          "y": 560
+        },
+        {
+          "tipo": "steady",
+          "pose": "P30",
+          "altura": 330,
+          "base": 1180
+        }
+      ]
+    }
+  ]
+}
