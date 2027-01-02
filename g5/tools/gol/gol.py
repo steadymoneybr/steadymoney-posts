@@ -98,7 +98,7 @@ def c_corrida(c,t,cn):
         gap=lerp(3.1,1.0,sm(tt/k0)); k=sm((t-ev+.4)/.35); esc=pose(hr=78,hl=50,kr=5,kl=75,ar=-50,al=-30,br=40,bl=50,er=20,el=20,lean=-48)
         vy=(-47+6*min(tt,k0))-gap+.75*k+1.1*out((t-ev)/.7); it.append(((-5.35,vy),-4,mix(correr(ph+1.4,1.1,20),esc,k),o,{}))
         if fim=='drible': E_.lift+=.45*math.sin(math.pi*cl((t-ev+.25)/.5))
-    it.append(((-5,ey),0,E_,q,{}))
+    it.append(((-5,ey),0,E_,q,{'num':cn['num']} if cn.get('num') else {}))
     for dx,dy,tm,p in((-9,4,o,0),(-12,-3.4,q,2),(-15,9,o,4),(-10,-8,o,1),(-17,2.5,q,3)): it.append(((dx-3,-47+5.6*tt+dy),0,correr(ph*.95+p,.9),tm,{}))
     solta=fim=='falta' and t>=ev; by=y+.9+5.5*out((t-ev)/1.6) if solta else y+.85+.35*math.sin(ph*.5)
     desenha(c,cam,it); pos=(-5.05,by,.16+(0 if solta else .07*abs(math.sin(ph*.5)))); sombra(c,cam,pos[0],pos[1],.2); bola(c,cam,pos,-by*3)

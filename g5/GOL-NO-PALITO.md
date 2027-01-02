@@ -6,8 +6,8 @@ Este arquivo prevalece sobre o `G5.md` e o `REVISAO-G5.md` no que for diferente 
 ## Calendário: dia sim, dia não (Vini, 01/01/2027)
 Gol sai em dias alternados, contando de 02/01/2027: 02, 04, 06, 08, 10/01... A conta atravessa a virada do mês. Para saber se uma data é dia de gol:
 `python3 -c "from datetime import date as d; print('GOL' if (d.fromisoformat('AAAA-MM-DD')-d(2027,1,2)).days%2==0 else 'INTERVALO')"`
-- **Dia de intervalo:** não sai gol nem vídeo de texto no lugar. Fica vazio até o Vini aprovar o conteúdo desses dias.
-- Na noite antes de um dia de intervalo, a tarefa repõe o estoque (1 gol por noite, até ter 3).
+- **Dia de intervalo:** sai "3 verdades e 1 mentira" (`g5/VERDADES.md`, desde 03/01/2027), nunca vídeo de texto.
+- O estoque é reposto nas noites em que o post de amanhã já está agendado, ou depois dele pronto, se sobrar tempo (1 gol por noite, até ter 3).
 - Já agendados: Pet (02/01), Carlos Alberto 1970 (04/01), Gabigol 2019 (06/01), Ronaldinho 2002 (08/01). O próximo gol novo é o de 10/01.
 
 ## Escolher o gol
@@ -55,7 +55,7 @@ Ordem que funciona: gancho em movimento → o que estava em jogo → a jogada �
 
 ## Estoque
 `g5/estoque/<slug>/` guarda gols prontos e **já aprovados pelo Marcelo**, para o dia em que o novo não ficar bom a tempo. Meta: 3.
-- Usou um? Mova a pasta para `g5/posts/AAAA-MM-DD-slug/`, registre em `curiosidades.md`, avise o Vini em 1 linha e reponha na próxima noite de intervalo.
+- Usou um? Mova a pasta para `g5/posts/AAAA-MM-DD-slug/`, registre em `curiosidades.md`, avise o Vini em 1 linha e reponha assim que sobrar uma noite.
 - Só entra no estoque o que tem APROVADO. Use primeiro o mais antigo.
 
 ## O que o Marcelo confere

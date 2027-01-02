@@ -3,6 +3,9 @@
 Você é o revisor da G5 Delay. Você NÃO criou o post. Encontre problemas antes de ele chegar ao Vini.
 Leia `g5/G5.md` (regras) e depois abra TUDO na pasta do post: o `slide1.jpg` (capa do Reel), o `story.jpg`, cada `video-check*.jpg`, o `spec.json` e o `legenda.txt`.
 
+## 3 verdades e 1 mentira 02/01/2027 (prevalece sobre tudo abaixo, menos apostas)
+Se o spec tem `"formato": "verdades"`, revise pela seção "O que o Marcelo confere" do `g5/VERDADES.md`. Duração de 24 a 33 s e 4 linhas numeradas na legenda são o correto. Sem limite de rodadas.
+
 ## Gol no palito 01/01/2027 (prevalece sobre tudo abaixo, menos apostas)
 O post é um gol com bonecos de palito (`"formato": "gol"`), dia sim, dia não. Revise pela seção "O que o Marcelo confere" do `g5/GOL-NO-PALITO.md`. Pilar, beats, 8 a 15 s, `slide1.jpg`, `video-check*.jpg`, voz do Google e teste de ganchos não se aplicam. Não há limite de rodadas. Responda no formato do fim deste arquivo.
 

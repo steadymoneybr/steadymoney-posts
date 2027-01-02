@@ -1,0 +1,293 @@
+{
+ "formato": "verdades",
+ "pilar": "3 VERDADES E 1 MENTIRA",
+ "craque": "Romário",
+ "numero": "11",
+ "escala": 0.88,
+ "cabelo": "curto",
+ "mentira": 3,
+ "source": "FIFA / Trivela (Suécia 1994) / Museum of Jerseys (uniforme) / Wikipedia / FourFourTwo (Adelaide United) / JB / Diário do Grande ABC / Gazeta do Povo (América 2009) / Lance / NetVasco (gol mil)",
+ "rotulos": [
+  "CABEÇADA",
+  "AUSTRÁLIA",
+  "BICICLETA",
+  "AMÉRICA"
+ ],
+ "kits": {
+  "brasil": {
+   "padrao": "gola",
+   "cores": [
+    "#FFD91A",
+    "#0E9B4A"
+   ],
+   "calcao": "#1746C4",
+   "meiao": "#FFFFFF",
+   "torcida": [
+    "#FFD91A",
+    "#0E9B4A"
+   ],
+   "arquibancada": "#0b5a33",
+   "numero": "#0E7A3B",
+   "borda_numero": "#FFD91A"
+  },
+  "brasil_azul": {
+   "padrao": "gola",
+   "cores": [
+    "#1746C4",
+    "#FFFFFF"
+   ],
+   "calcao": "#1746C4",
+   "meiao": "#FFFFFF",
+   "torcida": [
+    "#FFD91A",
+    "#0E9B4A"
+   ],
+   "arquibancada": "#0b5a33"
+  },
+  "suecia": {
+   "padrao": "faixa_peito",
+   "cores": [
+    "#FFFFFF",
+    "#1746C4",
+    "#FFD91A"
+   ],
+   "calcao": "#1746C4",
+   "meiao": "#FFFFFF",
+   "torcida": [
+    "#FFD91A",
+    "#1746C4"
+   ],
+   "arquibancada": "#123a7a",
+   "manga": "#FFFFFF"
+  },
+  "adelaide": {
+   "padrao": "lisa",
+   "cores": [
+    "#D7141A"
+   ],
+   "calcao": "#D7141A",
+   "meiao": "#D7141A",
+   "torcida": [
+    "#D7141A",
+    "#FFFFFF"
+   ],
+   "arquibancada": "#3b4048"
+  },
+  "vasco": {
+   "padrao": "faixa_diagonal",
+   "cores": [
+    "#FFFFFF",
+    "#111417"
+   ],
+   "calcao": "#111417",
+   "meiao": "#FFFFFF",
+   "torcida": [
+    "#111417",
+    "#FFFFFF"
+   ],
+   "arquibancada": "#2b2f36",
+   "numero": "#D7141A",
+   "borda_numero": "#FFFFFF"
+  },
+  "sport": {
+   "padrao": "faixas_h",
+   "cores": [
+    "#D7141A",
+    "#111417"
+   ],
+   "calcao": "#111417",
+   "meiao": "#111417",
+   "torcida": [
+    "#D7141A",
+    "#111417"
+   ],
+   "arquibancada": "#3a0d10"
+  },
+  "america": {
+   "padrao": "gola",
+   "cores": [
+    "#D7141A",
+    "#FFFFFF"
+   ],
+   "calcao": "#FFFFFF",
+   "meiao": "#D7141A",
+   "torcida": [
+    "#D7141A",
+    "#FFFFFF"
+   ],
+   "arquibancada": "#5d0c10"
+  }
+ },
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "arena": [
+    "brasil",
+    "suecia"
+   ],
+   "titulo": [
+    [
+     "1 HISTÓRIA",
+     250
+    ],
+    [
+     "DO ROMÁRIO É MENTIRA",
+     150
+    ]
+   ],
+   "fala": "Uma dessas histórias do Romário é mentira. Descobre qual!"
+  },
+  {
+   "tipo": "cabecada",
+   "arena": [
+    "brasil_azul",
+    "suecia"
+   ],
+   "titulo": [
+    [
+     "DE CABEÇA",
+     210
+    ],
+    [
+     "ENTRE OS GIGANTES",
+     140
+    ]
+   ],
+   "fala": "Um: gol de cabeça no meio dos gigantes da Suécia, na semifinal da Copa."
+  },
+  {
+   "tipo": "deserto",
+   "arena": [
+    "adelaide",
+    "adelaide"
+   ],
+   "titulo": [
+    [
+     "JOGOU NA",
+     150
+    ],
+    [
+     "AUSTRÁLIA",
+     210
+    ]
+   ],
+   "fala": "Dois: ele já foi jogador de time da Austrália."
+  },
+  {
+   "tipo": "bicicleta",
+   "arena": [
+    "vasco",
+    "sport"
+   ],
+   "titulo": [
+    [
+     "O GOL MIL",
+     210
+    ],
+    [
+     "FOI DE BICICLETA",
+     150
+    ]
+   ],
+   "fala": "Três: o gol mil da carreira dele foi de bicicleta."
+  },
+  {
+   "tipo": "entrada",
+   "arena": [
+    "america",
+    "america"
+   ],
+   "chuva": true,
+   "titulo": [
+    [
+     "VOLTOU AOS 43",
+     190
+    ],
+    [
+     "POR PROMESSA AO PAI",
+     140
+    ]
+   ],
+   "titulo2": [
+    [
+     "E FOI CAMPEÃO!",
+     210
+    ],
+    [
+     "DA SEGUNDONA DO RIO",
+     140
+    ]
+   ],
+   "fala": "Quatro: aos quarenta e três anos, voltou a jogar por uma promessa ao pai. E foi campeão!"
+  },
+  {
+   "tipo": "conta",
+   "titulo": [
+    [
+     "QUAL É A MENTIRA?",
+     190
+    ]
+   ],
+   "fala": "E aí, qual delas é a mentira?"
+  },
+  {
+   "tipo": "mentira",
+   "fala": "Era a bicicleta do gol mil!"
+  },
+  {
+   "tipo": "chute",
+   "modo": "penalti",
+   "arena": [
+    "vasco",
+    "sport"
+   ],
+   "de": [
+    0,
+    -11
+   ],
+   "alvo": [
+    2.5,
+    0.75
+   ],
+   "altura": 0.15,
+   "goleiro": "pula",
+   "goleiro_x": 0,
+   "goleiro_erra": true,
+   "titulo": [
+    [
+     "FOI DE PÊNALTI",
+     200
+    ],
+    [
+     "AOS 41 ANOS",
+     150
+    ]
+   ],
+   "titulo_gol": [
+    [
+     "GOL MIL!",
+     300
+    ]
+   ],
+   "fala": "O gol mil foi de pênalti, aos quarenta e um anos."
+  },
+  {
+   "tipo": "fim",
+   "arena": [
+    "vasco",
+    "sport"
+   ],
+   "titulo": [
+    [
+     "ACERTOU",
+     230
+    ],
+    [
+     "OU ERROU?",
+     230
+    ]
+   ],
+   "fala": "E você, acertou ou errou?"
+  }
+ ]
+}

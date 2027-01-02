@@ -47,6 +47,7 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 | 2027-01-04 | [GOL NO PALITO] Carlos Alberto, Brasil 4x1 Itália, final da Copa de 1970 | Folha PE / Gazeta SP / Trivela / FourFourTwo / FIFA |
 | 2027-01-06 | [GOL NO PALITO] Gabigol (2º), Flamengo 2x1 River Plate, final da Libertadores 2019 | Trivela / ESPN / O Povo / Goal |
 | 2027-01-08 | [GOL NO PALITO] Ronaldinho, Brasil 2x1 Inglaterra, Copa 2002 | FIFA / Fox Sports / Trivela / Goal / Itatiaia |
+| 2027-01-03 | [3 VERDADES E 1 MENTIRA] Romário (mentira na posição 3): cabeçada entre os zagueiros da Suécia, semi da Copa de 1994; Adelaide United, da Austrália, em 2006; voltou aos 43 pelo América-RJ em 2009 por promessa ao pai, campeão da 2ª divisão do Rio; mentira: gol mil de bicicleta (foi de pênalti, aos 41) | FIFA, Trivela, Wikipedia, FourFourTwo, JB, Diário do Grande ABC, Gazeta do Povo, Lance, NetVasco |
 
 ## Banco de ideias (confirmar os números antes de usar)
 - A Copa de 1950 não teve final (quadrangular) e o Maracanazo (já pronta em g5/exemplo-curiosidade/)
@@ -69,3 +70,6 @@ Registro do que já foi postado (não repetir) e banco de ideias. Toda curiosida
 - Jogada e chute: Pelé na final de 1958; Ronaldo na final de 2002; Bebeto x Holanda (1994); Adriano x Argentina (Copa América de 2004); Nelinho x Itália (1978)
 - Cabeça, bicicleta, barriga: Renato Gaúcho, Fla-Flu de 1995 (barriga: só se o desenho der conta); Rivaldo, Barcelona x Valencia (2001); gols decisivos de clubes grandes
 - Clubes: Paulinho, Corinthians x Vasco (2012); Adriano Gabiru, Inter x Barcelona (2006); Raí, São Paulo x Barcelona (1992); Deyverson, Palmeiras x Flamengo (2021)
+
+## Craques para o "3 verdades e 1 mentira" (confirmar os fatos em 2 fontes; ver g5/VERDADES.md)
+- Ronaldinho, Ronaldo, Pelé, Garrincha, Zico, Neymar, Adriano, Edmundo, Rivaldo, Roberto Carlos, Kaká, Sócrates, Taffarel, Rogério Ceni, Cafu, Gabigol, Túlio Maravilha, Renato Gaúcho, Marta
