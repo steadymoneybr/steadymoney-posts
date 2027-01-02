@@ -21,7 +21,7 @@ Gancho, pauta e espinha do roteiro de **todos** os formatos seguem as skills em 
 
 - Gancho com o número de itens e a perda: "3 ciladas da caixinha que fazem você ganhar menos", "4 sinais de que aquele investimento é golpe".
 - 3 a 5 itens; cada item = 1 cena com `lista` (o item novo entrando com `em`) + um elemento visual do item (personagem, `celular`, `dinheiro`, numero). Uma conta rápida em pelo menos um item.
-- Fechamento: "o item que mais pega gente" (a pegadinha) + regra salvável + pergunta de experiência ("Qual desses já pegou você? Comenta o número").
+- Fechamento: "o item que mais pega gente" (a pegadinha) + regra salvável + pergunta de experiência ("Qual desses já pegou você? Comenta o número"). Se a lista tiver uma conta em reais como conteúdo principal, a `marca` usa o final dos vídeos de conta (CLAUDE.md).
 - 30 a 50 s, mesmo gerador (`tools/explicativo.py`), legenda no padrão do EXPLICATIVO.md com os itens numerados em "📌 RESUMINDO".
 
 ## 3. Rodízio padrão (quando o PLANO.md não tiver linha para hoje)

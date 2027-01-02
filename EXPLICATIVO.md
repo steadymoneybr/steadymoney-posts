@@ -81,7 +81,7 @@ Cada cena tem `fala` (o que o narrador diz; vira a legenda na tela) e `visual` (
 5. **A regra (1 cena):** o empate ou o critério ("acima de 86%, a LCI ganha") com `medidor`, `linhas` ou `numero`.
 6. **O cuidado (1 cena):** a pegadinha (carência, marcação a mercado, IOF, FGC) com o Steady.
 7. **Pergunta (1 cena):** volta para a tela do gancho (mesmos cartões = loop) e pede **um comentário de 1 palavra** ("Comenta CDB ou LCI").
-8. **Fechamento:** `marca` + Steady P10, fala "Segue a Steady Money pra aprender mais."
+8. **Fechamento:** `marca` + Steady P10, fala "Segue a Steady Money pra aprender mais." — em vídeo de conta, "Toda semana o Steady faz uma conta dessas. Segue pra ver a próxima." (ver "Final dos vídeos de conta" no CLAUDE.md).
 
 **Melhores temas para esse formato:** confronto com números (A x B: qual rende/custa mais?), "vale a pena?" (à vista com desconto x parcelado, consórcio x financiamento, alugar x financiar), "quanto custa de verdade?" (rotativo, cheque especial, taxa de administração) e mito com conta. Golpe só quando dá para mostrar a conta (pirâmide prometendo X% ao mês).
 

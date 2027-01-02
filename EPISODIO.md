@@ -28,7 +28,7 @@ Este arquivo **manda na narrativa** (estrutura, gancho, personagens, pegadinha, 
 | 25–40 s | **A pegadinha** | Revela a taxa, o imposto, o prazo, a garantia, o risco ou a regra escondida. Pausa visual curta antes (`min` na cena). | `selo` PEGADINHA, personagem detetive/assustado, tela nova. |
 | 40–55 s | **Conta visual** | Mesmo valor e mesmo prazo nos dois lados, com premissa falada (taxa, prazo, bruto ou líquido). O dinheiro entra, sai, é taxado, fica preso ou é devolvido. | `barras` com coroa, `numero` correndo, `dinheiro` mudando de lugar, cards "arrisca x ganha". |
 | 55–68 s | **Regra prática** | Uma frase que dá pra lembrar e salvar + checklist de até 3 itens. | `lista` (✓) + personagem com P09 (ideia). |
-| 68–75 s | **Conversa + marca** | Pergunta de experiência real de quem investe, respondida com 1 palavra, voltando à tela do gancho (loop). Depois `marca`. | Mesma tela da cena 1 (loop), depois `marca` + personagem acenando. |
+| 68–75 s | **Conversa + marca** | Pergunta de experiência real de quem investe, respondida com 1 palavra, voltando à tela do gancho (loop). Depois `marca` (em vídeo de conta, a fala da `marca` é "Toda semana o Steady faz uma conta dessas. Segue pra ver a próxima.", ver CLAUDE.md). | Mesma tela da cena 1 (loop), depois `marca` + personagem acenando. |
 
 Regras narrativas (todas obrigatórias):
 1. **Um episódio, uma decisão, uma pegadinha.** Se tiver duas pegadinhas, é dois episódios.

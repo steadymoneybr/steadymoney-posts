@@ -71,3 +71,4 @@ Todo vídeo conta a história do **Steady**, o personagem da marca (Vini, 29/12/
 2. Tire o som e passe os quadros de 2 em 2 s: a história se entende pela tela?
 3. A última fala responde exatamente a pergunta do gancho?
 4. A regra salvável cabe num print?
+5. Se é vídeo de conta, a última cena usa o final "Toda semana o Steady faz uma conta dessas. Segue pra ver a próxima." e a ficha tem `final_seguir` (CLAUDE.md).
