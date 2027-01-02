@@ -1,0 +1,625 @@
+{
+ "titulo": "Rendeu R$ 100. Ficou com R$ 4.",
+ "category": "mito",
+ "tag": "Educação Financeira",
+ "ficha": {
+  "formato": "lista",
+  "decisao": "Resgatar (ou aplicar sabendo que vai resgatar) um CDB de liquidez diária antes de completar 30 dias",
+  "pegadinha": "Liquidez diária quer dizer que dá pra tirar a qualquer dia, não que sai de graça: antes do 30º dia o IOF leva parte do rendimento (no dia 1, 96%). De cada R$ 100 rendidos, sobram R$ 4",
+  "valor_exemplo": "Exemplo hipotético: para cada R$ 100 de rendimento, o IOF leva R$ 96 no resgate do dia 1 (96%), R$ 50 no dia 15 (50%) e R$ 0 a partir do dia 30 (0%). Valores antes do IR, que vem depois sobre o que sobrar (22,5% até 180 dias: dia 1 sobram R$ 3,10; dia 15, R$ 38,75; dia 30, R$ 77,50). O valor aplicado não é tocado pelo IOF",
+  "quem_perde": "Quem aplica no CDB de liquidez diária e tira em poucos dias achando que o rendimento vem inteiro",
+  "conta_visual": "Cards RENDEU R$ 100 / IOF R$ 96 / SOBRA R$ 4; linha do IOF caindo de 96% no dia 1 a 0% no dia 30; contador de R$ 100 caindo; lista com dia 30, dia 15 e dia 1 se preenchendo no topo",
+  "regra": "Antes de resgatar, conte os dias desde a aplicação: com 30 dias ou mais, não tem IOF",
+  "frase_compartilhavel": "Liquidez diária não é resgate grátis.",
+  "pergunta_final": "Você já tirou do CDB antes de 30 dias? Comenta SIM ou NÃO",
+  "fontes": [
+   "Decreto nº 6.306/2007 (Regulamento do IOF), tabela regressiva do IOF sobre rendimentos de resgates em menos de 30 dias: dia 1 96%, dia 15 50%, dia 29 3%, dia 30 0%; IOF só sobre o rendimento",
+   "https://www.infinitepay.io/blog/iof-cdb (tabela: dia 1 96%, dia 10 66%, dia 15 50%, dia 20 33%, dia 29 3%, dia 30 0%; IOF só sobre o rendimento, nunca sobre o valor aplicado; cita o Decreto 6.306/2007; atualizado em 30/11/2026; consultado em 02/01/2027)",
+   "https://cesconbarrieu.com.br/lei-no-15-588-2026-principais-pontos-tributarios-do-pacote-de-ajuste-fiscal-tributacao-de-titulos-isentos-cide-digital-csll-de-bancos-e-perdas-com-creditos-inadimplidos-de-bancos/ (a Lei 15.588/2026 não muda o IOF do resgate de renda fixa nem a tabela do IR do CDB; consultado em 02/01/2027)",
+   "IR da renda fixa (Lei 11.033/2004): 22,5% até 180 dias, sobre o rendimento já sem o IOF"
+  ],
+  "gancho_molde": "contraste",
+  "gancho_alternativas": [
+   "Seu CDB rendeu R$ 100. Quanto sobra se tirar amanhã? [custo escondido]",
+   "Liquidez diária é resgate grátis? [crença que custa caro]"
+  ]
+ },
+ "legenda": {
+  "estilo": "karaoke",
+  "palavras": 3
+ },
+ "cenas": [
+  {
+   "fala": "De cada *cem reais* que seu CDB rendeu, você ficou com *quatro*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Rendeu R$ 100. Ficou com R$ 4.",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "cards",
+     "y": 600,
+     "largura": 900,
+     "itens": [
+      {
+       "rotulo": "RENDEU",
+       "valor": "R$ 100",
+       "nota": "exemplo",
+       "cor": "verde",
+       "cor_valor": "verde"
+      },
+      {
+       "rotulo": "IOF",
+       "valor": "?",
+       "nota": "quando?",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      },
+      {
+       "rotulo": "FICOU",
+       "valor": "R$ 4",
+       "nota": "antes do IR",
+       "cor": "navy"
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P36",
+     "x": 250,
+     "base": 1190,
+     "altura": 300,
+     "anim": "treme"
+    }
+   ]
+  },
+  {
+   "fala": "Por quê? *Três datas* decidem. A terceira pega quase todo mundo.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "De R$ 100, sobra:",
+     "itens": [],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "navy"
+    },
+    {
+     "tipo": "cards",
+     "y": 700,
+     "largura": 900,
+     "em": 2,
+     "itens": [
+      {
+       "rotulo": "DIA 30",
+       "valor": "?",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "DIA 15",
+       "valor": "?",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "DIA 1",
+       "valor": "?",
+       "cor": "vermelho"
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P32",
+     "x": 280,
+     "base": 1190,
+     "altura": 280
+    },
+    {
+     "tipo": "selo",
+     "texto": "Fica até a 3ª",
+     "cor": "navy",
+     "x": 760,
+     "y": 1020,
+     "em": 6
+    }
+   ],
+   "pausa": 0.1
+  },
+  {
+   "fala": "*IOF* é um imposto. No CDB, a renda fixa do banco, ele só mexe no *rendimento*.",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "De R$ 100, sobra:",
+     "itens": [],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "navy"
+    },
+    {
+     "tipo": "faixa",
+     "texto": "O que é o IOF",
+     "cor": "navy",
+     "y": 330
+    },
+    {
+     "tipo": "cards",
+     "y": 640,
+     "largura": 820,
+     "itens": [
+      {
+       "rotulo": "APLICOU",
+       "valor": "Seu dinheiro",
+       "nota": "não é tocado",
+       "cor": "navy"
+      },
+      {
+       "rotulo": "RENDEU",
+       "valor": "R$ 100",
+       "nota": "aqui entra o IOF",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      }
+     ],
+     "em": 5
+    },
+    {
+     "tipo": "steady",
+     "pose": "P25",
+     "x": 540,
+     "base": 1190,
+     "altura": 260,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "Existe pra frear quem aplica e tira rápido. Por isso *cai* a cada dia até *zerar*.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "De R$ 100, sobra:",
+     "itens": [],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "navy"
+    },
+    {
+     "tipo": "faixa",
+     "texto": "O IOF cai a cada dia",
+     "cor": "navy",
+     "y": 330
+    },
+    {
+     "tipo": "linhas",
+     "y": 480,
+     "altura": 430,
+     "rotulos_x": [
+      "Dia 1",
+      "Dia 30"
+     ],
+     "series": [
+      {
+       "rotulo": "",
+       "valores": [
+        96,
+        83,
+        66,
+        50,
+        33,
+        16,
+        0
+       ],
+       "cor": "vermelho"
+      }
+     ],
+     "em": 0
+    },
+    {
+     "tipo": "selo",
+     "texto": "Cai até 0% no dia 30",
+     "cor": "verde",
+     "x": 640,
+     "y": 1060,
+     "em": 8
+    },
+    {
+     "tipo": "steady",
+     "pose": "P09",
+     "x": 230,
+     "base": 1190,
+     "altura": 240,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "Um: *dia trinta* ou mais? IOF *zero*. Os cem ficam.",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "De R$ 100, sobra:",
+     "itens": [
+      "Dia 30: R$ 100"
+     ],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "navy",
+     "em_itens": [
+      8
+     ]
+    },
+    {
+     "tipo": "contador",
+     "id": "rend",
+     "de": 100,
+     "ate": 100,
+     "prefixo": "R$ ",
+     "rotulo": "sobra",
+     "x": 540,
+     "y": 640,
+     "tamanho": 120,
+     "caixa": true,
+     "em": 7
+    },
+    {
+     "tipo": "selo",
+     "texto": "IOF: R$ 0",
+     "cor": "verde",
+     "x": 760,
+     "y": 980,
+     "em": 6
+    },
+    {
+     "tipo": "steady",
+     "pose": "P07",
+     "x": 260,
+     "base": 1190,
+     "altura": 280,
+     "em": 0,
+     "anim": "pula"
+    }
+   ]
+  },
+  {
+   "fala": "Dois: *dia quinze*? Só que aí o IOF leva *metade*. Sobram *cinquenta*.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "De R$ 100, sobra:",
+     "itens": [
+      "Dia 30: R$ 100",
+      "Dia 15: R$ 50"
+     ],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "navy",
+     "em_itens": [
+      10
+     ]
+    },
+    {
+     "tipo": "contador",
+     "id": "rend15",
+     "de": 100,
+     "ate": 50,
+     "prefixo": "R$ ",
+     "rotulo": "sobra",
+     "x": 540,
+     "y": 640,
+     "tamanho": 120,
+     "caixa": true,
+     "em": 9
+    },
+    {
+     "tipo": "dinheiro",
+     "de": [
+      540,
+      700
+     ],
+     "para": [
+      900,
+      300
+     ],
+     "img": "O03",
+     "some": true,
+     "em": 8
+    },
+    {
+     "tipo": "steady",
+     "pose": "P11",
+     "x": 260,
+     "base": 1190,
+     "altura": 280,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "E piora. Três: *dia um*. A *liquidez diária* deixa tirar no dia seguinte.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "De R$ 100, sobra:",
+     "itens": [
+      "Dia 30: R$ 100",
+      "Dia 15: R$ 50"
+     ],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "navy"
+    },
+    {
+     "tipo": "celular",
+     "modo": "extrato",
+     "titulo": "Meu CDB",
+     "destaque": "LIQUIDEZ DIÁRIA",
+     "cor_destaque": "verde",
+     "linhas": [
+      "Resgate quando quiser",
+      "Rende todo dia útil"
+     ],
+     "botao": "RESGATAR",
+     "id": "app",
+     "x": 790,
+     "y": 760,
+     "altura": 700,
+     "em": 6
+    },
+    {
+     "tipo": "selo",
+     "texto": "Pegadinha",
+     "x": 290,
+     "y": 600,
+     "em": 11,
+     "impacto": true
+    },
+    {
+     "tipo": "steady",
+     "pose": "P05",
+     "x": 250,
+     "base": 1190,
+     "altura": 260,
+     "em": 0
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "*Dia um*: o IOF leva *noventa e seis*. Sobram só *quatro reais*.",
+   "visual": [
+    {
+     "tipo": "topo",
+     "id": "laco",
+     "pergunta": "De R$ 100, sobra:",
+     "itens": [
+      "Dia 30: R$ 100",
+      "Dia 15: R$ 50",
+      "Dia 1: R$ 4"
+     ],
+     "total": 3,
+     "y": 100,
+     "cor_itens": "navy",
+     "em_itens": [
+      10
+     ]
+    },
+    {
+     "tipo": "contador",
+     "id": "rend1",
+     "de": 100,
+     "ate": 4,
+     "prefixo": "R$ ",
+     "rotulo": "sobra",
+     "x": 540,
+     "y": 640,
+     "tamanho": 120,
+     "caixa": true,
+     "em": 5
+    },
+    {
+     "tipo": "dinheiro",
+     "de": [
+      540,
+      700
+     ],
+     "para": [
+      900,
+      300
+     ],
+     "img": "O03",
+     "n": 10,
+     "some": true,
+     "em": 2
+    },
+    {
+     "tipo": "texto",
+     "texto": "IOF: −R$ 96",
+     "tamanho": 80,
+     "cor": "vermelho",
+     "y": 960,
+     "em": 5,
+     "impacto": true
+    },
+    {
+     "tipo": "steady",
+     "pose": "P36",
+     "x": 230,
+     "base": 1190,
+     "altura": 240,
+     "em": 1,
+     "anim": "treme"
+    }
+   ],
+   "pausa": 1.0
+  },
+  {
+   "fala": "Liquidez diária não é *resgate grátis*.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "A pegadinha",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Liquidez diária\nnão é resgate grátis.",
+     "tamanho": 76,
+     "cor": "navy",
+     "y": 620
+    },
+    {
+     "tipo": "steady",
+     "pose": "P09",
+     "x": 540,
+     "base": 1190,
+     "altura": 240,
+     "em": 1
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Antes de resgatar, conte os *dias* desde que aplicou.",
+   "corte": "lateral",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Antes de resgatar",
+     "cor": "gold"
+    },
+    {
+     "tipo": "contador",
+     "id": "dias",
+     "de": 1,
+     "ate": 30,
+     "sufixo": " dias",
+     "rotulo": "desde a aplicação",
+     "x": 540,
+     "y": 640,
+     "tamanho": 120,
+     "caixa": true,
+     "em": 3
+    },
+    {
+     "tipo": "steady",
+     "pose": "P25",
+     "x": 540,
+     "base": 1190,
+     "altura": 280,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "*Trinta* ou mais, IOF *zero*. Antes disso, ele leva *parte* do rendimento.",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Antes de resgatar",
+     "cor": "gold"
+    },
+    {
+     "tipo": "lista",
+     "y": 440,
+     "itens": [
+      {
+       "texto": "Dia 30 ou mais: IOF zero",
+       "cor": "verde",
+       "em": 0
+      },
+      {
+       "texto": "Dia 15: leva 50% do rendimento",
+       "cor": "vermelho",
+       "em": 8
+      },
+      {
+       "texto": "Dia 1: leva 96% do rendimento",
+       "cor": "vermelho",
+       "em": 9
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P25",
+     "x": 540,
+     "base": 1190,
+     "altura": 280,
+     "em": 0
+    }
+   ],
+   "pausa": 1.0
+  },
+  {
+   "fala": "Por isso ficou com quatro. Já tirou antes de *trinta dias*? Comenta *sim* ou *não*.",
+   "corte": "zoom",
+   "visual": [
+    {
+     "tipo": "faixa",
+     "texto": "Rendeu R$ 100. Ficou com R$ 4.",
+     "cor": "vermelho"
+    },
+    {
+     "tipo": "cards",
+     "y": 600,
+     "largura": 900,
+     "itens": [
+      {
+       "rotulo": "RENDEU",
+       "valor": "R$ 100",
+       "nota": "exemplo",
+       "cor": "verde",
+       "cor_valor": "verde"
+      },
+      {
+       "rotulo": "IOF",
+       "valor": "R$ 96",
+       "nota": "no dia 1",
+       "cor": "vermelho",
+       "cor_valor": "vermelho"
+      },
+      {
+       "rotulo": "FICOU",
+       "valor": "R$ 4",
+       "nota": "antes do IR",
+       "cor": "navy"
+      }
+     ]
+    },
+    {
+     "tipo": "steady",
+     "pose": "P04",
+     "x": 250,
+     "base": 1190,
+     "altura": 300
+    }
+   ]
+  },
+  {
+   "fala": "Segue a Steady Money.",
+   "visual": [
+    {
+     "tipo": "marca",
+     "y": 560
+    },
+    {
+     "tipo": "steady",
+     "pose": "P10",
+     "altura": 330,
+     "base": 1180
+    }
+   ]
+  }
+ ]
+}

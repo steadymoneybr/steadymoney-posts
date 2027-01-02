@@ -1,0 +1,37 @@
+📊 Rendeu R$ 100. Ficou com R$ 4? A resposta é: depende de quando você tirou. Neste post eu te mostro as 3 datas que mudam quanto o IOF leva do seu CDB. 👇
+
+"Liquidez diária" parece querer dizer "tira quando quiser, sem custo". Dá pra tirar, sim. Mas antes de 30 dias, um imposto come parte do que rendeu. 🧠
+
+O QUE É O IOF
+IOF é o Imposto sobre Operações Financeiras. No resgate do CDB (a renda fixa emitida por banco), ele só mexe no rendimento, nunca no valor que você aplicou. Existe pra frear quem aplica e tira rápido, por isso diminui a cada dia e zera no 30º.
+
+🟢 1. DIA 30 OU DEPOIS
+IOF zero. De cada R$ 100 que rendeu, sobram os R$ 100.
+
+🟡 2. DIA 15
+O IOF leva 50% do rendimento. De cada R$ 100, sobram R$ 50.
+
+🔴 3. DIA 1 (O QUE MAIS PEGA GENTE)
+O CDB de liquidez diária deixa tirar no dia seguinte. Só que aí o IOF leva 96% do rendimento. De cada R$ 100, sobram R$ 4.
+
+🧮 A CONTA (exemplo hipotético: para cada R$ 100 de rendimento, tabela do IOF, valores antes do IR):
+• Dia 30 ou mais → IOF R$ 0 | sobram R$ 100 ✅
+• Dia 15 → IOF R$ 50 | sobram R$ 50
+• Dia 1 → IOF R$ 96 | sobram R$ 4
+• Depois ainda vem o Imposto de Renda, só sobre o que sobrou
+
+💡 A pergunta certa, então, não é "posso tirar quando quiser?". É: quantos dias já passaram desde que eu apliquei?
+
+⚠️ A PEGADINHA: liquidez diária não é resgate grátis
+Liquidez diária quer dizer que o dinheiro está disponível, não que ele sai sem imposto. O valor aplicado volta inteiro; o que encolhe é o rendimento.
+
+📌 RESUMINDO
+1️⃣ Dia 30 ou mais: IOF zero.
+2️⃣ Dia 15: o IOF leva metade do rendimento.
+3️⃣ Dia 1: o IOF leva R$ 96 de cada R$ 100 rendidos.
+
+💬 Comenta aqui: você já tirou do CDB antes de 30 dias? SIM ou NÃO?
+
+Salva esse post pra contar os dias antes de apertar "resgatar" 📎
+
+#EducaçãoFinanceira #RendaFixa #IOF #Investimentos #FinançasPessoais

@@ -124,7 +124,7 @@ Ao criar tema novo, siga a skill `.claude/skills/pauta/SKILL.md` (as 5 perguntas
 | 82 | [L1] R$ 200 por mês durante 10 anos viram quanto? (ideia: o tempo trabalha mais que o valor) | Finanças Avançado | conceito | pendente |
 | 83 | [L1] Dinheiro parado na conta corrente rende? (ideia: não rende nada e perde pra inflação) | Finanças Básico | mito | pendente |
 | 84 | [L2] CDB de 6 meses ou de 2 anos: qual paga menos imposto? (ideia: quanto mais tempo, menor o IR) | Renda Fixa | confronto | reservado para 04/01/2027 |
-| 85 | [L2] Tirou do CDB antes de 30 dias? (ideia: o IOF come quase todo o rendimento) | Renda Fixa | mito | pendente |
+| 85 | [L2] Tirou do CDB antes de 30 dias? (ideia: o IOF come quase todo o rendimento) | Renda Fixa | mito | publicado 2027-01-02 |
 | 86 | [L2] Vendeu ações com lucro: sempre paga imposto? (ideia: venda de até R$ 20 mil no mês é isenta) | Como Comprar uma Ação na B3 | mito | pendente |
 | 87 | [L2] Tem dinheiro investido: precisa declarar no IR? (ideia: sim, investimento entra na declaração; conferir o limite no dia) | Finanças Intermediário | mito | pendente |
 | 88 | [L3] Grupo de WhatsApp com "dica quente" de ação: golpe? (ideia: o grupo compra antes, manda você comprar e vende pra você) | Multiplicar Dinheiro com Risco Baixo | golpe | reservado para 03/01/2027 |

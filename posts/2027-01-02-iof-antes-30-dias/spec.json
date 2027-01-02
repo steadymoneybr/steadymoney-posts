@@ -1,0 +1,102 @@
+{
+ "ficha": {
+  "formato": "carrossel (Instagram) + lista (TikTok)",
+  "decisao": "Resgatar (ou aplicar sabendo que vai resgatar) um CDB de liquidez diária antes de completar 30 dias",
+  "pegadinha": "Liquidez diária quer dizer que dá pra tirar a qualquer dia, não que sai de graça: antes do 30º dia o IOF leva parte do rendimento (no dia 1, 96%). De cada R$ 100 rendidos, sobram R$ 4",
+  "valor_exemplo": "Exemplo hipotético: para cada R$ 100 de rendimento, o IOF leva R$ 96 no resgate do dia 1 (96%), R$ 50 no dia 15 (50%) e R$ 0 a partir do dia 30 (0%). Valores antes do IR, que vem depois sobre o que sobrar (22,5% até 180 dias: dia 1 sobram R$ 3,10; dia 15, R$ 38,75; dia 30, R$ 77,50). O valor aplicado não é tocado pelo IOF",
+  "quem_perde": "Quem aplica no CDB de liquidez diária e tira em poucos dias achando que o rendimento vem inteiro",
+  "conta_visual": "Cards RENDEU R$ 100 / IOF R$ 96 / SOBRA R$ 4; linha do IOF caindo de 96% no dia 1 a 0% no dia 30; contador de R$ 100 caindo; lista com dia 30, dia 15 e dia 1 se preenchendo no topo",
+  "regra": "Antes de resgatar, conte os dias desde a aplicação: com 30 dias ou mais, não tem IOF",
+  "frase_compartilhavel": "Liquidez diária não é resgate grátis.",
+  "pergunta_final": "Você já tirou do CDB antes de 30 dias? Comenta SIM ou NÃO",
+  "fontes": [
+   "Decreto nº 6.306/2007 (Regulamento do IOF), tabela regressiva do IOF sobre rendimentos de resgates em menos de 30 dias: dia 1 96%, dia 15 50%, dia 29 3%, dia 30 0%; IOF só sobre o rendimento",
+   "https://www.infinitepay.io/blog/iof-cdb (tabela: dia 1 96%, dia 10 66%, dia 15 50%, dia 20 33%, dia 29 3%, dia 30 0%; IOF só sobre o rendimento, nunca sobre o valor aplicado; cita o Decreto 6.306/2007; atualizado em 30/11/2026; consultado em 02/01/2027)",
+   "https://cesconbarrieu.com.br/lei-no-15-588-2026-principais-pontos-tributarios-do-pacote-de-ajuste-fiscal-tributacao-de-titulos-isentos-cide-digital-csll-de-bancos-e-perdas-com-creditos-inadimplidos-de-bancos/ (a Lei 15.588/2026 não muda o IOF do resgate de renda fixa nem a tabela do IR do CDB; consultado em 02/01/2027)",
+   "IR da renda fixa (Lei 11.033/2004): 22,5% até 180 dias, sobre o rendimento já sem o IOF"
+  ],
+  "gancho_molde": "contraste",
+  "gancho_alternativas": [
+   "Seu CDB rendeu R$ 100. Quanto sobra se tirar amanhã? [custo escondido]",
+   "Liquidez diária é resgate grátis? [crença que custa caro]"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Educação Financeira",
+   "title": "Rendeu R$ 100.<br>Ficou com R$ 4.",
+   "sub": "Tirou do CDB antes de 30 dias?<br>3 datas mudam o que o IOF leva.",
+   "category": "mito"
+  },
+  {
+   "type": "inner",
+   "tag": "1 de 5 — IOF no resgate",
+   "big": "IOF",
+   "sub": "O imposto do resgate rápido",
+   "bullets": [
+    "CDB: renda fixa emitida por banco",
+    "IOF: Imposto sobre Operações Financeiras",
+    "Cobrado só sobre o rendimento",
+    "Existe pra frear quem tira rápido"
+   ],
+   "quote": "O valor aplicado<br>não é tocado."
+  },
+  {
+   "type": "inner",
+   "tag": "2 de 5 — IOF no resgate",
+   "big": "R$ 100",
+   "sub": "1. Dia 30: sobra tudo",
+   "bullets": [
+    "Do 30º dia em diante: IOF zero",
+    "De R$ 100 rendidos, IOF leva R$ 0",
+    "O rendimento fica inteiro (antes do IR)"
+   ],
+   "quote": "Com 30 dias,<br>o IOF sai de cena."
+  },
+  {
+   "type": "inner",
+   "tag": "3 de 5 — IOF no resgate",
+   "big": "R$ 50",
+   "sub": "2. Dia 15: sobra metade",
+   "bullets": [
+    "No dia 15, o IOF leva 50%",
+    "De R$ 100 rendidos, ficam R$ 50",
+    "Cada dia a mais, o IOF cai"
+   ],
+   "quote": "Metade do que rendeu<br>fica pelo caminho."
+  },
+  {
+   "type": "inner",
+   "tag": "4 de 5 — IOF no resgate",
+   "big": "R$ 4",
+   "sub": "3. Dia 1: a pegadinha",
+   "bullets": [
+    "Liquidez diária: dá pra tirar amanhã",
+    "Mas o IOF leva R$ 96 de cada R$ 100",
+    "Sobram R$ 4 do rendimento",
+    "Exemplo hipotético, antes do IR"
+   ],
+   "quote": "Liquidez diária<br>não é resgate grátis."
+  },
+  {
+   "type": "inner",
+   "tag": "5 de 5 — IOF no resgate",
+   "big": "30 dias",
+   "sub": "Antes de resgatar",
+   "bullets": [
+    "Conte os dias desde a aplicação",
+    "Com 30 dias ou mais: sem IOF",
+    "Valores antes do Imposto de Renda"
+   ],
+   "cta": "💬 <b>Comenta aqui embaixo:</b><br>já tirou do CDB antes<br>de 30 dias? SIM ou NÃO"
+  }
+ ],
+ "story": {
+  "pontos": [
+   "Liquidez diária não é de graça",
+   "Dia 30 ou mais: IOF zero",
+   "Dia 1: o IOF leva 96%"
+  ]
+ }
+}
