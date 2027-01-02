@@ -50,3 +50,9 @@ O Vini aprovou o vídeo de teste. Intercalação ATIVA no CLAUDE.md. Próximo pa
 O Vini gerou no Gemini as 18 poses do PROMPTS-NOVOS.md; todas recortadas, conferidas e listadas no README-roteiro.md.
 Ajustes: P22 e P30 sem os tracinhos de movimento (falhavam no recorte; originais em -v1), P24 lente sem verde (original P24-v1), P33 pontas da corda esmaecidas (original P33-v1). P35 aceita `placa` (SURFACES no steady.py).
 Prompts atualizados para não usar verde nos desenhos. Próximo: objetos O14–O31.
+
+## Imagens coringa P38–P47, O28, O30–O32 (02/01/2027)
+O Vini gerou no Gemini gratuito (iPad) as 14 primeiras da lista de coringas (imagens que servem em qualquer tema; lista completa com prompts em /mnt/project-files/imagens-steady/lista-imagens-novas.md do projeto). Todas conferidas no recorte e listadas no README-roteiro.md.
+Ajuste: O31 (balança) tinha o fio central do prato esquerdo curto; igualado ao do direito.
+As poses P38–P47 têm cabeça, corpo e pernas no mesmo enquadramento (1024x1024 original, sem recortar): dá pra trocar de pose sem o boneco pular.
+Faltam da lista: P48 saco de dinheiro, O33 ratoeira, O34 porcentagem, O35 banco, O36 torta, O37 escada de moedas, O38 nota dormindo, O39 alvo, O40 guarda-chuva, O41 chave, O42 documento com carimbo (e P43b opcional, segunda pose da caminhada).
